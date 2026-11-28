@@ -1,12 +1,12 @@
 {
- "gerado": "2026-11-28T08:51:36+00:00",
+ "gerado": "2026-11-28T18:50:34+00:00",
  "versao": "2026-11-12-chamada-facebook",
  "contas": {
   "instagram": {
    "usuario": "movikiliveshop",
    "seguidores": 1910,
    "posts": 152,
-   "cota_usada": 6,
+   "cota_usada": 7,
    "cota_total": 100
   },
   "facebook": {
@@ -21,8 +21,8 @@
   "reel": "instagram+facebook"
  },
  "rampa": {
-  "story": "2026-10-12",
   "feed": null,
+  "story": "2026-10-12",
   "reel": "2026-10-05"
  },
  "so_facebook": false,
@@ -158,7 +158,7 @@
    },
    "story": {
     "esperado": 2,
-    "feito": 0
+    "feito": 1
    },
    "reel": {
     "esperado": 2,
@@ -169,13 +169,13 @@
  "totais": {
   "7d": {
    "ig": {
-    "reel": {
-     "posts": 14,
+    "story": {
+     "posts": 17,
      "curtidas": 0,
      "comentarios": 0
     },
-    "story": {
-     "posts": 17,
+    "reel": {
+     "posts": 14,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -186,13 +186,13 @@
     }
    },
    "fb": {
-    "reel": {
-     "posts": 14,
+    "story": {
+     "posts": 17,
      "curtidas": 0,
      "comentarios": 0
     },
-    "story": {
-     "posts": 17,
+    "reel": {
+     "posts": 14,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -205,15 +205,15 @@
   },
   "30d": {
    "ig": {
-    "reel": {
-     "posts": 60,
-     "curtidas": 5,
-     "comentarios": 2
-    },
     "story": {
      "posts": 90,
      "curtidas": 0,
      "comentarios": 0
+    },
+    "reel": {
+     "posts": 60,
+     "curtidas": 5,
+     "comentarios": 2
     },
     "feed": {
      "posts": 22,
@@ -222,13 +222,13 @@
     }
    },
    "fb": {
-    "reel": {
-     "posts": 60,
+    "story": {
+     "posts": 90,
      "curtidas": 0,
      "comentarios": 0
     },
-    "story": {
-     "posts": 90,
+    "reel": {
+     "posts": 60,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -338,6 +338,29 @@
   }
  ],
  "posts": [
+  {
+   "quando": "2026-11-28T18:34:27+00:00",
+   "formato": "story",
+   "origem": "criador",
+   "subtipo": null,
+   "titulo": "Moviki é sensacional !!!!",
+   "peca": "c:mp7RoQriVJGxLl3HKpd6",
+   "ramo": "geral",
+   "miniatura": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/criadores%2FzEi14ouOAFUSeWb0dgeYEB7trCc2%2F1790130022508-67rt01.png?alt=media&token=05c3a960-112f-4b61-9796-cc757def2957",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "17924068272462995",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4040547612741359629",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1459862389593797"
+   }
+  },
   {
    "quando": "2026-11-28T04:14:16+00:00",
    "formato": "reel",
@@ -477,10 +500,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "18138466912676524",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4039859617947431674",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "18138466912676524"
    },
    "fb": {
     "id": "2228619018534364"
@@ -4279,26 +4299,6 @@
    },
    "fb": {
     "id": "1474728364508282"
-   }
-  },
-  {
-   "quando": "2026-10-29T17:13:30+00:00",
-   "formato": "story",
-   "origem": "criador",
-   "subtipo": null,
-   "titulo": "Moviki é sensacional !!!!",
-   "peca": "c:mp7RoQriVJGxLl3HKpd6",
-   "ramo": "geral",
-   "miniatura": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/criadores%2FzEi14ouOAFUSeWb0dgeYEB7trCc2%2F1790130022508-67rt01.png?alt=media&token=05c3a960-112f-4b61-9796-cc757def2957",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18415885186094651"
-   },
-   "fb": {
-    "id": "1123951293728011"
    }
   }
  ],

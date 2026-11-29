@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-29T08:39:28+00:00",
+ "gerado": "2026-11-29T19:09:06+00:00",
  "versao": "2026-11-12-chamada-facebook",
  "contas": {
   "instagram": {
@@ -21,9 +21,9 @@
   "reel": "instagram+facebook"
  },
  "rampa": {
-  "feed": null,
   "story": "2026-10-12",
-  "reel": "2026-10-05"
+  "reel": "2026-10-05",
+  "feed": null
  },
  "so_facebook": false,
  "freio": {
@@ -158,7 +158,7 @@
    },
    "story": {
     "esperado": 2,
-    "feito": 0
+    "feito": 1
    },
    "reel": {
     "esperado": 2,
@@ -169,13 +169,13 @@
  "totais": {
   "7d": {
    "ig": {
-    "reel": {
-     "posts": 14,
+    "story": {
+     "posts": 17,
      "curtidas": 0,
      "comentarios": 0
     },
-    "story": {
-     "posts": 17,
+    "reel": {
+     "posts": 14,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -186,13 +186,13 @@
     }
    },
    "fb": {
-    "reel": {
-     "posts": 14,
+    "story": {
+     "posts": 17,
      "curtidas": 0,
      "comentarios": 0
     },
-    "story": {
-     "posts": 17,
+    "reel": {
+     "posts": 14,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -205,15 +205,15 @@
   },
   "30d": {
    "ig": {
-    "reel": {
-     "posts": 60,
-     "curtidas": 4,
-     "comentarios": 2
-    },
     "story": {
      "posts": 89,
      "curtidas": 0,
      "comentarios": 0
+    },
+    "reel": {
+     "posts": 60,
+     "curtidas": 4,
+     "comentarios": 2
     },
     "feed": {
      "posts": 21,
@@ -222,13 +222,13 @@
     }
    },
    "fb": {
-    "reel": {
-     "posts": 60,
+    "story": {
+     "posts": 89,
      "curtidas": 0,
      "comentarios": 0
     },
-    "story": {
-     "posts": 89,
+    "reel": {
+     "posts": 60,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -333,6 +333,29 @@
   }
  ],
  "posts": [
+  {
+   "quando": "2026-11-29T19:00:39+00:00",
+   "formato": "story",
+   "origem": "criador",
+   "subtipo": null,
+   "titulo": "Venha para o Moviki e venda ao vivo em sua própria live!!!",
+   "peca": "c:JemLv0hH5lk0KtYwP6Fi",
+   "ramo": "geral",
+   "miniatura": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/criadores%2FzEi14ouOAFUSeWb0dgeYEB7trCc2%2F1790128595348-qyk4tl.png?alt=media&token=1b135ef3-9d76-45ba-870f-f4c71f94a8d7",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18111181141954693",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4041285490706869168",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1181867974533306"
+   }
+  },
   {
    "quando": "2026-11-29T03:24:41+00:00",
    "formato": "reel",
@@ -445,10 +468,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "17924068272462995",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4040547612741359629",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "17924068272462995"
    },
    "fb": {
     "id": "1459862389593797"
@@ -4227,26 +4247,6 @@
     "curtidas": 0,
     "comentarios": 0,
     "compartilhamentos": 0
-   }
-  },
-  {
-   "quando": "2026-10-30T16:53:03+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Acessórios de celular: venda ao vivo pelo celular",
-   "peca": "video:video-comercio-acessorios-celular",
-   "ramo": "eletronicos",
-   "miniatura": "https://app.moviki.com.br/material/capas/video-comercio-acessorios-celular.webp",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18119593493044121"
-   },
-   "fb": {
-    "id": "2540818593082731"
    }
   }
  ],

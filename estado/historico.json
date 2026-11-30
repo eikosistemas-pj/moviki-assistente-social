@@ -1,5 +1,21 @@
 [
  {
+  "quando": "2026-11-30T02:14:08+00:00",
+  "formato": "story",
+  "descricao": "Moda íntima: venda ao vivo pelo celular",
+  "media_id": "18123381137077700",
+  "origem": "casa",
+  "peca": "video:video-comercio-lingerie",
+  "rede": "instagram",
+  "ramo": "moda",
+  "miniatura": "https://app.moviki.com.br/material/capas/video-comercio-lingerie.webp",
+  "tipo": "video",
+  "cta": true,
+  "trilha": "tech-energia",
+  "corte": "0.0-13.9",
+  "fb": "1207571715353621"
+ },
+ {
   "quando": "2026-11-29T22:51:25+00:00",
   "formato": "reel",
   "descricao": "Produtos naturais: venda ao vivo pelo celular",

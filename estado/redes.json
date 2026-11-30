@@ -1,11 +1,11 @@
 {
- "gerado": "2026-11-29T19:09:06+00:00",
+ "gerado": "2026-11-30T09:45:52+00:00",
  "versao": "2026-11-12-chamada-facebook",
  "contas": {
   "instagram": {
    "usuario": "movikiliveshop",
    "seguidores": 1910,
-   "posts": 154,
+   "posts": 156,
    "cota_usada": 5,
    "cota_total": 100
   },
@@ -21,9 +21,9 @@
   "reel": "instagram+facebook"
  },
  "rampa": {
+  "feed": null,
   "story": "2026-10-12",
-  "reel": "2026-10-05",
-  "feed": null
+  "reel": "2026-10-05"
  },
  "so_facebook": false,
  "freio": {
@@ -37,22 +37,6 @@
   "ultimo_acionamento": null
  },
  "agenda": [
-  {
-   "dia": "2026-11-22",
-   "hoje": false,
-   "feed": {
-    "esperado": 0,
-    "feito": 0
-   },
-   "story": {
-    "esperado": 2,
-    "feito": 3
-   },
-   "reel": {
-    "esperado": 2,
-    "feito": 1
-   }
-  },
   {
    "dia": "2026-11-23",
    "hoje": false,
@@ -151,14 +135,30 @@
   },
   {
    "dia": "2026-11-29",
-   "hoje": true,
+   "hoje": false,
    "feed": {
     "esperado": 0,
     "feito": 0
    },
    "story": {
     "esperado": 2,
-    "feito": 1
+    "feito": 3
+   },
+   "reel": {
+    "esperado": 2,
+    "feito": 2
+   }
+  },
+  {
+   "dia": "2026-11-30",
+   "hoje": true,
+   "feed": {
+    "esperado": 1,
+    "feito": 0
+   },
+   "story": {
+    "esperado": 2,
+    "feito": 0
    },
    "reel": {
     "esperado": 2,
@@ -169,13 +169,13 @@
  "totais": {
   "7d": {
    "ig": {
-    "story": {
-     "posts": 17,
+    "reel": {
+     "posts": 14,
      "curtidas": 0,
      "comentarios": 0
     },
-    "reel": {
-     "posts": 14,
+    "story": {
+     "posts": 17,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -186,13 +186,13 @@
     }
    },
    "fb": {
-    "story": {
-     "posts": 17,
+    "reel": {
+     "posts": 14,
      "curtidas": 0,
      "comentarios": 0
     },
-    "reel": {
-     "posts": 14,
+    "story": {
+     "posts": 17,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -205,35 +205,35 @@
   },
   "30d": {
    "ig": {
+    "reel": {
+     "posts": 60,
+     "curtidas": 3,
+     "comentarios": 0
+    },
     "story": {
-     "posts": 89,
+     "posts": 88,
      "curtidas": 0,
      "comentarios": 0
     },
-    "reel": {
-     "posts": 60,
-     "curtidas": 4,
-     "comentarios": 2
-    },
     "feed": {
-     "posts": 21,
-     "curtidas": 4,
+     "posts": 20,
+     "curtidas": 3,
      "comentarios": 0
     }
    },
    "fb": {
-    "story": {
-     "posts": 89,
-     "curtidas": 0,
-     "comentarios": 0
-    },
     "reel": {
      "posts": 60,
      "curtidas": 0,
      "comentarios": 0
     },
+    "story": {
+     "posts": 88,
+     "curtidas": 0,
+     "comentarios": 0
+    },
     "feed": {
-     "posts": 21,
+     "posts": 20,
      "curtidas": 0,
      "comentarios": 0
     }
@@ -334,6 +334,104 @@
  ],
  "posts": [
   {
+   "quando": "2026-11-30T03:43:18+00:00",
+   "formato": "reel",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Loja de shopping: moda — venda ao vivo",
+   "peca": "video-shopping-moda",
+   "ramo": "shopping",
+   "miniatura": "https://app.moviki.com.br/material/capas/video-shopping-moda.webp",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18076531685596825",
+    "link": "https://www.instagram.com/reel/DgWdvCEIIuq/",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "4217567441882172",
+    "link": "https://www.facebook.com/reel/4217567441882172/",
+    "curtidas": 0,
+    "comentarios": 0
+   }
+  },
+  {
+   "quando": "2026-11-30T02:14:08+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Moda íntima: venda ao vivo pelo celular",
+   "peca": "video:video-comercio-lingerie",
+   "ramo": "moda",
+   "miniatura": "https://app.moviki.com.br/material/capas/video-comercio-lingerie.webp",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18123381137077700",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4041503706779505766",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1207571715353621"
+   }
+  },
+  {
+   "quando": "2026-11-29T22:51:25+00:00",
+   "formato": "reel",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Produtos naturais: venda ao vivo pelo celular",
+   "peca": "video-comercio-naturais",
+   "ramo": "naturais",
+   "miniatura": "https://app.moviki.com.br/material/capas/video-comercio-naturais.webp",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "17872438545662295",
+    "link": "https://www.instagram.com/reel/DgV8WWiAA97/",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1479512760821800",
+    "link": "https://www.facebook.com/reel/1479512760821800/",
+    "curtidas": 0,
+    "comentarios": 0
+   }
+  },
+  {
+   "quando": "2026-11-29T22:11:24+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Qual dia da semana a sua loja vende mais?",
+   "peca": "pergunta:dia-forte",
+   "ramo": "geral",
+   "miniatura": "",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18137659750663310",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4041381501630672019",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1163504659660846"
+   }
+  },
+  {
    "quando": "2026-11-29T19:00:39+00:00",
    "formato": "story",
    "origem": "criador",
@@ -396,10 +494,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "18029492432922524",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4040759836479406323",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "18029492432922524"
    },
    "fb": {
     "id": "29379403491671792"
@@ -445,10 +540,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "18112031435189827",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4040656504532206882",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "18112031435189827"
    },
    "fb": {
     "id": "1683449763336133"
@@ -4109,145 +4201,6 @@
    "fb": {
     "id": "2203459510203907"
    }
-  },
-  {
-   "quando": "2026-10-31T02:45:37+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Black Friday ao vivo: boutique (bastidores)",
-   "peca": "video:ugc-bastidores-bf-boutique",
-   "ramo": "moda",
-   "miniatura": "https://app.moviki.com.br/material/capas/ugc-bastidores-bf-boutique.webp",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18135880330663480"
-   },
-   "fb": {
-    "id": "2543155046095714"
-   }
-  },
-  {
-   "quando": "2026-10-31T01:54:56+00:00",
-   "formato": "reel",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Black Friday ao vivo: bijuteria (bastidores)",
-   "peca": "ugc-bastidores-bf-bijuteria",
-   "ramo": "joalheria",
-   "miniatura": "https://app.moviki.com.br/material/capas/ugc-bastidores-bf-bijuteria.webp",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "17912498634592585",
-    "link": "https://www.instagram.com/reel/DfJBe49Cr0g/",
-    "curtidas": 0,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "1503545228348921",
-    "link": "https://www.facebook.com/reel/1503545228348921/",
-    "curtidas": 0,
-    "comentarios": 0
-   }
-  },
-  {
-   "quando": "2026-10-31T00:04:14+00:00",
-   "formato": "story",
-   "origem": "criador",
-   "subtipo": null,
-   "titulo": "Venha para o Moviki e venda ao vivo em sua própria live!!!",
-   "peca": "c:JemLv0hH5lk0KtYwP6Fi",
-   "ramo": "geral",
-   "miniatura": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/criadores%2FzEi14ouOAFUSeWb0dgeYEB7trCc2%2F1790128595348-qyk4tl.png?alt=media&token=1b135ef3-9d76-45ba-870f-f4c71f94a8d7",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "17889118893687548"
-   },
-   "fb": {
-    "id": "2366493017459571"
-   }
-  },
-  {
-   "quando": "2026-10-30T20:52:32+00:00",
-   "formato": "reel",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Vai vender na praia neste verão? O Guia FARO mostra o caminho.",
-   "peca": "grade:faro-verao-comente",
-   "ramo": "praia",
-   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/faro-verao-comente.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18094874564690546",
-    "link": "https://www.instagram.com/reel/DfIe3tdlA4N/",
-    "curtidas": 1,
-    "comentarios": 2
-   },
-   "fb": {
-    "id": "980567004546925",
-    "link": "https://www.facebook.com/reel/980567004546925/",
-    "curtidas": 0,
-    "comentarios": 0
-   }
-  },
-  {
-   "quando": "2026-10-30T20:02:25+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "O que o cliente mais pergunta?",
-   "peca": "pergunta:pergunta-repetida",
-   "ramo": "geral",
-   "miniatura": "",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18417107452085266"
-   },
-   "fb": {
-    "id": "1810118316683914"
-   }
-  },
-  {
-   "quando": "2026-10-30T19:50:35+00:00",
-   "formato": "feed",
-   "origem": "casa",
-   "subtipo": "peca",
-   "titulo": "Sua ótica ao vivo, com pedido organizado",
-   "peca": "feed-otica-no-moviki",
-   "ramo": "otica",
-   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261030-195011.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18107303105262157",
-    "link": "https://www.instagram.com/p/DfIX2eKAcbp/",
-    "curtidas": 1,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "1312620718595159_122123845695430818",
-    "link": "https://www.facebook.com/122118442485430818/posts/122123845695430818",
-    "curtidas": 0,
-    "comentarios": 0,
-    "compartilhamentos": 0
-   }
   }
  ],
  "seguidores_hist": [
@@ -4628,28 +4581,34 @@
    "ig": 1910,
    "ig_posts": 154,
    "fb": 3
+  },
+  {
+   "dia": "2026-11-30",
+   "ig": 1910,
+   "ig_posts": 156,
+   "fb": 3
   }
  ],
  "seguidores": {
   "atual": 1910,
-  "ganho_7d": 6,
-  "desde_7d": "2026-11-22",
+  "ganho_7d": 5,
+  "desde_7d": "2026-11-23",
   "ganho_30d": -86,
-  "desde_30d": "2026-10-30",
+  "desde_30d": "2026-10-31",
   "metas": [
    {
     "alvo": 5000,
     "ate": "2026-10-28",
     "falta": 3090,
-    "dias": -32,
+    "dias": -33,
     "por_dia": null
    },
    {
     "alvo": 10000,
     "ate": "2026-12-27",
     "falta": 8090,
-    "dias": 28,
-    "por_dia": 288.9
+    "dias": 27,
+    "por_dia": 299.6
    }
   ]
  },
@@ -4692,21 +4651,8 @@
   "live_na_pagina": true,
   "dias": [
    {
-    "dia": "2026-11-29",
-    "hoje": true,
-    "id": "video-comercio-lingerie",
-    "titulo": "Moda íntima: venda ao vivo pelo celular",
-    "ramo": "moda",
-    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2F66-video-comercio-lingerie-A.mp4?alt=media",
-    "capa": "https://app.moviki.com.br/material/capas/video-comercio-lingerie.webp",
-    "duracao": 40.0,
-    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nPresente de Réveillon, e a peça parada no cabide. Enquanto isso, as suas clientes de sempre estão em casa, com o celular na mão.\n\nCom o Moviki, você abre uma live da sua loja direto do celular. Mostra o tecido de perto, o caimento no cabide, tira a dúvida do tamanho no chat e lança a oferta. E quem quer provar toca em \"Como chegar\" e vai direto até a sua loja.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #blackfriday #lojaderoupa #modafeminina #lojista",
-    "hashtags": "#moviki #blackfriday #lojaderoupa #modafeminina #lojista",
-    "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-11-29-video-comercio-lingerie.mp4"
-   },
-   {
     "dia": "2026-11-30",
-    "hoje": false,
+    "hoje": true,
     "id": "video-comercio-moda-infantil",
     "titulo": "Moda infantil: venda ao vivo pelo celular",
     "ramo": "infantil",
@@ -4782,6 +4728,19 @@
     "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nOutubro chegando e o brinquedo parado na prateleira. Enquanto isso, quem vai dar o presente está em casa, com o celular na mão.\n\nCom o Moviki, você abre uma live da sua loja direto do celular. Mostra o brinquedo funcionando, responde \"serve pra qual idade?\" e \"faz embrulho?\" no chat e lança a oferta. E quem prefere buscar toca em \"Como chegar\" e vai direto até a sua loja.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #natal #lojainfantil #brinquedos #modainfantil",
     "hashtags": "#moviki #natal #lojainfantil #brinquedos #modainfantil",
     "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-05-video-comercio-brinquedos.mp4"
+   },
+   {
+    "dia": "2026-12-06",
+    "hoje": false,
+    "id": "video-comercio-boutique",
+    "titulo": "Boutique de bairro: venda ao vivo pelo celular",
+    "ramo": "moda",
+    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fvideo-comercio-boutique.mp4?alt=media",
+    "capa": "https://app.moviki.com.br/material/capas/video-comercio-boutique.webp",
+    "duracao": 40.0,
+    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nArara cheia de peça nova e a rua vazia. Enquanto isso, as suas clientes de sempre estão em casa, com o celular na mão.\n\nCom o Moviki, você abre uma live da sua boutique direto do celular. Mostra a peça de perto, responde \"tem no M?\" e \"qual o comprimento?\" no chat e lança a oferta. E quem quer provar toca em \"Como chegar\" e vai direto até a sua loja.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #natal #lojaderoupa #modafeminina #lojista",
+    "hashtags": "#moviki #natal #lojaderoupa #modafeminina #lojista",
+    "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-06-video-comercio-boutique.mp4"
    }
   ]
  },

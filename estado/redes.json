@@ -1,12 +1,12 @@
 {
- "gerado": "2026-11-30T09:45:52+00:00",
+ "gerado": "2026-12-01T00:00:35+00:00",
  "versao": "2026-11-12-chamada-facebook",
  "contas": {
   "instagram": {
    "usuario": "movikiliveshop",
    "seguidores": 1910,
    "posts": 156,
-   "cota_usada": 5,
+   "cota_usada": 3,
    "cota_total": 100
   },
   "facebook": {
@@ -22,8 +22,8 @@
  },
  "rampa": {
   "feed": null,
-  "story": "2026-10-12",
-  "reel": "2026-10-05"
+  "reel": "2026-10-05",
+  "story": "2026-10-12"
  },
  "so_facebook": false,
  "freio": {
@@ -158,7 +158,7 @@
    },
    "story": {
     "esperado": 2,
-    "feito": 0
+    "feito": 1
    },
    "reel": {
     "esperado": 2,
@@ -169,13 +169,13 @@
  "totais": {
   "7d": {
    "ig": {
-    "reel": {
-     "posts": 14,
+    "story": {
+     "posts": 17,
      "curtidas": 0,
      "comentarios": 0
     },
-    "story": {
-     "posts": 17,
+    "reel": {
+     "posts": 14,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -186,13 +186,13 @@
     }
    },
    "fb": {
-    "reel": {
-     "posts": 14,
+    "story": {
+     "posts": 17,
      "curtidas": 0,
      "comentarios": 0
     },
-    "story": {
-     "posts": 17,
+    "reel": {
+     "posts": 14,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -205,14 +205,14 @@
   },
   "30d": {
    "ig": {
-    "reel": {
-     "posts": 60,
-     "curtidas": 3,
+    "story": {
+     "posts": 86,
+     "curtidas": 0,
      "comentarios": 0
     },
-    "story": {
-     "posts": 88,
-     "curtidas": 0,
+    "reel": {
+     "posts": 59,
+     "curtidas": 2,
      "comentarios": 0
     },
     "feed": {
@@ -222,13 +222,13 @@
     }
    },
    "fb": {
-    "reel": {
-     "posts": 60,
+    "story": {
+     "posts": 86,
      "curtidas": 0,
      "comentarios": 0
     },
-    "story": {
-     "posts": 88,
+    "reel": {
+     "posts": 59,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -334,6 +334,29 @@
  ],
  "posts": [
   {
+   "quando": "2026-11-30T23:44:09+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Checklist do balcão de live",
+   "peca": "balcao-de-live-checklist-story",
+   "ramo": "geral",
+   "miniatura": "https://app.moviki.com.br/material/stories/balcao-de-live-checklist-story.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18251357137309836",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4042153024507192817",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1860247745124007"
+   }
+  },
+  {
    "quando": "2026-11-30T03:43:18+00:00",
    "formato": "reel",
    "origem": "casa",
@@ -422,10 +445,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "18137659750663310",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4041381501630672019",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "18137659750663310"
    },
    "fb": {
     "id": "1163504659660846"
@@ -445,10 +465,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "18111181141954693",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4041285490706869168",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "18111181141954693"
    },
    "fb": {
     "id": "1181867974533306"
@@ -4114,92 +4131,6 @@
     "link": "https://www.facebook.com/reel/2211452169583848/",
     "curtidas": 0,
     "comentarios": 0
-   }
-  },
-  {
-   "quando": "2026-10-31T23:44:38+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Se pudesse mostrar só 1 produto ao vivo hoje, qual seria?",
-   "peca": "pergunta:um-produto",
-   "ramo": "geral",
-   "miniatura": "",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18117714749011176"
-   },
-   "fb": {
-    "id": "2343469116408942"
-   }
-  },
-  {
-   "quando": "2026-10-31T20:07:06+00:00",
-   "formato": "reel",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Black Friday ao vivo: Pix dentro da live.",
-   "peca": "grade:bf-pix",
-   "ramo": "geral",
-   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/bf-pix.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "17975538003171976",
-    "link": "https://www.instagram.com/reel/DfK-e1ugJlA/",
-    "curtidas": 1,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "2151990412375952",
-    "link": "https://www.facebook.com/reel/2151990412375952/",
-    "curtidas": 0,
-    "comentarios": 0
-   }
-  },
-  {
-   "quando": "2026-10-31T19:18:46+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Black Friday ao vivo: brechó (bastidores)",
-   "peca": "video:ugc-bastidores-bf-brecho",
-   "ramo": "moda",
-   "miniatura": "https://app.moviki.com.br/material/capas/ugc-bastidores-bf-brecho.webp",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18110357678617775"
-   },
-   "fb": {
-    "id": "1108712148414772"
-   }
-  },
-  {
-   "quando": "2026-10-31T15:54:00+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Sua pizzaria vende ao vivo no mapa",
-   "peca": "story-pizzaria-ao-vivo",
-   "ramo": "alimentacao",
-   "miniatura": "https://app.moviki.com.br/material/stories/story-pizzaria-ao-vivo.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18090017465689339"
-   },
-   "fb": {
-    "id": "2203459510203907"
    }
   }
  ],

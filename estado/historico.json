@@ -1,5 +1,21 @@
 [
  {
+  "quando": "2026-12-01T12:13:29+00:00",
+  "formato": "story",
+  "descricao": "Padaria: venda ao vivo pelo celular",
+  "media_id": "18111040046457540",
+  "origem": "casa",
+  "peca": "video:video-comercio-padaria",
+  "rede": "instagram",
+  "ramo": "alimentacao",
+  "miniatura": "https://app.moviki.com.br/material/capas/video-comercio-padaria.webp",
+  "tipo": "video",
+  "cta": true,
+  "trilha": "bossa-moderna",
+  "corte": "0.0-19.5",
+  "fb": "2074480699931284"
+ },
+ {
   "quando": "2026-12-01T11:22:21+00:00",
   "formato": "reel",
   "descricao": "Chocolateria: venda ao vivo pelo celular",

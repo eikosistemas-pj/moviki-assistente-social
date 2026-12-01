@@ -1,5 +1,18 @@
 [
  {
+  "quando": "2026-12-01T03:06:51+00:00",
+  "formato": "feed",
+  "descricao": "Conecte-se com quem busca vida natural",
+  "media_id": "18136376563683341",
+  "origem": "casa",
+  "peca": "feed-naturais-loja",
+  "rede": "instagram",
+  "ramo": "naturais",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261201-030632.jpg",
+  "fb": "1312620718595159_122128314099430818",
+  "subtipo": "peca"
+ },
+ {
   "quando": "2026-11-30T23:44:09+00:00",
   "formato": "story",
   "descricao": "Checklist do balcão de live",

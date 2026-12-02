@@ -1,5 +1,19 @@
 [
  {
+  "quando": "2026-12-02T13:58:33+00:00",
+  "formato": "reel",
+  "descricao": "Semijoia na foto não brilha. Na live, brilha.",
+  "media_id": "18123353078027113",
+  "origem": "casa",
+  "peca": "grade:reel-semijoias-ao-vivo-comente",
+  "rede": "instagram",
+  "ramo": "semijoias",
+  "grade": true,
+  "pilar": "ramo",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-semijoias-ao-vivo-comente.jpg",
+  "fb": "1168627029448687"
+ },
+ {
   "quando": "2026-12-02T13:08:44+00:00",
   "formato": "story",
   "descricao": "Sua perfumaria ao vivo no Moviki",

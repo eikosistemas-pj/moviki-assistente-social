@@ -1,5 +1,21 @@
 [
  {
+  "quando": "2026-12-02T16:25:55+00:00",
+  "formato": "story",
+  "descricao": "Loja de shopping: moda — venda ao vivo",
+  "media_id": "18436474027145635",
+  "origem": "casa",
+  "peca": "video:video-shopping-moda",
+  "rede": "instagram",
+  "ramo": "shopping",
+  "miniatura": "https://app.moviki.com.br/material/capas/video-shopping-moda.webp",
+  "tipo": "video",
+  "cta": true,
+  "trilha": "lofi-house",
+  "corte": "0.0-13.4",
+  "fb": "1855967232402005"
+ },
+ {
   "quando": "2026-12-02T13:58:33+00:00",
   "formato": "reel",
   "descricao": "Semijoia na foto não brilha. Na live, brilha.",

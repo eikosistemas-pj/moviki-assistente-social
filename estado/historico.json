@@ -1,5 +1,18 @@
 [
  {
+  "quando": "2026-12-02T17:02:30+00:00",
+  "formato": "feed",
+  "descricao": "Peças automotivas ao vivo, do seu balcão",
+  "media_id": "18039756434849423",
+  "origem": "casa",
+  "peca": "feed-pecas-automotivas",
+  "rede": "instagram",
+  "ramo": "automotivo",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261202-170213.jpg",
+  "fb": "1312620718595159_122128518519430818",
+  "subtipo": "peca"
+ },
+ {
   "quando": "2026-12-02T16:25:55+00:00",
   "formato": "story",
   "descricao": "Loja de shopping: moda — venda ao vivo",

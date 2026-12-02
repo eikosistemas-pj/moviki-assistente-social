@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-01T17:17:15+00:00",
+ "gerado": "2026-12-02T08:48:45+00:00",
  "versao": "2026-11-12-chamada-facebook",
  "contas": {
   "instagram": {
    "usuario": "movikiliveshop",
    "seguidores": 1910,
    "posts": 159,
-   "cota_usada": 5,
+   "cota_usada": 2,
    "cota_total": 100
   },
   "facebook": {
@@ -21,9 +21,9 @@
   "reel": "instagram+facebook"
  },
  "rampa": {
-  "story": "2026-10-12",
   "reel": "2026-10-05",
-  "feed": null
+  "feed": null,
+  "story": "2026-10-12"
  },
  "so_facebook": false,
  "freio": {
@@ -37,22 +37,6 @@
   "ultimo_acionamento": null
  },
  "agenda": [
-  {
-   "dia": "2026-11-24",
-   "hoje": false,
-   "feed": {
-    "esperado": 1,
-    "feito": 0
-   },
-   "story": {
-    "esperado": 2,
-    "feito": 2
-   },
-   "reel": {
-    "esperado": 2,
-    "feito": 2
-   }
-  },
   {
    "dia": "2026-11-25",
    "hoje": false,
@@ -151,7 +135,7 @@
   },
   {
    "dia": "2026-12-01",
-   "hoje": true,
+   "hoje": false,
    "feed": {
     "esperado": 1,
     "feito": 1
@@ -164,40 +148,56 @@
     "esperado": 2,
     "feito": 2
    }
+  },
+  {
+   "dia": "2026-12-02",
+   "hoje": true,
+   "feed": {
+    "esperado": 1,
+    "feito": 0
+   },
+   "story": {
+    "esperado": 2,
+    "feito": 0
+   },
+   "reel": {
+    "esperado": 2,
+    "feito": 0
+   }
   }
  ],
  "totais": {
   "7d": {
    "ig": {
     "story": {
-     "posts": 17,
+     "posts": 15,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 14,
+     "posts": 12,
      "curtidas": 1,
      "comentarios": 0
     },
     "feed": {
-     "posts": 5,
+     "posts": 4,
      "curtidas": 1,
      "comentarios": 0
     }
    },
    "fb": {
     "story": {
-     "posts": 17,
+     "posts": 15,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 14,
+     "posts": 12,
      "curtidas": 0,
      "comentarios": 0
     },
     "feed": {
-     "posts": 5,
+     "posts": 4,
      "curtidas": 0,
      "comentarios": 0
     }
@@ -206,13 +206,13 @@
   "30d": {
    "ig": {
     "story": {
-     "posts": 85,
+     "posts": 82,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 60,
-     "curtidas": 3,
+     "posts": 58,
+     "curtidas": 2,
      "comentarios": 0
     },
     "feed": {
@@ -223,12 +223,12 @@
    },
    "fb": {
     "story": {
-     "posts": 85,
+     "posts": 82,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 60,
+     "posts": 58,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -255,6 +255,11 @@
    "nivel": "atencao",
    "tipo": "faltou_post",
    "texto": "30/11: reel saiu 1 de 2."
+  },
+  {
+   "nivel": "atencao",
+   "tipo": "faltou_post",
+   "texto": "01/12: story saiu 1 de 2."
   }
  ],
  "posts": [
@@ -374,10 +379,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "18251357137309836",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4042153024507192817",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "18251357137309836"
    },
    "fb": {
     "id": "1860247745124007"
@@ -3978,118 +3980,6 @@
    "fb": {
     "id": "2208771913011588"
    }
-  },
-  {
-   "quando": "2026-11-02T02:52:55+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Loja de brinquedos: venda ao vivo pelo celular",
-   "peca": "video:video-comercio-brinquedos",
-   "ramo": "infantil",
-   "miniatura": "https://app.moviki.com.br/material/capas/video-comercio-brinquedos.webp",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18113959990894048"
-   },
-   "fb": {
-    "id": "1658206275704424"
-   }
-  },
-  {
-   "quando": "2026-11-02T01:49:42+00:00",
-   "formato": "reel",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Autopeças: venda ao vivo pelo celular",
-   "peca": "video-comercio-autopecas",
-   "ramo": "automotivo",
-   "miniatura": "https://app.moviki.com.br/material/capas/video-comercio-autopecas.webp",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18109626878218776",
-    "link": "https://www.instagram.com/reel/DfOKe7LjZ2v/",
-    "curtidas": 0,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "973984315404241",
-    "link": "https://www.facebook.com/reel/973984315404241/",
-    "curtidas": 0,
-    "comentarios": 0
-   }
-  },
-  {
-   "quando": "2026-11-01T23:53:43+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Você tem tripé para o celular?",
-   "peca": "pergunta:tripe",
-   "ramo": "geral",
-   "miniatura": "",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18352364248280979"
-   },
-   "fb": {
-    "id": "1140200635175545"
-   }
-  },
-  {
-   "quando": "2026-11-01T20:46:49+00:00",
-   "formato": "reel",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Vai vender por encomenda neste Natal? O Guia FARO mostra a ordem certa.",
-   "peca": "grade:faro-natal-comente",
-   "ramo": "confeitaria",
-   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/faro-natal-comente.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18127658756488335",
-    "link": "https://www.instagram.com/reel/DfNnxcfE_Ga/",
-    "curtidas": 1,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "1478204547519035",
-    "link": "https://www.facebook.com/reel/1478204547519035/",
-    "curtidas": 0,
-    "comentarios": 0
-   }
-  },
-  {
-   "quando": "2026-11-01T19:48:46+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Seu pet shop vende ao vivo no mapa",
-   "peca": "story-petshop-ao-vivo",
-   "ramo": "pet",
-   "miniatura": "https://app.moviki.com.br/material/stories/story-petshop-ao-vivo.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18341325190279335"
-   },
-   "fb": {
-    "id": "1096853009728652"
-   }
   }
  ],
  "seguidores_hist": [
@@ -4482,28 +4372,34 @@
    "ig": 1910,
    "ig_posts": 159,
    "fb": 3
+  },
+  {
+   "dia": "2026-12-02",
+   "ig": 1910,
+   "ig_posts": 159,
+   "fb": 3
   }
  ],
  "seguidores": {
   "atual": 1910,
-  "ganho_7d": 1,
-  "desde_7d": "2026-11-24",
-  "ganho_30d": -89,
-  "desde_30d": "2026-11-01",
+  "ganho_7d": -1,
+  "desde_7d": "2026-11-25",
+  "ganho_30d": -19,
+  "desde_30d": "2026-11-02",
   "metas": [
    {
     "alvo": 5000,
     "ate": "2026-10-28",
     "falta": 3090,
-    "dias": -34,
+    "dias": -35,
     "por_dia": null
    },
    {
     "alvo": 10000,
     "ate": "2026-12-27",
     "falta": 8090,
-    "dias": 26,
-    "por_dia": 311.2
+    "dias": 25,
+    "por_dia": 323.6
    }
   ]
  },
@@ -4546,21 +4442,8 @@
   "live_na_pagina": true,
   "dias": [
    {
-    "dia": "2026-12-01",
-    "hoje": true,
-    "id": "video-comercio-otica",
-    "titulo": "Ótica: venda ao vivo pelo celular",
-    "ramo": "otica",
-    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2F60-video-comercio-otica-A.mp4?alt=media",
-    "capa": "https://app.moviki.com.br/material/capas/video-comercio-otica.webp",
-    "duracao": 40.0,
-    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nÓculos de sol que o cliente só prova na loja. Enquanto isso, o seu cliente de sempre está em casa, com o celular na mão.\n\nCom o Moviki, você abre uma live da sua ótica direto do celular. Prova a armação ao vivo, de frente e de lado, mostra os modelos de perto, tira a dúvida no chat e lança a oferta. E quem prefere ver de perto toca em \"Como chegar\" e vai direto até a sua loja.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #natal #otica #oculos #oculosdegrau",
-    "hashtags": "#moviki #natal #otica #oculos #oculosdegrau",
-    "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-01-video-comercio-otica.mp4"
-   },
-   {
     "dia": "2026-12-02",
-    "hoje": false,
+    "hoje": true,
     "id": "grade:faro-natal-comente",
     "titulo": "Vai vender por encomenda neste Natal? O Guia FARO mostra a ordem certa.",
     "ramo": "confeitaria",
@@ -4636,6 +4519,19 @@
     "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nSua cliente assiste live de maquiagem todo dia — só que na live dos outros, e compra pelo aplicativo sem passar na sua loja.\n\nCom o Moviki, a sua loja abre uma live direto do celular. Mostra a cor na pele, responde \"tem tom mais escuro?\" no chat e lança a oferta. E quem quer testar antes toca em \"Como chegar\" e vai direto até a sua loja.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #natal #salaodebeleza #esteticista #manicure",
     "hashtags": "#moviki #natal #salaodebeleza #esteticista #manicure",
     "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-07-video-comercio-cosmeticos.mp4"
+   },
+   {
+    "dia": "2026-12-08",
+    "hoje": false,
+    "id": "video-comercio-farmacia",
+    "titulo": "Farmácia: venda ao vivo no bairro",
+    "ramo": "farmacia",
+    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fvideo-comercio-farmacia.mp4?alt=media",
+    "capa": "https://app.moviki.com.br/material/capas/video-comercio-farmacia.webp",
+    "duracao": 40.0,
+    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nA rede grande abriu na esquina e o seu cliente de sempre agora compara preço no aplicativo, do sofá de casa.\n\nCom o Moviki, a sua farmácia abre uma live direto do celular. Mostra o protetor solar de perto, responde \"serve pra pele oleosa?\" e \"tem FPS maior?\" no chat e lança a oferta. E quem prefere buscar toca em \"Como chegar\" e vai direto até a sua loja.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #natal #farmacia #drogaria #saude",
+    "hashtags": "#moviki #natal #farmacia #drogaria #saude",
+    "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-08-video-comercio-farmacia.mp4"
    }
   ]
  },

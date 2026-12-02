@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-02T08:48:45+00:00",
+ "gerado": "2026-12-02T22:39:32+00:00",
  "versao": "2026-11-12-chamada-facebook",
  "contas": {
   "instagram": {
    "usuario": "movikiliveshop",
-   "seguidores": 1910,
-   "posts": 159,
-   "cota_usada": 2,
+   "seguidores": 1880,
+   "posts": 162,
+   "cota_usada": 6,
    "cota_total": 100
   },
   "facebook": {
@@ -21,9 +21,9 @@
   "reel": "instagram+facebook"
  },
  "rampa": {
-  "reel": "2026-10-05",
   "feed": null,
-  "story": "2026-10-12"
+  "story": "2026-10-12",
+  "reel": "2026-10-05"
  },
  "so_facebook": false,
  "freio": {
@@ -154,15 +154,15 @@
    "hoje": true,
    "feed": {
     "esperado": 1,
-    "feito": 0
+    "feito": 1
    },
    "story": {
     "esperado": 2,
-    "feito": 0
+    "feito": 3
    },
    "reel": {
     "esperado": 2,
-    "feito": 0
+    "feito": 2
    }
   }
  ],
@@ -170,12 +170,12 @@
   "7d": {
    "ig": {
     "story": {
-     "posts": 15,
+     "posts": 17,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 12,
+     "posts": 14,
      "curtidas": 1,
      "comentarios": 0
     },
@@ -187,12 +187,12 @@
    },
    "fb": {
     "story": {
-     "posts": 15,
+     "posts": 17,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 12,
+     "posts": 14,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -206,12 +206,12 @@
   "30d": {
    "ig": {
     "story": {
-     "posts": 82,
+     "posts": 84,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 58,
+     "posts": 60,
      "curtidas": 2,
      "comentarios": 0
     },
@@ -223,12 +223,12 @@
    },
    "fb": {
     "story": {
-     "posts": 82,
+     "posts": 84,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 58,
+     "posts": 60,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -264,6 +264,154 @@
  ],
  "posts": [
   {
+   "quando": "2026-12-02T18:37:23+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Live curta ou live longa?",
+   "peca": "pergunta:live-curta",
+   "ramo": "geral",
+   "miniatura": "",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18011414660990667",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4043448125585198875",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1163661586147305"
+   }
+  },
+  {
+   "quando": "2026-12-02T17:58:17+00:00",
+   "formato": "reel",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Perfumaria: venda ao vivo pelo celular",
+   "peca": "video-comercio-perfumaria",
+   "ramo": "beleza",
+   "miniatura": "https://app.moviki.com.br/material/capas/video-comercio-perfumaria.webp",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18659822932042962",
+    "link": "https://www.instagram.com/reel/DgdJKoCMsMB/",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "925612380546216",
+    "link": "https://www.facebook.com/reel/925612380546216/",
+    "curtidas": 0,
+    "comentarios": 0
+   }
+  },
+  {
+   "quando": "2026-12-02T17:02:30+00:00",
+   "formato": "feed",
+   "origem": "casa",
+   "subtipo": "peca",
+   "titulo": "Peças automotivas ao vivo, do seu balcão",
+   "peca": "feed-pecas-automotivas",
+   "ramo": "automotivo",
+   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261202-170213.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18039756434849423",
+    "link": "https://www.instagram.com/p/DgdC3BFgGIT/",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1312620718595159_122128518519430818",
+    "link": "https://www.facebook.com/122118442485430818/posts/122128518519430818",
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0
+   }
+  },
+  {
+   "quando": "2026-12-02T16:25:55+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Loja de shopping: moda — venda ao vivo",
+   "peca": "video:video-shopping-moda",
+   "ramo": "shopping",
+   "miniatura": "https://app.moviki.com.br/material/capas/video-shopping-moda.webp",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18436474027145635",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4043381935027005042",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1855967232402005"
+   }
+  },
+  {
+   "quando": "2026-12-02T13:58:33+00:00",
+   "formato": "reel",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Semijoia na foto não brilha. Na live, brilha.",
+   "peca": "grade:reel-semijoias-ao-vivo-comente",
+   "ramo": "semijoias",
+   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-semijoias-ao-vivo-comente.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18123353078027113",
+    "link": "https://www.instagram.com/reel/DgcttE4hgSD/",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1168627029448687",
+    "link": "https://www.facebook.com/reel/1168627029448687/",
+    "curtidas": 0,
+    "comentarios": 0
+   }
+  },
+  {
+   "quando": "2026-12-02T13:08:44+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Sua perfumaria ao vivo no Moviki",
+   "peca": "story-sua-perfumaria-ao-vivo",
+   "ramo": "beleza",
+   "miniatura": "https://app.moviki.com.br/material/stories/story-sua-perfumaria-ao-vivo.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18653210620062621",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4043282720026441264",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "2439392950167195"
+   }
+  },
+  {
    "quando": "2026-12-01T12:13:29+00:00",
    "formato": "story",
    "origem": "casa",
@@ -277,10 +425,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "18111040046457540",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4042530126640394903",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "18111040046457540"
    },
    "fb": {
     "id": "2074480699931284"
@@ -3933,53 +4078,6 @@
    "fb": {
     "id": "2585801458599481"
    }
-  },
-  {
-   "quando": "2026-11-02T21:59:44+00:00",
-   "formato": "feed",
-   "origem": "casa",
-   "subtipo": "peca",
-   "titulo": "Black Friday ao vivo: Pix dentro da live",
-   "peca": "bf-pix-feed",
-   "ramo": "geral",
-   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261102-215926.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18092642999215855",
-    "link": "https://www.instagram.com/p/DfQVB2Ul_Q_/",
-    "curtidas": 0,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "1312620718595159_122124246375430818",
-    "link": "https://www.facebook.com/122118442485430818/posts/122124246375430818",
-    "curtidas": 0,
-    "comentarios": 0,
-    "compartilhamentos": 0
-   }
-  },
-  {
-   "quando": "2026-11-02T20:37:50+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Hamburgueria: o lanche saindo da chapa, ao vivo",
-   "peca": "story-hamburgueria-ao-vivo",
-   "ramo": "alimentacao",
-   "miniatura": "https://app.moviki.com.br/material/stories/story-hamburgueria-ao-vivo.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18117328811024234"
-   },
-   "fb": {
-    "id": "2208771913011588"
-   }
   }
  ],
  "seguidores_hist": [
@@ -4375,31 +4473,31 @@
   },
   {
    "dia": "2026-12-02",
-   "ig": 1910,
-   "ig_posts": 159,
+   "ig": 1880,
+   "ig_posts": 162,
    "fb": 3
   }
  ],
  "seguidores": {
-  "atual": 1910,
-  "ganho_7d": -1,
+  "atual": 1880,
+  "ganho_7d": -31,
   "desde_7d": "2026-11-25",
-  "ganho_30d": -19,
+  "ganho_30d": -49,
   "desde_30d": "2026-11-02",
   "metas": [
    {
     "alvo": 5000,
     "ate": "2026-10-28",
-    "falta": 3090,
+    "falta": 3120,
     "dias": -35,
     "por_dia": null
    },
    {
     "alvo": 10000,
     "ate": "2026-12-27",
-    "falta": 8090,
+    "falta": 8120,
     "dias": 25,
-    "por_dia": 323.6
+    "por_dia": 324.8
    }
   ]
  },

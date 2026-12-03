@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-02T22:39:32+00:00",
+ "gerado": "2026-12-03T13:16:10+00:00",
  "versao": "2026-11-12-chamada-facebook",
  "contas": {
   "instagram": {
@@ -21,8 +21,8 @@
   "reel": "instagram+facebook"
  },
  "rampa": {
-  "feed": null,
   "story": "2026-10-12",
+  "feed": null,
   "reel": "2026-10-05"
  },
  "so_facebook": false,
@@ -37,22 +37,6 @@
   "ultimo_acionamento": null
  },
  "agenda": [
-  {
-   "dia": "2026-11-25",
-   "hoje": false,
-   "feed": {
-    "esperado": 1,
-    "feito": 2
-   },
-   "story": {
-    "esperado": 2,
-    "feito": 2
-   },
-   "reel": {
-    "esperado": 2,
-    "feito": 2
-   }
-  },
   {
    "dia": "2026-11-26",
    "hoje": false,
@@ -151,7 +135,7 @@
   },
   {
    "dia": "2026-12-02",
-   "hoje": true,
+   "hoje": false,
    "feed": {
     "esperado": 1,
     "feito": 1
@@ -164,6 +148,22 @@
     "esperado": 2,
     "feito": 2
    }
+  },
+  {
+   "dia": "2026-12-03",
+   "hoje": true,
+   "feed": {
+    "esperado": 1,
+    "feito": 0
+   },
+   "story": {
+    "esperado": 2,
+    "feito": 1
+   },
+   "reel": {
+    "esperado": 2,
+    "feito": 0
+   }
   }
  ],
  "totais": {
@@ -175,7 +175,7 @@
      "comentarios": 0
     },
     "reel": {
-     "posts": 14,
+     "posts": 12,
      "curtidas": 1,
      "comentarios": 0
     },
@@ -192,7 +192,7 @@
      "comentarios": 0
     },
     "reel": {
-     "posts": 14,
+     "posts": 12,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -206,12 +206,12 @@
   "30d": {
    "ig": {
     "story": {
-     "posts": 84,
+     "posts": 83,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 60,
+     "posts": 58,
      "curtidas": 2,
      "comentarios": 0
     },
@@ -223,12 +223,12 @@
    },
    "fb": {
     "story": {
-     "posts": 84,
+     "posts": 83,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 60,
+     "posts": 58,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -244,25 +244,38 @@
   {
    "nivel": "atencao",
    "tipo": "faltou_post",
-   "texto": "30/11: feed saiu 0 de 1."
-  },
-  {
-   "nivel": "atencao",
-   "tipo": "faltou_post",
-   "texto": "30/11: story saiu 1 de 2."
-  },
-  {
-   "nivel": "atencao",
-   "tipo": "faltou_post",
-   "texto": "30/11: reel saiu 1 de 2."
-  },
-  {
-   "nivel": "atencao",
-   "tipo": "faltou_post",
    "texto": "01/12: story saiu 1 de 2."
+  },
+  {
+   "nivel": "atencao",
+   "tipo": "grade",
+   "texto": "Grade: Vai vender por encomenda neste Natal? O Guia FARO mostra a ordem certa. sai de circulação em 10/12. Renove ou deixe vencer."
   }
  ],
  "posts": [
+  {
+   "quando": "2026-12-03T12:56:28+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Sua loja de cosméticos ao vivo no Moviki",
+   "peca": "story-loja-cosmeticos-ao-vivo",
+   "ramo": "beleza",
+   "miniatura": "https://app.moviki.com.br/material/stories/story-loja-cosmeticos-ao-vivo.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "17922248991516762",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4044001326202826237",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1911310993634336"
+   }
+  },
   {
    "quando": "2026-12-02T18:37:23+00:00",
    "formato": "story",
@@ -402,10 +415,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "18653210620062621",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4043282720026441264",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "18653210620062621"
    },
    "fb": {
     "id": "2439392950167195"
@@ -3986,98 +3996,6 @@
    "fb": {
     "id": "2027645094859264"
    }
-  },
-  {
-   "quando": "2026-11-03T03:42:34+00:00",
-   "formato": "reel",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Do escritório, ela comprou o presente sem abrir nenhum site.",
-   "peca": "grade:ugc-bastidores-presentes",
-   "ramo": "casa",
-   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/ugc-bastidores-presentes.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18011923758006634",
-    "link": "https://www.instagram.com/reel/DfQ8MtzkjfN/",
-    "curtidas": 0,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "1146959511216142",
-    "link": "https://www.facebook.com/reel/1146959511216142/",
-    "curtidas": 0,
-    "comentarios": 0
-   }
-  },
-  {
-   "quando": "2026-11-03T02:40:53+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Boutique de bairro: venda ao vivo pelo celular",
-   "peca": "video:video-comercio-boutique",
-   "ramo": "moda",
-   "miniatura": "https://app.moviki.com.br/material/capas/video-comercio-boutique.webp",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18107452928257371"
-   },
-   "fb": {
-    "id": "29396050169988954"
-   }
-  },
-  {
-   "quando": "2026-11-02T23:47:59+00:00",
-   "formato": "reel",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Games e informática: venda ao vivo pelo celular",
-   "peca": "video-comercio-games",
-   "ramo": "eletronicos",
-   "miniatura": "https://app.moviki.com.br/material/capas/video-comercio-games.webp",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "17966790600215543",
-    "link": "https://www.instagram.com/reel/DfQhWZpDXxx/",
-    "curtidas": 0,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "1678237773961889",
-    "link": "https://www.facebook.com/reel/1678237773961889/",
-    "curtidas": 0,
-    "comentarios": 0
-   }
-  },
-  {
-   "quando": "2026-11-02T23:09:05+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Em que cidade fica a sua loja?",
-   "peca": "pergunta:cidade",
-   "ramo": "geral",
-   "miniatura": "",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "17956090929297242"
-   },
-   "fb": {
-    "id": "2585801458599481"
-   }
   }
  ],
  "seguidores_hist": [
@@ -4476,28 +4394,34 @@
    "ig": 1880,
    "ig_posts": 162,
    "fb": 3
+  },
+  {
+   "dia": "2026-12-03",
+   "ig": 1880,
+   "ig_posts": 162,
+   "fb": 3
   }
  ],
  "seguidores": {
   "atual": 1880,
   "ganho_7d": -31,
-  "desde_7d": "2026-11-25",
-  "ganho_30d": -49,
-  "desde_30d": "2026-11-02",
+  "desde_7d": "2026-11-26",
+  "ganho_30d": -58,
+  "desde_30d": "2026-11-03",
   "metas": [
    {
     "alvo": 5000,
     "ate": "2026-10-28",
     "falta": 3120,
-    "dias": -35,
+    "dias": -36,
     "por_dia": null
    },
    {
     "alvo": 10000,
     "ate": "2026-12-27",
     "falta": 8120,
-    "dias": 25,
-    "por_dia": 324.8
+    "dias": 24,
+    "por_dia": 338.3
    }
   ]
  },
@@ -4540,22 +4464,8 @@
   "live_na_pagina": true,
   "dias": [
    {
-    "dia": "2026-12-02",
-    "hoje": true,
-    "id": "grade:faro-natal-comente",
-    "titulo": "Vai vender por encomenda neste Natal? O Guia FARO mostra a ordem certa.",
-    "ramo": "confeitaria",
-    "video": "https://app.moviki.com.br/faro/natal-por-encomenda/tiktok-mande-natal.mp4",
-    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/faro-natal-comente.jpg",
-    "duracao": null,
-    "legenda": "📩 Mande NATAL no direct que eu te mando o link do Guia FARO.\n\nVai vender doce, panetone ou prato da ceia por encomenda neste Natal? 🎄\n\nO Guia FARO mostra a ordem certa: o cardápio que dá para fazer em lote, a lei e o rótulo, o preço com o seu tempo na conta, quantas encomendas você aguenta, o sinal no Pix e a entrega sem correria.\n\nLeitura no celular, PDF, audiobook e checklist. Você tem 7 dias para desistir se não servir.\n\n#moviki #natal #pequenonegocio #empreendedor #comerciolocal",
-    "hashtags": "#moviki #natal #pequenonegocio #empreendedor #comerciolocal",
-    "sem_cartela": true,
-    "palavra": "NATAL"
-   },
-   {
     "dia": "2026-12-03",
-    "hoje": false,
+    "hoje": true,
     "id": "video-comercio-presentes",
     "titulo": "Loja de presentes: venda ao vivo pelo celular",
     "ramo": "casa",
@@ -4630,6 +4540,19 @@
     "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nA rede grande abriu na esquina e o seu cliente de sempre agora compara preço no aplicativo, do sofá de casa.\n\nCom o Moviki, a sua farmácia abre uma live direto do celular. Mostra o protetor solar de perto, responde \"serve pra pele oleosa?\" e \"tem FPS maior?\" no chat e lança a oferta. E quem prefere buscar toca em \"Como chegar\" e vai direto até a sua loja.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #natal #farmacia #drogaria #saude",
     "hashtags": "#moviki #natal #farmacia #drogaria #saude",
     "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-08-video-comercio-farmacia.mp4"
+   },
+   {
+    "dia": "2026-12-09",
+    "hoje": false,
+    "id": "video-comercio-autopecas",
+    "titulo": "Autopeças: venda ao vivo pelo celular",
+    "ramo": "automotivo",
+    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fvideo-comercio-autopecas.mp4?alt=media",
+    "capa": "https://app.moviki.com.br/material/capas/video-comercio-autopecas.webp",
+    "duracao": 40.0,
+    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nTrês ligações pra saber se tem a peça, e o cliente desiste. Enquanto isso, o seu cliente de sempre está em casa, com o celular na mão.\n\nCom o Moviki, você abre uma live da sua loja direto do celular. Mostra a peça na mão, confirma no chat se serve no carro do cliente, separa pra retirada e lança a oferta. E quem prefere buscar toca em \"Como chegar\" e vai direto até a sua loja.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #natal #oficinamecanica #lavajato #motopecas",
+    "hashtags": "#moviki #natal #oficinamecanica #lavajato #motopecas",
+    "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-09-video-comercio-autopecas.mp4"
    }
   ]
  },
@@ -4639,6 +4562,12 @@
   "no_ar": 21,
   "com_erro": 0,
   "proximos": [],
-  "vencendo": []
+  "vencendo": [
+   {
+    "id": "faro-natal-comente",
+    "titulo": "Vai vender por encomenda neste Natal? O Guia FARO mostra a ordem certa.",
+    "ate": "2026-12-10"
+   }
+  ]
  }
 }

@@ -1,5 +1,20 @@
 [
  {
+  "quando": "2026-12-03T12:56:28+00:00",
+  "formato": "story",
+  "descricao": "Sua loja de cosméticos ao vivo no Moviki",
+  "media_id": "17922248991516762",
+  "origem": "casa",
+  "peca": "story-loja-cosmeticos-ao-vivo",
+  "rede": "instagram",
+  "ramo": "beleza",
+  "miniatura": "https://app.moviki.com.br/material/stories/story-loja-cosmeticos-ao-vivo.jpg",
+  "tipo": "arte",
+  "cta": false,
+  "trilha": "tech-energia",
+  "fb": "1911310993634336"
+ },
+ {
   "quando": "2026-12-02T18:37:23+00:00",
   "formato": "story",
   "descricao": "Live curta ou live longa?",

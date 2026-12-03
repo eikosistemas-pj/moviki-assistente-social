@@ -1,5 +1,18 @@
 [
  {
+  "quando": "2026-12-03T15:25:56+00:00",
+  "formato": "feed",
+  "descricao": "Produtos naturais em movimento",
+  "media_id": "18480407842187569",
+  "origem": "casa",
+  "peca": "feed-naturais-atendente",
+  "rede": "instagram",
+  "ramo": "naturais",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261203-152540.jpg",
+  "fb": "1312620718595159_122128647969430818",
+  "subtipo": "peca"
+ },
+ {
   "quando": "2026-12-03T12:56:28+00:00",
   "formato": "story",
   "descricao": "Sua loja de cosméticos ao vivo no Moviki",

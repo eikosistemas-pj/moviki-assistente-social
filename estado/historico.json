@@ -1,5 +1,21 @@
 [
  {
+  "quando": "2026-12-04T11:46:52+00:00",
+  "formato": "story",
+  "descricao": "Loja de shopping: calçados e esportes — venda ao vivo",
+  "media_id": "18027641246714169",
+  "origem": "casa",
+  "peca": "video:video-shopping-esportes",
+  "rede": "instagram",
+  "ramo": "shopping",
+  "miniatura": "https://app.moviki.com.br/material/capas/video-shopping-esportes.webp",
+  "tipo": "video",
+  "cta": true,
+  "trilha": "lofi-house",
+  "corte": "0.0-15.9",
+  "fb": "2581595585641710"
+ },
+ {
   "quando": "2026-12-04T11:20:17+00:00",
   "formato": "reel",
   "descricao": "Eletroportáteis: venda ao vivo pelo celular",

@@ -1,5 +1,18 @@
 [
  {
+  "quando": "2026-12-04T10:49:19+00:00",
+  "formato": "feed",
+  "descricao": "Peças e acessórios de moto ao vivo",
+  "media_id": "17893058715687794",
+  "origem": "casa",
+  "peca": "feed-moto-pecas-acessorios",
+  "rede": "instagram",
+  "ramo": "automotivo",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261204-104900.jpg",
+  "fb": "1312620718595159_122128749825430818",
+  "subtipo": "peca"
+ },
+ {
   "quando": "2026-12-03T22:21:46+00:00",
   "formato": "story",
   "descricao": "Cosméticos ao vivo no Moviki",

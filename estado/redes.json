@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-03T13:16:10+00:00",
+ "gerado": "2026-12-04T01:57:07+00:00",
  "versao": "2026-11-12-chamada-facebook",
  "contas": {
   "instagram": {
    "usuario": "movikiliveshop",
    "seguidores": 1880,
-   "posts": 162,
-   "cota_usada": 6,
+   "posts": 165,
+   "cota_usada": 7,
    "cota_total": 100
   },
   "facebook": {
@@ -21,8 +21,8 @@
   "reel": "instagram+facebook"
  },
  "rampa": {
-  "story": "2026-10-12",
   "feed": null,
+  "story": "2026-10-12",
   "reel": "2026-10-05"
  },
  "so_facebook": false,
@@ -154,15 +154,15 @@
    "hoje": true,
    "feed": {
     "esperado": 1,
-    "feito": 0
+    "feito": 1
    },
    "story": {
     "esperado": 2,
-    "feito": 1
+    "feito": 4
    },
    "reel": {
     "esperado": 2,
-    "feito": 0
+    "feito": 2
    }
   }
  ],
@@ -170,34 +170,34 @@
   "7d": {
    "ig": {
     "story": {
-     "posts": 17,
+     "posts": 18,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 12,
+     "posts": 13,
      "curtidas": 1,
      "comentarios": 0
     },
     "feed": {
-     "posts": 4,
+     "posts": 5,
      "curtidas": 1,
      "comentarios": 0
     }
    },
    "fb": {
     "story": {
-     "posts": 17,
+     "posts": 18,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 12,
+     "posts": 13,
      "curtidas": 0,
      "comentarios": 0
     },
     "feed": {
-     "posts": 4,
+     "posts": 5,
      "curtidas": 0,
      "comentarios": 0
     }
@@ -211,7 +211,7 @@
      "comentarios": 0
     },
     "reel": {
-     "posts": 58,
+     "posts": 59,
      "curtidas": 2,
      "comentarios": 0
     },
@@ -228,7 +228,7 @@
      "comentarios": 0
     },
     "reel": {
-     "posts": 58,
+     "posts": 59,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -253,6 +253,154 @@
   }
  ],
  "posts": [
+  {
+   "quando": "2026-12-03T22:21:46+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Cosméticos ao vivo no Moviki",
+   "peca": "story-cosmeticos-ao-vivo",
+   "ramo": "beleza",
+   "miniatura": "https://app.moviki.com.br/material/stories/story-cosmeticos-ao-vivo.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18120439403037058",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4044285825184502613",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1133810659473061"
+   }
+  },
+  {
+   "quando": "2026-12-03T21:49:26+00:00",
+   "formato": "reel",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Ótica: venda ao vivo pelo celular",
+   "peca": "video-comercio-otica",
+   "ramo": "otica",
+   "miniatura": "https://app.moviki.com.br/material/capas/video-comercio-otica.webp",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18417208669092931",
+    "link": "https://www.instagram.com/reel/DggIXS4BRky/",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1431443302075318",
+    "link": "https://www.facebook.com/reel/1431443302075318/",
+    "curtidas": 0,
+    "comentarios": 0
+   }
+  },
+  {
+   "quando": "2026-12-03T20:47:36+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "O que o cliente mais pergunta?",
+   "peca": "pergunta:pergunta-repetida",
+   "ramo": "geral",
+   "miniatura": "",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18141511339643023",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4044238434972626718",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1147636221295440"
+   }
+  },
+  {
+   "quando": "2026-12-03T18:19:42+00:00",
+   "formato": "reel",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Autopeças: venda ao vivo pelo celular",
+   "peca": "video-comercio-autopecas",
+   "ramo": "automotivo",
+   "miniatura": "https://app.moviki.com.br/material/capas/video-comercio-autopecas.webp",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "17889711723502241",
+    "link": "https://www.instagram.com/reel/DgfwaQHBs14/",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "2221052412621512",
+    "link": "https://www.facebook.com/reel/2221052412621512/",
+    "curtidas": 0,
+    "comentarios": 0
+   }
+  },
+  {
+   "quando": "2026-12-03T17:21:27+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Na foto, ninguém sabe se o peitoral serve. Na live, a loja mostra.",
+   "peca": "video:video-pet-ao-vivo",
+   "ramo": "pet",
+   "miniatura": "https://app.moviki.com.br/material/capas/reel-pet-ao-vivo.webp",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18018983195988971",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4044134680269441732",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1722361072894108"
+   }
+  },
+  {
+   "quando": "2026-12-03T15:25:56+00:00",
+   "formato": "feed",
+   "origem": "casa",
+   "subtipo": "peca",
+   "titulo": "Produtos naturais em movimento",
+   "peca": "feed-naturais-atendente",
+   "ramo": "naturais",
+   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261203-152540.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18480407842187569",
+    "link": "https://www.instagram.com/p/Dgfcmz8jbkU/",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1312620718595159_122128647969430818",
+    "link": "https://www.facebook.com/122118442485430818/posts/122128647969430818",
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0
+   }
+  },
   {
    "quando": "2026-12-03T12:56:28+00:00",
    "formato": "story",
@@ -290,10 +438,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "18011414660990667",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4043448125585198875",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "18011414660990667"
    },
    "fb": {
     "id": "1163661586147305"
@@ -366,10 +511,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "18436474027145635",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4043381935027005042",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "18436474027145635"
    },
    "fb": {
     "id": "1855967232402005"
@@ -3883,119 +4025,6 @@
     "curtidas": 0,
     "comentarios": 0
    }
-  },
-  {
-   "quando": "2026-11-04T01:37:24+00:00",
-   "formato": "feed",
-   "origem": "casa",
-   "subtipo": "peca",
-   "titulo": "Venda óculos ao vivo no Moviki",
-   "peca": "feed-oculos-venda-ao-vivo",
-   "ramo": "otica",
-   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261104-013711.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "17942397006390240",
-    "link": "https://www.instagram.com/p/DfTSvTZl18c/",
-    "curtidas": 0,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "1312620718595159_122124387015430818",
-    "link": "https://www.facebook.com/122118442485430818/posts/122124387015430818",
-    "curtidas": 0,
-    "comentarios": 0,
-    "compartilhamentos": 0
-   }
-  },
-  {
-   "quando": "2026-11-04T00:53:12+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Cosméticos: venda ao vivo pelo celular",
-   "peca": "video:video-comercio-cosmeticos",
-   "ramo": "beleza",
-   "miniatura": "https://app.moviki.com.br/material/capas/video-comercio-cosmeticos.webp",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18108067697637963"
-   },
-   "fb": {
-    "id": "1800982211052885"
-   }
-  },
-  {
-   "quando": "2026-11-03T21:55:21+00:00",
-   "formato": "reel",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Black Friday ao vivo: comece hoje.",
-   "peca": "grade:bf-comece-hoje",
-   "ramo": "geral",
-   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/bf-comece-hoje.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18346124230287142",
-    "link": "https://www.instagram.com/reel/DfS5PDKiprl/",
-    "curtidas": 0,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "1479706557387157",
-    "link": "https://www.facebook.com/reel/1479706557387157/",
-    "curtidas": 0,
-    "comentarios": 0
-   }
-  },
-  {
-   "quando": "2026-11-03T20:59:54+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "O seu cliente já desistiu no carrinho?",
-   "peca": "pergunta:carrinho",
-   "ramo": "geral",
-   "miniatura": "",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18117973837954355"
-   },
-   "fb": {
-    "id": "4624296031151183"
-   }
-  },
-  {
-   "quando": "2026-11-03T18:06:03+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Seu hambúrguer no mapa e em vídeo",
-   "peca": "story-hamburguer-no-mapa",
-   "ramo": "alimentacao",
-   "miniatura": "https://app.moviki.com.br/material/stories/story-hamburguer-no-mapa.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18133525147759572"
-   },
-   "fb": {
-    "id": "2027645094859264"
-   }
   }
  ],
  "seguidores_hist": [
@@ -4398,7 +4427,7 @@
   {
    "dia": "2026-12-03",
    "ig": 1880,
-   "ig_posts": 162,
+   "ig_posts": 165,
    "fb": 3
   }
  ],

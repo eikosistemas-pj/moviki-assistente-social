@@ -1,5 +1,19 @@
 [
  {
+  "quando": "2026-12-04T23:21:04+00:00",
+  "formato": "reel",
+  "descricao": "Bolsa na foto não mostra o que cabe dentro. Na live, mostra.",
+  "media_id": "18121741060968115",
+  "origem": "casa",
+  "peca": "grade:reel-bolsas-ao-vivo-comente",
+  "rede": "instagram",
+  "ramo": "bolsas",
+  "grade": true,
+  "pilar": "ramo",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-bolsas-ao-vivo-comente.jpg",
+  "fb": "1709419944233856"
+ },
+ {
   "quando": "2026-12-04T22:31:12+00:00",
   "formato": "story",
   "descricao": "Se pudesse mostrar só 1 produto ao vivo hoje, qual seria?",

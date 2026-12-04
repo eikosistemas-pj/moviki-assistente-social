@@ -1,5 +1,18 @@
 [
  {
+  "quando": "2026-12-04T22:20:35+00:00",
+  "formato": "feed",
+  "descricao": "Sua loja de suplementos ao vivo",
+  "media_id": "18135973099834324",
+  "origem": "casa",
+  "peca": "feed-suplementos-academia",
+  "rede": "instagram",
+  "ramo": "naturais",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261204-222021.jpg",
+  "fb": "1312620718595159_122128811721430818",
+  "subtipo": "peca"
+ },
+ {
   "quando": "2026-12-04T19:36:01+00:00",
   "formato": "story",
   "descricao": "Checklist do balcão de live",

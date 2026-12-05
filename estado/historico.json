@@ -1,5 +1,19 @@
 [
  {
+  "quando": "2026-12-05T04:00:41+00:00",
+  "formato": "reel",
+  "descricao": "Açaí na foto não mostra o creme. Na live, dá água na boca.",
+  "media_id": "18152221156533112",
+  "origem": "casa",
+  "peca": "grade:reel-acai-ao-vivo-comente",
+  "rede": "instagram",
+  "ramo": "acai",
+  "grade": true,
+  "pilar": "ramo",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-acai-ao-vivo-comente.jpg",
+  "fb": "1108074498853925"
+ },
+ {
   "quando": "2026-12-05T02:41:20+00:00",
   "formato": "story",
   "descricao": "Cosmético na foto não tira dúvida. Na live, tira.",

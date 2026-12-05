@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-05T08:57:50+00:00",
+ "gerado": "2026-12-05T19:12:20+00:00",
  "versao": "2026-11-12-chamada-facebook",
  "contas": {
   "instagram": {
    "usuario": "movikiliveshop",
-   "seguidores": 1879,
+   "seguidores": 1878,
    "posts": 170,
-   "cota_usada": 9,
+   "cota_usada": 7,
    "cota_total": 100
   },
   "facebook": {
@@ -21,9 +21,9 @@
   "reel": "instagram+facebook"
  },
  "rampa": {
-  "feed": null,
+  "story": "2026-10-12",
   "reel": "2026-10-05",
-  "story": "2026-10-12"
+  "feed": null
  },
  "so_facebook": false,
  "freio": {
@@ -158,7 +158,7 @@
    },
    "story": {
     "esperado": 2,
-    "feito": 0
+    "feito": 1
    },
    "reel": {
     "esperado": 2,
@@ -169,14 +169,14 @@
  "totais": {
   "7d": {
    "ig": {
-    "reel": {
-     "posts": 13,
-     "curtidas": 2,
-     "comentarios": 0
-    },
     "story": {
      "posts": 19,
      "curtidas": 0,
+     "comentarios": 0
+    },
+    "reel": {
+     "posts": 13,
+     "curtidas": 2,
      "comentarios": 0
     },
     "feed": {
@@ -186,13 +186,13 @@
     }
    },
    "fb": {
-    "reel": {
-     "posts": 13,
+    "story": {
+     "posts": 19,
      "curtidas": 0,
      "comentarios": 0
     },
-    "story": {
-     "posts": 19,
+    "reel": {
+     "posts": 13,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -205,14 +205,14 @@
   },
   "30d": {
    "ig": {
-    "reel": {
-     "posts": 59,
-     "curtidas": 3,
-     "comentarios": 0
-    },
     "story": {
      "posts": 84,
      "curtidas": 0,
+     "comentarios": 0
+    },
+    "reel": {
+     "posts": 59,
+     "curtidas": 3,
      "comentarios": 0
     },
     "feed": {
@@ -222,13 +222,13 @@
     }
    },
    "fb": {
-    "reel": {
-     "posts": 59,
+    "story": {
+     "posts": 84,
      "curtidas": 0,
      "comentarios": 0
     },
-    "story": {
-     "posts": 84,
+    "reel": {
+     "posts": 59,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -248,6 +248,29 @@
   }
  ],
  "posts": [
+  {
+   "quando": "2026-12-05T19:06:31+00:00",
+   "formato": "story",
+   "origem": "criador",
+   "subtipo": null,
+   "titulo": "Moviki é sensacional !!!!",
+   "peca": "c:mp7RoQriVJGxLl3HKpd6",
+   "ramo": "geral",
+   "miniatura": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/criadores%2FzEi14ouOAFUSeWb0dgeYEB7trCc2%2F1790130022508-67rt01.png?alt=media&token=05c3a960-112f-4b61-9796-cc757def2957",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18129323932907007",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4045637082560490090",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1132250779641288"
+   }
+  },
   {
    "quando": "2026-12-05T04:00:41+00:00",
    "formato": "reel",
@@ -387,10 +410,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "18125822729516385",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4044927193557291201",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "18125822729516385"
    },
    "fb": {
     "id": "1126431800198470"
@@ -410,10 +430,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "18027641246714169",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4044691089237994386",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "18027641246714169"
    },
    "fb": {
     "id": "2581595585641710"
@@ -4047,26 +4064,6 @@
    "fb": {
     "id": "1646275603569330"
    }
-  },
-  {
-   "quando": "2026-11-05T18:20:24+00:00",
-   "formato": "story",
-   "origem": "criador",
-   "subtipo": null,
-   "titulo": "Moviki é sensacional !!!!",
-   "peca": "c:mp7RoQriVJGxLl3HKpd6",
-   "ramo": "geral",
-   "miniatura": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/criadores%2FzEi14ouOAFUSeWb0dgeYEB7trCc2%2F1790130022508-67rt01.png?alt=media&token=05c3a960-112f-4b61-9796-cc757def2957",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18138334345679373"
-   },
-   "fb": {
-    "id": "3387002958164078"
-   }
   }
  ],
  "seguidores_hist": [
@@ -4480,31 +4477,31 @@
   },
   {
    "dia": "2026-12-05",
-   "ig": 1879,
+   "ig": 1878,
    "ig_posts": 170,
    "fb": 3
   }
  ],
  "seguidores": {
-  "atual": 1879,
-  "ganho_7d": -31,
+  "atual": 1878,
+  "ganho_7d": -32,
   "desde_7d": "2026-11-28",
-  "ganho_30d": -54,
+  "ganho_30d": -55,
   "desde_30d": "2026-11-05",
   "metas": [
    {
     "alvo": 5000,
     "ate": "2026-10-28",
-    "falta": 3121,
+    "falta": 3122,
     "dias": -38,
     "por_dia": null
    },
    {
     "alvo": 10000,
     "ate": "2026-12-27",
-    "falta": 8121,
+    "falta": 8122,
     "dias": 22,
-    "por_dia": 369.1
+    "por_dia": 369.2
    }
   ]
  },

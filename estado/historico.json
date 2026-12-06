@@ -1,5 +1,20 @@
 [
  {
+  "quando": "2026-12-06T22:24:49+00:00",
+  "formato": "story",
+  "descricao": "Em que cidade fica a sua loja?",
+  "media_id": "17968695015220253",
+  "origem": "casa",
+  "peca": "pergunta:cidade",
+  "rede": "instagram",
+  "ramo": "geral",
+  "miniatura": "",
+  "tipo": "pergunta",
+  "cta": false,
+  "trilha": "tech-energia",
+  "fb": "1096596316738425"
+ },
+ {
   "quando": "2026-12-06T18:57:56+00:00",
   "formato": "story",
   "descricao": "Sua loja de utensílios ao vivo no Moviki",

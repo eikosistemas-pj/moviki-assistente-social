@@ -1,5 +1,19 @@
 [
  {
+  "quando": "2026-12-06T03:36:01+00:00",
+  "formato": "reel",
+  "descricao": "Tênis na foto não mostra a sola. Na live, mostra.",
+  "media_id": "18132107182854111",
+  "origem": "casa",
+  "peca": "grade:reel-calcados-ao-vivo-comente",
+  "rede": "instagram",
+  "ramo": "calcados",
+  "grade": true,
+  "pilar": "ramo",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-calcados-ao-vivo-comente.jpg",
+  "fb": "1762540018637315"
+ },
+ {
   "quando": "2026-12-06T01:57:22+00:00",
   "formato": "story",
   "descricao": "Açaí na foto não mostra o creme. Na live, dá água na boca.",

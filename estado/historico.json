@@ -1,5 +1,19 @@
 [
  {
+  "quando": "2026-12-06T22:56:54+00:00",
+  "formato": "reel",
+  "descricao": "Foto não mostra se o sofá cabe na sala. Na live, mostra.",
+  "media_id": "18113673464461602",
+  "origem": "casa",
+  "peca": "grade:reel-moveis-ao-vivo-comente",
+  "rede": "instagram",
+  "ramo": "moveis",
+  "grade": true,
+  "pilar": "ramo",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-moveis-ao-vivo-comente.jpg",
+  "fb": "1653673313222967"
+ },
+ {
   "quando": "2026-12-06T22:24:49+00:00",
   "formato": "story",
   "descricao": "Em que cidade fica a sua loja?",

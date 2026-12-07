@@ -1,5 +1,23 @@
 [
  {
+  "quando": "2026-12-07T02:07:41+00:00",
+  "formato": "story",
+  "descricao": "Live da sua loja, sem precisar de seguidores",
+  "media_id": "18123402208953638",
+  "origem": "casa",
+  "peca": "video:grade:video-live-sem-seguidores",
+  "rede": "instagram",
+  "ramo": "geral",
+  "grade": true,
+  "pilar": "serie-live",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/video-live-sem-seguidores.jpg",
+  "tipo": "video",
+  "cta": true,
+  "trilha": "acustico-feliz",
+  "corte": "0.0-13.8",
+  "fb": "1786369022425552"
+ },
+ {
   "quando": "2026-12-06T22:56:54+00:00",
   "formato": "reel",
   "descricao": "Foto não mostra se o sofá cabe na sala. Na live, mostra.",

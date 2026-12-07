@@ -1,5 +1,19 @@
 [
  {
+  "quando": "2026-12-07T03:57:22+00:00",
+  "formato": "reel",
+  "descricao": "Vai vender por encomenda neste Natal? O Guia FARO mostra a ordem certa.",
+  "media_id": "17918130741569106",
+  "origem": "casa",
+  "peca": "grade:faro-natal-comente",
+  "rede": "instagram",
+  "ramo": "confeitaria",
+  "grade": true,
+  "pilar": "faro",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/faro-natal-comente.jpg",
+  "fb": "1946112090133402"
+ },
+ {
   "quando": "2026-12-07T02:07:41+00:00",
   "formato": "story",
   "descricao": "Live da sua loja, sem precisar de seguidores",

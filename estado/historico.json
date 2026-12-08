@@ -1,5 +1,19 @@
 [
  {
+  "quando": "2026-12-08T05:13:38+00:00",
+  "formato": "reel",
+  "descricao": "Cosmético na foto não tira dúvida. Na live, tira.",
+  "media_id": "17960970969291934",
+  "origem": "casa",
+  "peca": "grade:reel-cosmeticos-ao-vivo-comente",
+  "rede": "instagram",
+  "ramo": "cosmeticos",
+  "grade": true,
+  "pilar": "ramo",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-cosmeticos-ao-vivo-comente.jpg",
+  "fb": "3355119111349235"
+ },
+ {
   "quando": "2026-12-08T02:36:32+00:00",
   "formato": "feed",
   "descricao": "Sua loja de peças de moto no mapa",

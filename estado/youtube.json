@@ -617,6 +617,18 @@
    "capa": false,
    "na_playlist": true,
    "robo": "2026-10-22-youtube"
+  },
+  "video-moda-ao-vivo": {
+   "yt": "8F1XFOawxa4",
+   "quando": "2026-12-08T03:46:57+00:00",
+   "visibilidade": "private",
+   "titulo": "Roupa no cabide não mostra o caimento. Na live, mostra | Live shop | Moviki",
+   "comentario": "Tudo sobre live shop, com o passo a passo: https://www.moviki.com.br/live-shop\nTeste grátis de 30 dias, sem cartão.",
+   "playlist": "PLCJc5gL33i04",
+   "origem": "material",
+   "capa": false,
+   "na_playlist": true,
+   "robo": "2026-10-22-youtube"
   }
  }
 }

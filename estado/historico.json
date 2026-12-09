@@ -1,5 +1,18 @@
 [
  {
+  "quando": "2026-12-09T06:00:44+00:00",
+  "formato": "feed",
+  "descricao": "Sua live, mais clientes, mais vendas",
+  "media_id": "18106266935542020",
+  "origem": "casa",
+  "peca": "feed-bijuteria-live",
+  "rede": "instagram",
+  "ramo": "moda",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261209-060026.jpg",
+  "fb": "1312620718595159_122129411169430818",
+  "subtipo": "peca"
+ },
+ {
   "quando": "2026-12-09T02:00:14+00:00",
   "formato": "reel",
   "descricao": "Na foto, ninguém sabe se o peitoral serve. Na live, a loja mostra.",

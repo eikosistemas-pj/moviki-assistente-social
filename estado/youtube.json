@@ -629,6 +629,18 @@
    "capa": false,
    "na_playlist": true,
    "robo": "2026-10-22-youtube"
+  },
+  "video-moveis-ao-vivo": {
+   "yt": "CLT2JZlBplI",
+   "quando": "2026-12-09T00:57:56+00:00",
+   "visibilidade": "private",
+   "titulo": "Móveis: a loja ao vivo, do começo ao pedido | Live shop | Moviki",
+   "comentario": "Tudo sobre live shop, com o passo a passo: https://www.moviki.com.br/live-shop\nTeste grátis de 30 dias, sem cartão.",
+   "playlist": "PLCJc5gL33i04",
+   "origem": "material",
+   "capa": false,
+   "na_playlist": true,
+   "robo": "2026-10-22-youtube"
   }
  }
 }

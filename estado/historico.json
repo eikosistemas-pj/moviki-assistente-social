@@ -1,5 +1,20 @@
 [
  {
+  "quando": "2026-12-09T01:26:35+00:00",
+  "formato": "story",
+  "descricao": "O seu cliente já desistiu no carrinho?",
+  "media_id": "17994388677097739",
+  "origem": "casa",
+  "peca": "pergunta:carrinho",
+  "rede": "instagram",
+  "ramo": "geral",
+  "miniatura": "",
+  "tipo": "pergunta",
+  "cta": false,
+  "trilha": "lofi-house",
+  "fb": "2147920679215559"
+ },
+ {
   "quando": "2026-12-08T22:12:09+00:00",
   "formato": "story",
   "descricao": "Bolo na foto não mostra as camadas. Na live, mostra.",

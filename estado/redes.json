@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T12:38:36+00:00",
+ "gerado": "2026-12-10T01:25:19+00:00",
  "versao": "2026-11-12-chamada-facebook",
  "contas": {
   "instagram": {
@@ -21,9 +21,9 @@
   "reel": "instagram+facebook"
  },
  "rampa": {
+  "story": "2026-10-12",
   "reel": "2026-10-05",
-  "feed": null,
-  "story": "2026-10-12"
+  "feed": null
  },
  "so_facebook": false,
  "freio": {
@@ -158,7 +158,7 @@
    },
    "story": {
     "esperado": 2,
-    "feito": 0
+    "feito": 1
    },
    "reel": {
     "esperado": 2,
@@ -169,35 +169,35 @@
  "totais": {
   "7d": {
    "ig": {
+    "story": {
+     "posts": 18,
+     "curtidas": 0,
+     "comentarios": 0
+    },
     "reel": {
-     "posts": 15,
+     "posts": 13,
      "curtidas": 1,
      "comentarios": 0
     },
     "feed": {
-     "posts": 6,
+     "posts": 5,
      "curtidas": 2,
-     "comentarios": 0
-    },
-    "story": {
-     "posts": 20,
-     "curtidas": 0,
      "comentarios": 0
     }
    },
    "fb": {
+    "story": {
+     "posts": 18,
+     "curtidas": 0,
+     "comentarios": 0
+    },
     "reel": {
-     "posts": 15,
+     "posts": 13,
      "curtidas": 0,
      "comentarios": 0
     },
     "feed": {
-     "posts": 6,
-     "curtidas": 0,
-     "comentarios": 0
-    },
-    "story": {
-     "posts": 20,
+     "posts": 5,
      "curtidas": 0,
      "comentarios": 0
     }
@@ -205,35 +205,35 @@
   },
   "30d": {
    "ig": {
+    "story": {
+     "posts": 79,
+     "curtidas": 0,
+     "comentarios": 0
+    },
     "reel": {
-     "posts": 59,
+     "posts": 58,
      "curtidas": 3,
      "comentarios": 0
     },
     "feed": {
-     "posts": 22,
+     "posts": 21,
      "curtidas": 6,
-     "comentarios": 0
-    },
-    "story": {
-     "posts": 80,
-     "curtidas": 0,
      "comentarios": 0
     }
    },
    "fb": {
+    "story": {
+     "posts": 79,
+     "curtidas": 0,
+     "comentarios": 0
+    },
     "reel": {
-     "posts": 59,
+     "posts": 58,
      "curtidas": 0,
      "comentarios": 0
     },
     "feed": {
-     "posts": 22,
-     "curtidas": 0,
-     "comentarios": 0
-    },
-    "story": {
-     "posts": 80,
+     "posts": 21,
      "curtidas": 0,
      "comentarios": 0
     }
@@ -263,6 +263,29 @@
   }
  ],
  "posts": [
+  {
+   "quando": "2026-12-10T01:10:29+00:00",
+   "formato": "story",
+   "origem": "criador",
+   "subtipo": null,
+   "titulo": "Venha para o Moviki e venda ao vivo em sua própria live!!!",
+   "peca": "c:JemLv0hH5lk0KtYwP6Fi",
+   "ramo": "geral",
+   "miniatura": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/criadores%2FzEi14ouOAFUSeWb0dgeYEB7trCc2%2F1790128595348-qyk4tl.png?alt=media&token=1b135ef3-9d76-45ba-870f-f4c71f94a8d7",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18131992940511144",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4048719426714223372",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1571325558165379"
+   }
+  },
   {
    "quando": "2026-12-09T07:11:22+00:00",
    "formato": "reel",
@@ -356,10 +379,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "17994388677097739",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4048002784803784375",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "17994388677097739"
    },
    "fb": {
     "id": "2147920679215559"
@@ -379,10 +399,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "18148117321593131",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4047904836053147360",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "18148117321593131"
    },
    "fb": {
     "id": "1475112857321584"
@@ -3902,99 +3919,6 @@
    },
    "fb": {
     "id": "1689011362808784"
-   }
-  },
-  {
-   "quando": "2026-11-10T00:29:32+00:00",
-   "formato": "reel",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Bolsa na foto não mostra o que cabe dentro. Na live, mostra.",
-   "peca": "grade:reel-bolsas-ao-vivo-comente",
-   "ramo": "bolsas",
-   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-bolsas-ao-vivo-comente.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18123878033054610",
-    "link": "https://www.instagram.com/reel/DfinoROgd5T/",
-    "curtidas": 0,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "1585413680008366",
-    "link": "https://www.facebook.com/reel/1585413680008366/",
-    "curtidas": 0,
-    "comentarios": 0
-   }
-  },
-  {
-   "quando": "2026-11-09T23:55:06+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Qual é o ramo da sua loja?",
-   "peca": "pergunta:ramo",
-   "ramo": "geral",
-   "miniatura": "",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18457157578127494"
-   },
-   "fb": {
-    "id": "2689396158162864"
-   }
-  },
-  {
-   "quando": "2026-11-09T22:47:17+00:00",
-   "formato": "feed",
-   "origem": "casa",
-   "subtipo": "peca",
-   "titulo": "Sua farmácia no mapa e ao vivo",
-   "peca": "feed-farmacia-no-mapa",
-   "ramo": "farmacia",
-   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261109-224700.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18154488337532222",
-    "link": "https://www.instagram.com/p/DficCI8jcdA/",
-    "curtidas": 0,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "1312620718595159_122125283457430818",
-    "link": "https://www.facebook.com/122118442485430818/posts/122125283457430818",
-    "curtidas": 0,
-    "comentarios": 0,
-    "compartilhamentos": 0
-   }
-  },
-  {
-   "quando": "2026-11-09T21:15:01+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Eletroportáteis: venda ao vivo pelo celular",
-   "peca": "video:video-comercio-eletroportateis",
-   "ramo": "eletronicos",
-   "miniatura": "https://app.moviki.com.br/material/capas/video-comercio-eletroportateis.webp",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18121193180280617"
-   },
-   "fb": {
-    "id": "1813171486573957"
    }
   }
  ],

@@ -1,5 +1,23 @@
 [
  {
+  "quando": "2026-12-10T11:33:56+00:00",
+  "formato": "story",
+  "descricao": "Venda ao vivo sem comissão sobre a venda",
+  "media_id": "18137888167756080",
+  "origem": "casa",
+  "peca": "video:grade:video-live-sem-comissao",
+  "rede": "instagram",
+  "ramo": "geral",
+  "grade": true,
+  "pilar": "serie-live",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/video-live-sem-comissao.jpg",
+  "tipo": "video",
+  "cta": true,
+  "trilha": "tech-energia",
+  "corte": "0.0-16.4",
+  "fb": "1565431785419428"
+ },
+ {
   "quando": "2026-12-10T10:50:33+00:00",
   "formato": "reel",
   "descricao": "Vai vender na praia neste verão? O Guia FARO mostra o caminho.",

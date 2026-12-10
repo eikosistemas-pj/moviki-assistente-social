@@ -1,5 +1,19 @@
 [
  {
+  "quando": "2026-12-10T10:50:33+00:00",
+  "formato": "reel",
+  "descricao": "Vai vender na praia neste verão? O Guia FARO mostra o caminho.",
+  "media_id": "18140631841642646",
+  "origem": "casa",
+  "peca": "grade:faro-verao-comente",
+  "rede": "instagram",
+  "ramo": "praia",
+  "grade": true,
+  "pilar": "faro",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/faro-verao-comente.jpg",
+  "fb": "1953088045710647"
+ },
+ {
   "quando": "2026-12-10T06:19:28+00:00",
   "formato": "reel",
   "descricao": "Farmácia: venda ao vivo no bairro",

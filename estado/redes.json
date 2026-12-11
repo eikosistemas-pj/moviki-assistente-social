@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-11T04:18:59+00:00",
+ "gerado": "2026-12-11T16:18:20+00:00",
  "versao": "2026-11-12-chamada-facebook",
  "contas": {
   "instagram": {
    "usuario": "movikiliveshop",
-   "seguidores": 1707,
-   "posts": 183,
-   "cota_usada": 3,
+   "seguidores": 1706,
+   "posts": 186,
+   "cota_usada": 5,
    "cota_total": 100
   },
   "facebook": {
@@ -21,8 +21,8 @@
   "reel": "instagram+facebook"
  },
  "rampa": {
-  "feed": null,
   "story": "2026-10-12",
+  "feed": null,
   "reel": "2026-10-05"
  },
  "so_facebook": false,
@@ -154,15 +154,15 @@
    "hoje": true,
    "feed": {
     "esperado": 1,
-    "feito": 0
+    "feito": 1
    },
    "story": {
     "esperado": 2,
-    "feito": 0
+    "feito": 2
    },
    "reel": {
     "esperado": 2,
-    "feito": 0
+    "feito": 2
    }
   }
  ],
@@ -170,13 +170,13 @@
   "7d": {
    "ig": {
     "story": {
-     "posts": 15,
+     "posts": 16,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 13,
-     "curtidas": 1,
+     "posts": 14,
+     "curtidas": 0,
      "comentarios": 0
     },
     "feed": {
@@ -187,12 +187,12 @@
    },
    "fb": {
     "story": {
-     "posts": 15,
+     "posts": 16,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 13,
+     "posts": 14,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -206,34 +206,34 @@
   "30d": {
    "ig": {
     "story": {
-     "posts": 76,
+     "posts": 78,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 57,
+     "posts": 59,
      "curtidas": 3,
      "comentarios": 0
     },
     "feed": {
-     "posts": 21,
-     "curtidas": 6,
+     "posts": 22,
+     "curtidas": 7,
      "comentarios": 0
     }
    },
    "fb": {
     "story": {
-     "posts": 76,
+     "posts": 78,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 57,
+     "posts": 59,
      "curtidas": 0,
      "comentarios": 0
     },
     "feed": {
-     "posts": 21,
+     "posts": 22,
      "curtidas": 0,
      "comentarios": 0
     }
@@ -264,6 +264,131 @@
  ],
  "posts": [
   {
+   "quando": "2026-12-11T12:21:19+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Oferta relâmpago sem vender o que você não tem",
+   "peca": "video:grade:video-live-oferta-relampago",
+   "ramo": "geral",
+   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/video-live-oferta-relampago.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18088587959346259",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4049781853650095383",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1520054579995528"
+   }
+  },
+  {
+   "quando": "2026-12-11T11:54:02+00:00",
+   "formato": "reel",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Produtos naturais: venda ao vivo pelo celular",
+   "peca": "video-comercio-naturais",
+   "ramo": "naturais",
+   "miniatura": "https://app.moviki.com.br/material/capas/video-comercio-naturais.webp",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18120993326041401",
+    "link": "https://www.instagram.com/reel/DgzqnRhBIYn/",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1185581067144360",
+    "link": "https://www.facebook.com/reel/1185581067144360/",
+    "curtidas": 0,
+    "comentarios": 0
+   }
+  },
+  {
+   "quando": "2026-12-11T11:09:11+00:00",
+   "formato": "feed",
+   "origem": "casa",
+   "subtipo": "peca",
+   "titulo": "Sua loja de eletrônicos vende ao vivo",
+   "peca": "feed-eletronicos-ao-vivo",
+   "ramo": "eletronicos",
+   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261211-110856.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18132349450855619",
+    "link": "https://www.instagram.com/p/DgzllZ6DIMB/",
+    "curtidas": 1,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1312620718595159_122129705997430818",
+    "link": "https://www.facebook.com/122118442485430818/posts/122129705997430818",
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0
+   }
+  },
+  {
+   "quando": "2026-12-11T10:42:22+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Checklist do balcão de live",
+   "peca": "balcao-de-live-checklist-story",
+   "ramo": "geral",
+   "miniatura": "https://app.moviki.com.br/material/stories/balcao-de-live-checklist-story.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18118091612335312",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4049732027094956531",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1626294252140271"
+   }
+  },
+  {
+   "quando": "2026-12-11T08:13:07+00:00",
+   "formato": "reel",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Loja de brinquedos: venda ao vivo pelo celular",
+   "peca": "video-comercio-brinquedos",
+   "ramo": "infantil",
+   "miniatura": "https://app.moviki.com.br/material/capas/video-comercio-brinquedos.webp",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18102619019535926",
+    "link": "https://www.instagram.com/reel/DgzRVWwNa0R/",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1154091570870787",
+    "link": "https://www.facebook.com/reel/1154091570870787/",
+    "curtidas": 0,
+    "comentarios": 0
+   }
+  },
+  {
    "quando": "2026-12-10T11:33:56+00:00",
    "formato": "story",
    "origem": "casa",
@@ -277,10 +402,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "18137888167756080",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4049033254339584391",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "18137888167756080"
    },
    "fb": {
     "id": "1565431785419428"
@@ -4283,31 +4405,31 @@
   },
   {
    "dia": "2026-12-11",
-   "ig": 1707,
-   "ig_posts": 183,
+   "ig": 1706,
+   "ig_posts": 186,
    "fb": 4
   }
  ],
  "seguidores": {
-  "atual": 1707,
-  "ganho_7d": -173,
+  "atual": 1706,
+  "ganho_7d": -174,
   "desde_7d": "2026-12-04",
-  "ganho_30d": -198,
+  "ganho_30d": -199,
   "desde_30d": "2026-11-11",
   "metas": [
    {
     "alvo": 5000,
     "ate": "2026-10-28",
-    "falta": 3293,
+    "falta": 3294,
     "dias": -44,
     "por_dia": null
    },
    {
     "alvo": 10000,
     "ate": "2026-12-27",
-    "falta": 8293,
+    "falta": 8294,
     "dias": 16,
-    "por_dia": 518.3
+    "por_dia": 518.4
    }
   ]
  },

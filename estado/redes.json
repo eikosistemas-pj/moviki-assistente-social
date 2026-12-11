@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-10T15:18:16+00:00",
+ "gerado": "2026-12-11T04:18:59+00:00",
  "versao": "2026-11-12-chamada-facebook",
  "contas": {
   "instagram": {
    "usuario": "movikiliveshop",
    "seguidores": 1707,
    "posts": 183,
-   "cota_usada": 5,
+   "cota_usada": 3,
    "cota_total": 100
   },
   "facebook": {
@@ -21,9 +21,9 @@
   "reel": "instagram+facebook"
  },
  "rampa": {
-  "reel": "2026-10-05",
   "feed": null,
-  "story": "2026-10-12"
+  "story": "2026-10-12",
+  "reel": "2026-10-05"
  },
  "so_facebook": false,
  "freio": {
@@ -37,22 +37,6 @@
   "ultimo_acionamento": null
  },
  "agenda": [
-  {
-   "dia": "2026-12-03",
-   "hoje": false,
-   "feed": {
-    "esperado": 1,
-    "feito": 1
-   },
-   "story": {
-    "esperado": 2,
-    "feito": 4
-   },
-   "reel": {
-    "esperado": 2,
-    "feito": 2
-   }
-  },
   {
    "dia": "2026-12-04",
    "hoje": false,
@@ -151,7 +135,7 @@
   },
   {
    "dia": "2026-12-10",
-   "hoje": true,
+   "hoje": false,
    "feed": {
     "esperado": 1,
     "feito": 1
@@ -164,40 +148,56 @@
     "esperado": 2,
     "feito": 2
    }
+  },
+  {
+   "dia": "2026-12-11",
+   "hoje": true,
+   "feed": {
+    "esperado": 1,
+    "feito": 0
+   },
+   "story": {
+    "esperado": 2,
+    "feito": 0
+   },
+   "reel": {
+    "esperado": 2,
+    "feito": 0
+   }
   }
  ],
  "totais": {
   "7d": {
    "ig": {
     "story": {
-     "posts": 18,
+     "posts": 15,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 15,
+     "posts": 13,
      "curtidas": 1,
      "comentarios": 0
     },
     "feed": {
-     "posts": 6,
+     "posts": 5,
      "curtidas": 2,
      "comentarios": 0
     }
    },
    "fb": {
     "story": {
-     "posts": 18,
-     "curtidas": 0,
-     "comentarios": 0
-    },
-    "reel": {
      "posts": 15,
      "curtidas": 0,
      "comentarios": 0
     },
+    "reel": {
+     "posts": 13,
+     "curtidas": 0,
+     "comentarios": 0
+    },
     "feed": {
-     "posts": 6,
+     "posts": 5,
      "curtidas": 0,
      "comentarios": 0
     }
@@ -206,34 +206,34 @@
   "30d": {
    "ig": {
     "story": {
-     "posts": 79,
+     "posts": 76,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 59,
+     "posts": 57,
      "curtidas": 3,
      "comentarios": 0
     },
     "feed": {
-     "posts": 22,
+     "posts": 21,
      "curtidas": 6,
      "comentarios": 0
     }
    },
    "fb": {
     "story": {
-     "posts": 79,
+     "posts": 76,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 59,
+     "posts": 57,
      "curtidas": 0,
      "comentarios": 0
     },
     "feed": {
-     "posts": 22,
+     "posts": 21,
      "curtidas": 0,
      "comentarios": 0
     }
@@ -244,17 +244,17 @@
   {
    "nivel": "atencao",
    "tipo": "faltou_post",
-   "texto": "08/12: feed saiu 0 de 1."
-  },
-  {
-   "nivel": "atencao",
-   "tipo": "faltou_post",
    "texto": "09/12: story saiu 1 de 2."
   },
   {
    "nivel": "atencao",
    "tipo": "faltou_post",
    "texto": "09/12: reel saiu 1 de 2."
+  },
+  {
+   "nivel": "atencao",
+   "tipo": "faltou_post",
+   "texto": "10/12: story saiu 1 de 2."
   },
   {
    "nivel": "grave",
@@ -379,10 +379,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "18131992940511144",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4048719426714223372",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "18131992940511144"
    },
    "fb": {
     "id": "1571325558165379"
@@ -3837,145 +3834,6 @@
    "fb": {
     "id": "1723199705890985"
    }
-  },
-  {
-   "quando": "2026-11-11T02:17:07+00:00",
-   "formato": "reel",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Produtos naturais: venda ao vivo pelo celular",
-   "peca": "video-comercio-naturais",
-   "ramo": "naturais",
-   "miniatura": "https://app.moviki.com.br/material/capas/video-comercio-naturais.webp",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18120927590081798",
-    "link": "https://www.instagram.com/reel/DflYwRGisI2/",
-    "curtidas": 0,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "1399786178610384",
-    "link": "https://www.facebook.com/reel/1399786178610384/",
-    "curtidas": 0,
-    "comentarios": 0
-   }
-  },
-  {
-   "quando": "2026-11-11T01:24:46+00:00",
-   "formato": "feed",
-   "origem": "casa",
-   "subtipo": "peca",
-   "titulo": "Black Friday ao vivo: ensaie antes",
-   "peca": "bf-ensaio-feed",
-   "ramo": "geral",
-   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261111-012432.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "17896220583682826",
-    "link": "https://www.instagram.com/p/DflS2z-lB4M/",
-    "curtidas": 0,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "1312620718595159_122125436553430818",
-    "link": "https://www.facebook.com/122118442485430818/posts/122125436553430818",
-    "curtidas": 0,
-    "comentarios": 0,
-    "compartilhamentos": 0
-   }
-  },
-  {
-   "quando": "2026-11-11T00:55:42+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Sua papelaria ao vivo, do balcão",
-   "peca": "story-material-escolar-2",
-   "ramo": "papelaria",
-   "miniatura": "https://app.moviki.com.br/material/stories/story-material-escolar-2.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18212477890369045"
-   },
-   "fb": {
-    "id": "2334397430737607"
-   }
-  },
-  {
-   "quando": "2026-11-10T21:54:48+00:00",
-   "formato": "reel",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Tênis na foto não mostra a sola. Na live, mostra.",
-   "peca": "grade:reel-calcados-ao-vivo-comente",
-   "ramo": "calcados",
-   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-calcados-ao-vivo-comente.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "17912964216561896",
-    "link": "https://www.instagram.com/reel/Dfk6vHjoMDV/",
-    "curtidas": 0,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "1503456141597738",
-    "link": "https://www.facebook.com/reel/1503456141597738/",
-    "curtidas": 0,
-    "comentarios": 0
-   }
-  },
-  {
-   "quando": "2026-11-10T21:26:18+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Você já vendeu ao vivo?",
-   "peca": "pergunta:ja-vendeu-ao-vivo",
-   "ramo": "geral",
-   "miniatura": "",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18148643209580374"
-   },
-   "fb": {
-    "id": "2575009866334043"
-   }
-  },
-  {
-   "quando": "2026-11-10T18:23:47+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Moda fitness: venda ao vivo pelo celular",
-   "peca": "video:video-comercio-moda-fitness",
-   "ramo": "moda",
-   "miniatura": "https://app.moviki.com.br/material/capas/video-comercio-moda-fitness.webp",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18131858089906380"
-   },
-   "fb": {
-    "id": "3419636031570668"
-   }
   }
  ],
  "seguidores_hist": [
@@ -4422,28 +4280,34 @@
    "ig": 1707,
    "ig_posts": 183,
    "fb": 4
+  },
+  {
+   "dia": "2026-12-11",
+   "ig": 1707,
+   "ig_posts": 183,
+   "fb": 4
   }
  ],
  "seguidores": {
   "atual": 1707,
   "ganho_7d": -173,
-  "desde_7d": "2026-12-03",
+  "desde_7d": "2026-12-04",
   "ganho_30d": -198,
-  "desde_30d": "2026-11-10",
+  "desde_30d": "2026-11-11",
   "metas": [
    {
     "alvo": 5000,
     "ate": "2026-10-28",
     "falta": 3293,
-    "dias": -43,
+    "dias": -44,
     "por_dia": null
    },
    {
     "alvo": 10000,
     "ate": "2026-12-27",
     "falta": 8293,
-    "dias": 17,
-    "por_dia": 487.8
+    "dias": 16,
+    "por_dia": 518.3
    }
   ]
  },
@@ -4486,21 +4350,8 @@
   "live_na_pagina": true,
   "dias": [
    {
-    "dia": "2026-12-10",
-    "hoje": true,
-    "id": "video-comercio-brecho",
-    "titulo": "Brechó: venda ao vivo pelo celular",
-    "ramo": "moda",
-    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fvideo-comercio-brecho.mp4?alt=media",
-    "capa": "https://app.moviki.com.br/material/capas/video-comercio-brecho.webp",
-    "duracao": 40.0,
-    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nPeça única na arara, e só quem entrou hoje viu. Enquanto isso, as suas clientes de sempre estão em casa, com o celular na mão.\n\nCom o Moviki, você abre uma live do seu brechó direto do celular. Mostra a peça no corpo, conta a história dela, tira a dúvida de tamanho no chat e avisa: quem pagar primeiro leva. E quem prefere buscar toca em \"Como chegar\" e vai direto até a sua loja.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #natal #lojaderoupa #modafeminina #lojista",
-    "hashtags": "#moviki #natal #lojaderoupa #modafeminina #lojista",
-    "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-10-video-comercio-brecho.mp4"
-   },
-   {
     "dia": "2026-12-11",
-    "hoje": false,
+    "hoje": true,
     "id": "grade:faro-verao-comente",
     "titulo": "Vai vender na praia neste verão? O Guia FARO mostra o caminho.",
     "ramo": "praia",
@@ -4576,6 +4427,19 @@
     "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nTecido que só convence de perto, e a foto não mostra. Enquanto isso, as suas clientes de sempre estão em casa, com o celular na mão.\n\nCom o Moviki, você abre uma live da sua loja direto do celular. Mostra o tecido de perto, a costura e as cores, tira a dúvida do tamanho no chat e lança a oferta. E quem quer provar toca em \"Como chegar\" e vai direto até a sua loja.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #natal #lojaderoupa #modafeminina #lojista",
     "hashtags": "#moviki #natal #lojaderoupa #modafeminina #lojista",
     "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-16-video-comercio-moda-fitness.mp4"
+   },
+   {
+    "dia": "2026-12-17",
+    "hoje": false,
+    "id": "video-comercio-games",
+    "titulo": "Games e informática: venda ao vivo pelo celular",
+    "ramo": "eletronicos",
+    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2F44-video-comercio-games-A.mp4?alt=media",
+    "capa": "https://app.moviki.com.br/material/capas/video-comercio-games.webp",
+    "duracao": 40.0,
+    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nTeclado que o cliente só testa no vídeo dos outros. Enquanto isso, o seu cliente de sempre está em casa, com o celular na mão.\n\nCom o Moviki, você abre uma live da sua loja direto do celular. Testa o teclado ao vivo, mostra a luz do mouse de perto, tira a dúvida de compatibilidade no chat e lança a oferta. E quem prefere ver de perto toca em \"Como chegar\" e vai direto até a sua loja.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #natal #assistenciatecnica #celular #acessorios",
+    "hashtags": "#moviki #natal #assistenciatecnica #celular #acessorios",
+    "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-17-video-comercio-games.mp4"
    }
   ]
  },

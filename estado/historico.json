@@ -1,5 +1,18 @@
 [
  {
+  "quando": "2026-12-11T11:09:11+00:00",
+  "formato": "feed",
+  "descricao": "Sua loja de eletrônicos vende ao vivo",
+  "media_id": "18132349450855619",
+  "origem": "casa",
+  "peca": "feed-eletronicos-ao-vivo",
+  "rede": "instagram",
+  "ramo": "eletronicos",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261211-110856.jpg",
+  "fb": "1312620718595159_122129705997430818",
+  "subtipo": "peca"
+ },
+ {
   "quando": "2026-12-11T10:42:22+00:00",
   "formato": "story",
   "descricao": "Checklist do balcão de live",

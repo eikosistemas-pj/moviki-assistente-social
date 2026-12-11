@@ -1,5 +1,23 @@
 [
  {
+  "quando": "2026-12-11T12:21:19+00:00",
+  "formato": "story",
+  "descricao": "Oferta relâmpago sem vender o que você não tem",
+  "media_id": "18088587959346259",
+  "origem": "casa",
+  "peca": "video:grade:video-live-oferta-relampago",
+  "rede": "instagram",
+  "ramo": "geral",
+  "grade": true,
+  "pilar": "serie-live",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/video-live-oferta-relampago.jpg",
+  "tipo": "video",
+  "cta": true,
+  "trilha": "bossa-moderna",
+  "corte": "0.0-9.6",
+  "fb": "1520054579995528"
+ },
+ {
   "quando": "2026-12-11T11:54:02+00:00",
   "formato": "reel",
   "descricao": "Produtos naturais: venda ao vivo pelo celular",

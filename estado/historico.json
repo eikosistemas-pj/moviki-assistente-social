@@ -1,5 +1,18 @@
 [
  {
+  "quando": "2026-12-12T07:25:04+00:00",
+  "formato": "feed",
+  "descricao": "Seu bolo ao vivo no mapa",
+  "media_id": "18127002019943687",
+  "origem": "casa",
+  "peca": "feed-bolo-ao-vivo",
+  "rede": "instagram",
+  "ramo": "alimentacao",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261212-072448.jpg",
+  "fb": "1312620718595159_122129796963430818",
+  "subtipo": "peca"
+ },
+ {
   "quando": "2026-12-11T12:21:19+00:00",
   "formato": "story",
   "descricao": "Oferta relâmpago sem vender o que você não tem",

@@ -1,11 +1,11 @@
 {
- "gerado": "2026-12-12T04:06:23+00:00",
+ "gerado": "2026-12-12T15:32:18+00:00",
  "versao": "2026-11-12-chamada-facebook",
  "contas": {
   "instagram": {
    "usuario": "movikiliveshop",
    "seguidores": 1706,
-   "posts": 186,
+   "posts": 189,
    "cota_usada": 5,
    "cota_total": 100
   },
@@ -154,15 +154,15 @@
    "hoje": true,
    "feed": {
     "esperado": 0,
-    "feito": 0
+    "feito": 1
    },
    "story": {
     "esperado": 2,
-    "feito": 0
+    "feito": 2
    },
    "reel": {
     "esperado": 2,
-    "feito": 0
+    "feito": 2
    }
   }
  ],
@@ -170,34 +170,34 @@
   "7d": {
    "ig": {
     "story": {
-     "posts": 13,
+     "posts": 15,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 12,
+     "posts": 14,
      "curtidas": 0,
      "comentarios": 0
     },
     "feed": {
-     "posts": 4,
-     "curtidas": 1,
+     "posts": 5,
+     "curtidas": 2,
      "comentarios": 0
     }
    },
    "fb": {
     "story": {
-     "posts": 13,
+     "posts": 15,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 12,
+     "posts": 14,
      "curtidas": 0,
      "comentarios": 0
     },
     "feed": {
-     "posts": 4,
+     "posts": 5,
      "curtidas": 0,
      "comentarios": 0
     }
@@ -206,34 +206,34 @@
   "30d": {
    "ig": {
     "story": {
-     "posts": 75,
+     "posts": 77,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 57,
+     "posts": 59,
      "curtidas": 3,
      "comentarios": 0
     },
     "feed": {
-     "posts": 21,
-     "curtidas": 7,
+     "posts": 22,
+     "curtidas": 8,
      "comentarios": 0
     }
    },
    "fb": {
     "story": {
-     "posts": 75,
+     "posts": 77,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 57,
+     "posts": 59,
      "curtidas": 0,
      "comentarios": 0
     },
     "feed": {
-     "posts": 21,
+     "posts": 22,
      "curtidas": 0,
      "comentarios": 0
     }
@@ -254,6 +254,131 @@
  ],
  "posts": [
   {
+   "quando": "2026-12-12T12:29:26+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Já imaginou fazer uma live direto da sua loja?",
+   "peca": "video:grade:ugc-bastidores-moda",
+   "ramo": "moda",
+   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/ugc-bastidores-moda.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18112803527256316",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4050510708318385697",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1754939936189542"
+   }
+  },
+  {
+   "quando": "2026-12-12T12:01:36+00:00",
+   "formato": "reel",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Semijoia na foto não brilha. Na live, brilha.",
+   "peca": "video-semijoias-ao-vivo",
+   "ramo": "joalheria",
+   "miniatura": "https://app.moviki.com.br/material/capas/reel-semijoias-ao-vivo.webp",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18137165917685736",
+    "link": "https://www.instagram.com/reel/Dg2QRDjv7Uu/",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "2350125882199203",
+    "link": "https://www.facebook.com/reel/2350125882199203/",
+    "curtidas": 0,
+    "comentarios": 0
+   }
+  },
+  {
+   "quando": "2026-12-12T10:45:48+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Cama, mesa e banho ao vivo no Moviki",
+   "peca": "story-cama-mesa-banho-ao-vivo",
+   "ramo": "casa",
+   "miniatura": "https://app.moviki.com.br/material/stories/story-cama-mesa-banho-ao-vivo.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18127261868473489",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4050458558486306274",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1807565827139275"
+   }
+  },
+  {
+   "quando": "2026-12-12T08:19:41+00:00",
+   "formato": "reel",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Loja de shopping: calçados e esportes — venda ao vivo",
+   "peca": "video-shopping-esportes",
+   "ramo": "shopping",
+   "miniatura": "https://app.moviki.com.br/material/capas/video-shopping-esportes.webp",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18103078121108643",
+    "link": "https://www.instagram.com/reel/Dg124gAh0jq/",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1479400880631459",
+    "link": "https://www.facebook.com/reel/1479400880631459/",
+    "curtidas": 0,
+    "comentarios": 0
+   }
+  },
+  {
+   "quando": "2026-12-12T07:25:04+00:00",
+   "formato": "feed",
+   "origem": "casa",
+   "subtipo": "peca",
+   "titulo": "Seu bolo ao vivo no mapa",
+   "peca": "feed-bolo-ao-vivo",
+   "ramo": "alimentacao",
+   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261212-072448.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18127002019943687",
+    "link": "https://www.instagram.com/p/Dg1wulZjLTL/",
+    "curtidas": 1,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1312620718595159_122129796963430818",
+    "link": "https://www.facebook.com/122118442485430818/posts/122129796963430818",
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0
+   }
+  },
+  {
    "quando": "2026-12-11T12:21:19+00:00",
    "formato": "story",
    "origem": "casa",
@@ -267,10 +392,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "18088587959346259",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4049781853650095383",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "18088587959346259"
    },
    "fb": {
     "id": "1520054579995528"
@@ -343,10 +465,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "18118091612335312",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4049732027094956531",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "18118091612335312"
    },
    "fb": {
     "id": "1626294252140271"
@@ -4263,7 +4382,7 @@
   {
    "dia": "2026-12-12",
    "ig": 1706,
-   "ig_posts": 186,
+   "ig_posts": 189,
    "fb": 4
   }
  ],

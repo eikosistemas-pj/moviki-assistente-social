@@ -1,5 +1,23 @@
 [
  {
+  "quando": "2026-12-12T12:29:26+00:00",
+  "formato": "story",
+  "descricao": "Já imaginou fazer uma live direto da sua loja?",
+  "media_id": "18112803527256316",
+  "origem": "casa",
+  "peca": "video:grade:ugc-bastidores-moda",
+  "rede": "instagram",
+  "ramo": "moda",
+  "grade": true,
+  "pilar": "ramo",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/ugc-bastidores-moda.jpg",
+  "tipo": "video",
+  "cta": true,
+  "trilha": "lofi-house",
+  "corte": "0.0-16.4",
+  "fb": "1754939936189542"
+ },
+ {
   "quando": "2026-12-12T12:01:36+00:00",
   "formato": "reel",
   "descricao": "Semijoia na foto não brilha. Na live, brilha.",

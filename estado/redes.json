@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-12T15:32:18+00:00",
+ "gerado": "2026-12-13T02:44:50+00:00",
  "versao": "2026-11-12-chamada-facebook",
  "contas": {
   "instagram": {
    "usuario": "movikiliveshop",
    "seguidores": 1706,
    "posts": 189,
-   "cota_usada": 5,
+   "cota_usada": 6,
    "cota_total": 100
   },
   "facebook": {
@@ -21,9 +21,9 @@
   "reel": "instagram+facebook"
  },
  "rampa": {
-  "feed": null,
   "reel": "2026-10-05",
-  "story": "2026-10-12"
+  "story": "2026-10-12",
+  "feed": null
  },
  "so_facebook": false,
  "freio": {
@@ -158,7 +158,7 @@
    },
    "story": {
     "esperado": 2,
-    "feito": 2
+    "feito": 3
    },
    "reel": {
     "esperado": 2,
@@ -170,12 +170,12 @@
   "7d": {
    "ig": {
     "story": {
-     "posts": 15,
+     "posts": 13,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 14,
+     "posts": 13,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -187,12 +187,12 @@
    },
    "fb": {
     "story": {
-     "posts": 15,
+     "posts": 13,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 14,
+     "posts": 13,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -206,34 +206,34 @@
   "30d": {
    "ig": {
     "story": {
-     "posts": 77,
+     "posts": 75,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 59,
+     "posts": 58,
      "curtidas": 3,
      "comentarios": 0
     },
     "feed": {
-     "posts": 22,
+     "posts": 21,
      "curtidas": 8,
      "comentarios": 0
     }
    },
    "fb": {
     "story": {
-     "posts": 77,
+     "posts": 75,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 59,
+     "posts": 58,
      "curtidas": 0,
      "comentarios": 0
     },
     "feed": {
-     "posts": 22,
+     "posts": 21,
      "curtidas": 0,
      "comentarios": 0
     }
@@ -253,6 +253,29 @@
   }
  ],
  "posts": [
+  {
+   "quando": "2026-12-13T02:26:01+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Que horário o seu cliente mais te chama?",
+   "peca": "pergunta:horario",
+   "ramo": "geral",
+   "miniatura": "",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18200229925396187",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4050931787188394532",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1334896348828913"
+   }
+  },
   {
    "quando": "2026-12-12T12:29:26+00:00",
    "formato": "story",
@@ -3812,119 +3835,6 @@
     "link": "https://www.facebook.com/reel/3595393270635448/",
     "curtidas": 0,
     "comentarios": 0
-   }
-  },
-  {
-   "quando": "2026-11-13T02:03:29+00:00",
-   "formato": "feed",
-   "origem": "casa",
-   "subtipo": "peca",
-   "titulo": "Black Friday ao vivo: presente se escolhe de perto",
-   "peca": "bf-presente-feed",
-   "ramo": "geral",
-   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261113-020316.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "17957551212298337",
-    "link": "https://www.instagram.com/p/Dfqg4LZlznf/",
-    "curtidas": 0,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "1312620718595159_122125728711430818",
-    "link": "https://www.facebook.com/122118442485430818/posts/122125728711430818",
-    "curtidas": 0,
-    "comentarios": 0,
-    "compartilhamentos": 0
-   }
-  },
-  {
-   "quando": "2026-11-13T01:31:58+00:00",
-   "formato": "story",
-   "origem": "criador",
-   "subtipo": null,
-   "titulo": "Moviki é sensacional !!!!",
-   "peca": "c:mp7RoQriVJGxLl3HKpd6",
-   "ramo": "geral",
-   "miniatura": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/criadores%2FzEi14ouOAFUSeWb0dgeYEB7trCc2%2F1790130022508-67rt01.png?alt=media&token=05c3a960-112f-4b61-9796-cc757def2957",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18066250064632783"
-   },
-   "fb": {
-    "id": "1128437646602417"
-   }
-  },
-  {
-   "quando": "2026-11-12T22:22:47+00:00",
-   "formato": "reel",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Loja de shopping: artigos para pet — venda ao vivo",
-   "peca": "video-shopping-pet",
-   "ramo": "shopping",
-   "miniatura": "https://app.moviki.com.br/material/capas/video-shopping-pet.webp",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "17977640019174662",
-    "link": "https://www.instagram.com/reel/DfqHhDVDb4i/",
-    "curtidas": 0,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "2313670139455854",
-    "link": "https://www.facebook.com/reel/2313670139455854/",
-    "curtidas": 0,
-    "comentarios": 0
-   }
-  },
-  {
-   "quando": "2026-11-12T21:55:41+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "O que mais trava a venda pelo celular?",
-   "peca": "pergunta:o-que-trava",
-   "ramo": "geral",
-   "miniatura": "",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "17891966211624311"
-   },
-   "fb": {
-    "id": "4420556174859699"
-   }
-  },
-  {
-   "quando": "2026-11-12T18:45:33+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Games e informática: venda ao vivo pelo celular",
-   "peca": "video:video-comercio-games",
-   "ramo": "eletronicos",
-   "miniatura": "https://app.moviki.com.br/material/capas/video-comercio-games.webp",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18497936347109163"
-   },
-   "fb": {
-    "id": "2384589742284562"
    }
   }
  ],

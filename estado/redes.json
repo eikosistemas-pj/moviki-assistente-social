@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-14T02:25:06+00:00",
+ "gerado": "2026-12-14T15:31:41+00:00",
  "versao": "2026-11-12-chamada-facebook",
  "contas": {
   "instagram": {
    "usuario": "movikiliveshop",
    "seguidores": 1706,
-   "posts": 191,
-   "cota_usada": 5,
+   "posts": 193,
+   "cota_usada": 4,
    "cota_total": 100
   },
   "facebook": {
@@ -21,8 +21,8 @@
   "reel": "instagram+facebook"
  },
  "rampa": {
-  "feed": null,
   "reel": "2026-10-05",
+  "feed": null,
   "story": "2026-10-12"
  },
  "so_facebook": false,
@@ -37,22 +37,6 @@
   "ultimo_acionamento": null
  },
  "agenda": [
-  {
-   "dia": "2026-12-06",
-   "hoje": false,
-   "feed": {
-    "esperado": 0,
-    "feito": 0
-   },
-   "story": {
-    "esperado": 2,
-    "feito": 3
-   },
-   "reel": {
-    "esperado": 2,
-    "feito": 2
-   }
-  },
   {
    "dia": "2026-12-07",
    "hoje": false,
@@ -151,7 +135,7 @@
   },
   {
    "dia": "2026-12-13",
-   "hoje": true,
+   "hoje": false,
    "feed": {
     "esperado": 0,
     "feito": 0
@@ -164,18 +148,34 @@
     "esperado": 2,
     "feito": 2
    }
+  },
+  {
+   "dia": "2026-12-14",
+   "hoje": true,
+   "feed": {
+    "esperado": 1,
+    "feito": 0
+   },
+   "story": {
+    "esperado": 2,
+    "feito": 1
+   },
+   "reel": {
+    "esperado": 2,
+    "feito": 2
+   }
   }
  ],
  "totais": {
   "7d": {
    "ig": {
     "story": {
-     "posts": 12,
+     "posts": 13,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 13,
+     "posts": 14,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -187,12 +187,12 @@
    },
    "fb": {
     "story": {
-     "posts": 12,
+     "posts": 13,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 13,
+     "posts": 14,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -206,12 +206,12 @@
   "30d": {
    "ig": {
     "story": {
-     "posts": 74,
+     "posts": 75,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 58,
+     "posts": 59,
      "curtidas": 3,
      "comentarios": 0
     },
@@ -223,12 +223,12 @@
    },
    "fb": {
     "story": {
-     "posts": 74,
+     "posts": 75,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 58,
+     "posts": 59,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -248,6 +248,81 @@
   }
  ],
  "posts": [
+  {
+   "quando": "2026-12-14T11:04:51+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "A cliente sumiu do direct. Na live, ela compra na hora.",
+   "peca": "video:grade:ugc-bastidores-maquiagem",
+   "ramo": "beleza",
+   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/ugc-bastidores-maquiagem.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18095652260702670",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4051917672911711129",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1519023913657177"
+   }
+  },
+  {
+   "quando": "2026-12-14T10:14:22+00:00",
+   "formato": "reel",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Autopeças: venda ao vivo pelo celular",
+   "peca": "video-comercio-autopecas",
+   "ramo": "automotivo",
+   "miniatura": "https://app.moviki.com.br/material/capas/video-comercio-autopecas.webp",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "17906755458609840",
+    "link": "https://www.instagram.com/reel/Dg7Nl2WqOCj/",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "2363706834473633",
+    "link": "https://www.facebook.com/reel/2363706834473633/",
+    "curtidas": 0,
+    "comentarios": 0
+   }
+  },
+  {
+   "quando": "2026-12-14T06:41:54+00:00",
+   "formato": "reel",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Cosméticos: venda ao vivo pelo celular",
+   "peca": "video-comercio-cosmeticos",
+   "ramo": "beleza",
+   "miniatura": "https://app.moviki.com.br/material/capas/video-comercio-cosmeticos.webp",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18107301089634102",
+    "link": "https://www.instagram.com/reel/Dg61SGRPfNP/",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1166872425822068",
+    "link": "https://www.facebook.com/reel/1166872425822068/",
+    "curtidas": 0,
+    "comentarios": 0
+   }
+  },
   {
    "quando": "2026-12-14T02:16:20+00:00",
    "formato": "story",
@@ -285,10 +360,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "17914926609669244",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4051169637200174258",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "17914926609669244"
    },
    "fb": {
     "id": "1176675028588019"
@@ -3755,32 +3827,6 @@
    "fb": {
     "id": "3208719552651554"
    }
-  },
-  {
-   "quando": "2026-11-14T02:46:55+00:00",
-   "formato": "reel",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Açaí na foto não mostra o creme. Na live, dá água na boca.",
-   "peca": "video-acai-ao-vivo",
-   "ramo": "alimentacao",
-   "miniatura": "https://app.moviki.com.br/material/capas/reel-acai-ao-vivo.webp",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18106969553369672",
-    "link": "https://www.instagram.com/reel/DftKgP0gPxO/",
-    "curtidas": 0,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "1850742592946400",
-    "link": "https://www.facebook.com/reel/1850742592946400/",
-    "curtidas": 0,
-    "comentarios": 0
-   }
   }
  ],
  "seguidores_hist": [
@@ -4245,28 +4291,34 @@
    "ig": 1706,
    "ig_posts": 191,
    "fb": 4
+  },
+  {
+   "dia": "2026-12-14",
+   "ig": 1706,
+   "ig_posts": 193,
+   "fb": 4
   }
  ],
  "seguidores": {
   "atual": 1706,
-  "ganho_7d": -64,
-  "desde_7d": "2026-12-06",
+  "ganho_7d": -4,
+  "desde_7d": "2026-12-07",
   "ganho_30d": -200,
-  "desde_30d": "2026-11-13",
+  "desde_30d": "2026-11-14",
   "metas": [
    {
     "alvo": 5000,
     "ate": "2026-10-28",
     "falta": 3294,
-    "dias": -46,
+    "dias": -47,
     "por_dia": null
    },
    {
     "alvo": 10000,
     "ate": "2026-12-27",
     "falta": 8294,
-    "dias": 14,
-    "por_dia": 592.4
+    "dias": 13,
+    "por_dia": 638.0
    }
   ]
  },
@@ -4309,21 +4361,8 @@
   "live_na_pagina": true,
   "dias": [
    {
-    "dia": "2026-12-13",
-    "hoje": true,
-    "id": "video-comercio-confeitaria",
-    "titulo": "Confeitaria: venda ao vivo pelo celular",
-    "ramo": "alimentacao",
-    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fvideo-comercio-confeitaria.mp4?alt=media",
-    "capa": "https://app.moviki.com.br/material/capas/video-comercio-confeitaria.webp",
-    "duracao": 40.0,
-    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nO bolo mais bonito do bairro, e só quem passa na vitrine fica sabendo. Enquanto isso, as suas clientes de sempre estão em casa, com o celular na mão.\n\nCom o Moviki, você abre uma live da sua confeitaria direto do celular. Corta a fatia ao vivo, mostra o recheio, combina a encomenda com a data no chat e lança a oferta. E quem prefere buscar toca em \"Como chegar\" e vai direto até a sua loja.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #natal #delivery #lanchonete #restaurante",
-    "hashtags": "#moviki #natal #delivery #lanchonete #restaurante",
-    "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-13-video-comercio-confeitaria.mp4"
-   },
-   {
     "dia": "2026-12-14",
-    "hoje": false,
+    "hoje": true,
     "id": "video-comercio-cabelo",
     "titulo": "Cabelo e apliques: venda ao vivo pelo celular",
     "ramo": "beleza",
@@ -4398,6 +4437,19 @@
     "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nChegou novidade no granel, e ninguém do bairro fica sabendo. Enquanto isso, as suas clientes de sempre estão em casa, com o celular na mão.\n\nCom o Moviki, você abre uma live do seu empório direto do celular. Pesa na hora, mostra o chá e a castanha de perto, responde no chat quanto a cliente quer levar e lança a oferta. E quem prefere buscar toca em \"Como chegar\" e vai direto até a sua loja.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #natal #produtosnaturais #vidasaudavel #lojadenaturais",
     "hashtags": "#moviki #natal #produtosnaturais #vidasaudavel #lojadenaturais",
     "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-19-video-comercio-naturais.mp4"
+   },
+   {
+    "dia": "2026-12-20",
+    "hoje": false,
+    "id": "video-comercio-perfumaria",
+    "titulo": "Perfumaria: venda ao vivo pelo celular",
+    "ramo": "beleza",
+    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fvideo-comercio-perfumaria.mp4?alt=media",
+    "capa": "https://app.moviki.com.br/material/capas/video-comercio-perfumaria.webp",
+    "duracao": 40.0,
+    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nPerfume não tem cheiro na foto, e a cliente passa reto. Enquanto isso, as suas clientes de sempre estão em casa, com o celular na mão.\n\nCom o Moviki, você abre uma live da sua perfumaria direto do celular. Descreve as notas de cada fragrância, mostra o frasco de perto, monta o kit presente com a cliente no chat e lança a oferta. E quem prefere buscar toca em \"Como chegar\" e vai direto até a sua loja.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #natal #salaodebeleza #esteticista #manicure",
+    "hashtags": "#moviki #natal #salaodebeleza #esteticista #manicure",
+    "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-20-video-comercio-perfumaria.mp4"
    }
   ]
  },

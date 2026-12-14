@@ -1,5 +1,23 @@
 [
  {
+  "quando": "2026-12-14T11:04:51+00:00",
+  "formato": "story",
+  "descricao": "A cliente sumiu do direct. Na live, ela compra na hora.",
+  "media_id": "18095652260702670",
+  "origem": "casa",
+  "peca": "video:grade:ugc-bastidores-maquiagem",
+  "rede": "instagram",
+  "ramo": "beleza",
+  "grade": true,
+  "pilar": "ramo",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/ugc-bastidores-maquiagem.jpg",
+  "tipo": "video",
+  "cta": true,
+  "trilha": "bossa-moderna",
+  "corte": "0.0-19.8",
+  "fb": "1519023913657177"
+ },
+ {
   "quando": "2026-12-14T10:14:22+00:00",
   "formato": "reel",
   "descricao": "Autopeças: venda ao vivo pelo celular",

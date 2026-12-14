@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-13T14:21:55+00:00",
+ "gerado": "2026-12-14T02:25:06+00:00",
  "versao": "2026-11-12-chamada-facebook",
  "contas": {
   "instagram": {
    "usuario": "movikiliveshop",
    "seguidores": 1706,
    "posts": 191,
-   "cota_usada": 4,
+   "cota_usada": 5,
    "cota_total": 100
   },
   "facebook": {
@@ -22,8 +22,8 @@
  },
  "rampa": {
   "feed": null,
-  "story": "2026-10-12",
-  "reel": "2026-10-05"
+  "reel": "2026-10-05",
+  "story": "2026-10-12"
  },
  "so_facebook": false,
  "freio": {
@@ -158,7 +158,7 @@
    },
    "story": {
     "esperado": 2,
-    "feito": 1
+    "feito": 2
    },
    "reel": {
     "esperado": 2,
@@ -170,12 +170,12 @@
   "7d": {
    "ig": {
     "story": {
-     "posts": 14,
+     "posts": 12,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 14,
+     "posts": 13,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -187,12 +187,12 @@
    },
    "fb": {
     "story": {
-     "posts": 14,
+     "posts": 12,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 14,
+     "posts": 13,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -206,34 +206,34 @@
   "30d": {
    "ig": {
     "story": {
-     "posts": 76,
+     "posts": 74,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 59,
+     "posts": 58,
      "curtidas": 3,
      "comentarios": 0
     },
     "feed": {
-     "posts": 21,
-     "curtidas": 8,
+     "posts": 20,
+     "curtidas": 6,
      "comentarios": 0
     }
    },
    "fb": {
     "story": {
-     "posts": 76,
+     "posts": 74,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 59,
+     "posts": 58,
      "curtidas": 0,
      "comentarios": 0
     },
     "feed": {
-     "posts": 21,
+     "posts": 20,
      "curtidas": 0,
      "comentarios": 0
     }
@@ -248,6 +248,29 @@
   }
  ],
  "posts": [
+  {
+   "quando": "2026-12-14T02:16:20+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Para mostrar produto: foto ou vídeo ao vivo?",
+   "peca": "pergunta:foto-ou-video",
+   "ramo": "geral",
+   "miniatura": "",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18092959088290323",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4051651633262075153",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "2344262509753923"
+   }
+  },
   {
    "quando": "2026-12-13T10:18:39+00:00",
    "formato": "story",
@@ -337,10 +360,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "18200229925396187",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4050931787188394532",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "18200229925396187"
    },
    "fb": {
     "id": "1334896348828913"
@@ -3760,119 +3780,6 @@
     "link": "https://www.facebook.com/reel/1850742592946400/",
     "curtidas": 0,
     "comentarios": 0
-   }
-  },
-  {
-   "quando": "2026-11-14T01:04:52+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Serviços e reparos ao vivo no mapa",
-   "peca": "story-servicos-reparos",
-   "ramo": "servicos",
-   "miniatura": "https://app.moviki.com.br/material/stories/story-servicos-reparos.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18027977948926522"
-   },
-   "fb": {
-    "id": "1767492337643115"
-   }
-  },
-  {
-   "quando": "2026-11-13T22:12:26+00:00",
-   "formato": "reel",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Na foto, ninguém sabe se o peitoral serve. Na live, a loja mostra.",
-   "peca": "grade:reel-pet-ao-vivo-comente",
-   "ramo": "pet",
-   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-pet-ao-vivo-comente.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18187178020424790",
-    "link": "https://www.instagram.com/reel/DfsrGRmmVBj/",
-    "curtidas": 0,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "1726746892573083",
-    "link": "https://www.facebook.com/reel/1726746892573083/",
-    "curtidas": 0,
-    "comentarios": 0
-   }
-  },
-  {
-   "quando": "2026-11-13T21:29:07+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Qual dia da semana a sua loja vende mais?",
-   "peca": "pergunta:dia-forte",
-   "ramo": "geral",
-   "miniatura": "",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18128627869807637"
-   },
-   "fb": {
-    "id": "4745378845749396"
-   }
-  },
-  {
-   "quando": "2026-11-13T21:01:59+00:00",
-   "formato": "feed",
-   "origem": "casa",
-   "subtipo": "peca",
-   "titulo": "Mostre seu artesanato ao vivo",
-   "peca": "feed-artesanato-mostre-ao-vivo",
-   "ramo": "artesanato",
-   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261113-210145.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18350271676254780",
-    "link": "https://www.instagram.com/p/DfsjKt3l0a3/",
-    "curtidas": 2,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "1312620718595159_122125830273430818",
-    "link": "https://www.facebook.com/122118442485430818/posts/122125830273430818",
-    "curtidas": 0,
-    "comentarios": 0,
-    "compartilhamentos": 0
-   }
-  },
-  {
-   "quando": "2026-11-13T18:07:57+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Moda praia: venda ao vivo pelo celular",
-   "peca": "video:video-comercio-moda-praia",
-   "ramo": "moda",
-   "miniatura": "https://app.moviki.com.br/material/capas/video-comercio-moda-praia.webp",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "17914217289592673"
-   },
-   "fb": {
-    "id": "1175419584856686"
    }
   }
  ],

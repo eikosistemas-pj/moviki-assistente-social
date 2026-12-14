@@ -1,5 +1,20 @@
 [
  {
+  "quando": "2026-12-14T02:16:20+00:00",
+  "formato": "story",
+  "descricao": "Para mostrar produto: foto ou vídeo ao vivo?",
+  "media_id": "18092959088290323",
+  "origem": "casa",
+  "peca": "pergunta:foto-ou-video",
+  "rede": "instagram",
+  "ramo": "geral",
+  "miniatura": "",
+  "tipo": "pergunta",
+  "cta": false,
+  "trilha": "acustico-feliz",
+  "fb": "2344262509753923"
+ },
+ {
   "quando": "2026-12-13T10:18:39+00:00",
   "formato": "story",
   "descricao": "Moviki é sensacional !!!!",

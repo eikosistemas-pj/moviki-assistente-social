@@ -1,5 +1,18 @@
 [
  {
+  "quando": "2026-12-15T10:25:43+00:00",
+  "formato": "feed",
+  "descricao": "Sua loja feminina vende ao vivo no mapa",
+  "media_id": "18194504446408946",
+  "origem": "casa",
+  "peca": "feed-loja-feminina-ao-vivo",
+  "rede": "instagram",
+  "ramo": "moda",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261215-102527.jpg",
+  "fb": "1312620718595159_122130142815430818",
+  "subtipo": "peca"
+ },
+ {
   "quando": "2026-12-14T11:04:51+00:00",
   "formato": "story",
   "descricao": "A cliente sumiu do direct. Na live, ela compra na hora.",

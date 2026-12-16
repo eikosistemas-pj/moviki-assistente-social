@@ -1,5 +1,19 @@
 [
  {
+  "quando": "2026-12-16T10:01:51+00:00",
+  "formato": "reel",
+  "descricao": "Açaí na foto não mostra o creme. Na live, dá água na boca.",
+  "media_id": "18421634359083041",
+  "origem": "casa",
+  "peca": "grade:reel-acai-ao-vivo-comente",
+  "rede": "instagram",
+  "ramo": "acai",
+  "grade": true,
+  "pilar": "ramo",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-acai-ao-vivo-comente.jpg",
+  "fb": "29519472987712332"
+ },
+ {
   "quando": "2026-12-16T09:37:24+00:00",
   "formato": "feed",
   "descricao": "Pizzaria ao vivo no mapa",

@@ -1,5 +1,18 @@
 [
  {
+  "quando": "2026-12-16T21:23:18+00:00",
+  "formato": "feed",
+  "descricao": "Sua loja feminina no mapa e ao vivo",
+  "media_id": "18157688527547243",
+  "origem": "casa",
+  "peca": "feed-loja-feminina-no-mapa",
+  "rede": "instagram",
+  "ramo": "moda",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261216-212305.jpg",
+  "fb": "1312620718595159_122130306969430818",
+  "subtipo": "peca"
+ },
+ {
   "quando": "2026-12-16T20:10:51+00:00",
   "formato": "story",
   "descricao": "Você toca a loja sozinha ou com equipe?",

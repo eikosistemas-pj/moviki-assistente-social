@@ -1,5 +1,20 @@
 [
  {
+  "quando": "2026-12-16T10:21:32+00:00",
+  "formato": "story",
+  "descricao": "Venda joias ao vivo no Moviki",
+  "media_id": "18142993831726630",
+  "origem": "casa",
+  "peca": "story-joias-venda-ao-vivo",
+  "rede": "instagram",
+  "ramo": "joalheria",
+  "miniatura": "https://app.moviki.com.br/material/stories/story-joias-venda-ao-vivo.jpg",
+  "tipo": "arte",
+  "cta": false,
+  "trilha": "tech-energia",
+  "fb": "1477562607861328"
+ },
+ {
   "quando": "2026-12-16T10:01:51+00:00",
   "formato": "reel",
   "descricao": "Açaí na foto não mostra o creme. Na live, dá água na boca.",

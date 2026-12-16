@@ -1,5 +1,19 @@
 [
  {
+  "quando": "2026-12-16T07:57:31+00:00",
+  "formato": "reel",
+  "descricao": "Bolsa na foto não mostra o que cabe dentro. Na live, mostra.",
+  "media_id": "18618511312070809",
+  "origem": "casa",
+  "peca": "grade:reel-bolsas-ao-vivo-comente",
+  "rede": "instagram",
+  "ramo": "bolsas",
+  "grade": true,
+  "pilar": "ramo",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-bolsas-ao-vivo-comente.jpg",
+  "fb": "1734487058272810"
+ },
+ {
   "quando": "2026-12-15T17:09:37+00:00",
   "formato": "story",
   "descricao": "O seu cliente prefere pagar como?",

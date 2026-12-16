@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-16T04:59:39+00:00",
+ "gerado": "2026-12-16T12:17:27+00:00",
  "versao": "2026-11-12-chamada-facebook",
  "contas": {
   "instagram": {
    "usuario": "movikiliveshop",
    "seguidores": 1703,
-   "posts": 196,
-   "cota_usada": 6,
+   "posts": 199,
+   "cota_usada": 8,
    "cota_total": 100
   },
   "facebook": {
@@ -154,15 +154,15 @@
    "hoje": true,
    "feed": {
     "esperado": 1,
-    "feito": 0
+    "feito": 1
    },
    "story": {
     "esperado": 2,
-    "feito": 0
+    "feito": 1
    },
    "reel": {
     "esperado": 2,
-    "feito": 0
+    "feito": 2
    }
   }
  ],
@@ -170,12 +170,12 @@
   "7d": {
    "ig": {
     "story": {
-     "posts": 13,
+     "posts": 14,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 13,
+     "posts": 14,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -187,12 +187,12 @@
    },
    "fb": {
     "story": {
-     "posts": 13,
+     "posts": 14,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 13,
+     "posts": 14,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -206,34 +206,34 @@
   "30d": {
    "ig": {
     "story": {
-     "posts": 72,
+     "posts": 73,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 57,
+     "posts": 59,
      "curtidas": 3,
      "comentarios": 0
     },
     "feed": {
-     "posts": 21,
+     "posts": 22,
      "curtidas": 6,
      "comentarios": 0
     }
    },
    "fb": {
     "story": {
-     "posts": 72,
+     "posts": 73,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 57,
+     "posts": 59,
      "curtidas": 0,
      "comentarios": 0
     },
     "feed": {
-     "posts": 21,
+     "posts": 22,
      "curtidas": 0,
      "comentarios": 0
     }
@@ -258,6 +258,108 @@
   }
  ],
  "posts": [
+  {
+   "quando": "2026-12-16T10:21:32+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Venda joias ao vivo no Moviki",
+   "peca": "story-joias-venda-ao-vivo",
+   "ramo": "joalheria",
+   "miniatura": "https://app.moviki.com.br/material/stories/story-joias-venda-ao-vivo.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18142993831726630",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4053345389951820610",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1477562607861328"
+   }
+  },
+  {
+   "quando": "2026-12-16T10:01:51+00:00",
+   "formato": "reel",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Açaí na foto não mostra o creme. Na live, dá água na boca.",
+   "peca": "grade:reel-acai-ao-vivo-comente",
+   "ramo": "acai",
+   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-acai-ao-vivo-comente.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18421634359083041",
+    "link": "https://www.instagram.com/reel/DhAVtNFIDzC/",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "29519472987712332",
+    "link": "https://www.facebook.com/reel/29519472987712332/",
+    "curtidas": 0,
+    "comentarios": 0
+   }
+  },
+  {
+   "quando": "2026-12-16T09:37:24+00:00",
+   "formato": "feed",
+   "origem": "casa",
+   "subtipo": "peca",
+   "titulo": "Pizzaria ao vivo no mapa",
+   "peca": "feed-pizzaria-ao-vivo",
+   "ramo": "alimentacao",
+   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261216-093708.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18080765108774451",
+    "link": "https://www.instagram.com/p/DhATDZ8Dhme/",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1312620718595159_122130241353430818",
+    "link": "https://www.facebook.com/122118442485430818/posts/122130241353430818",
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0
+   }
+  },
+  {
+   "quando": "2026-12-16T07:57:31+00:00",
+   "formato": "reel",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Bolsa na foto não mostra o que cabe dentro. Na live, mostra.",
+   "peca": "grade:reel-bolsas-ao-vivo-comente",
+   "ramo": "bolsas",
+   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-bolsas-ao-vivo-comente.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18618511312070809",
+    "link": "https://www.instagram.com/reel/DhAHflECD6O/",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1734487058272810",
+    "link": "https://www.facebook.com/reel/1734487058272810/",
+    "curtidas": 0,
+    "comentarios": 0
+   }
+  },
   {
    "quando": "2026-12-15T17:09:37+00:00",
    "formato": "story",
@@ -370,10 +472,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "18149023246609937",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4052673322453070661",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "18149023246609937"
    },
    "fb": {
     "id": "29381231751571465"
@@ -4235,7 +4334,7 @@
   {
    "dia": "2026-12-16",
    "ig": 1703,
-   "ig_posts": 196,
+   "ig_posts": 199,
    "fb": 4
   }
  ],

@@ -1,5 +1,18 @@
 [
  {
+  "quando": "2026-12-16T09:37:24+00:00",
+  "formato": "feed",
+  "descricao": "Pizzaria ao vivo no mapa",
+  "media_id": "18080765108774451",
+  "origem": "casa",
+  "peca": "feed-pizzaria-ao-vivo",
+  "rede": "instagram",
+  "ramo": "alimentacao",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261216-093708.jpg",
+  "fb": "1312620718595159_122130241353430818",
+  "subtipo": "peca"
+ },
+ {
   "quando": "2026-12-16T07:57:31+00:00",
   "formato": "reel",
   "descricao": "Bolsa na foto não mostra o que cabe dentro. Na live, mostra.",

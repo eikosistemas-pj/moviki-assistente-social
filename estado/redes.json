@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-15T20:14:24+00:00",
+ "gerado": "2026-12-16T04:59:39+00:00",
  "versao": "2026-11-12-chamada-facebook",
  "contas": {
   "instagram": {
@@ -21,9 +21,9 @@
   "reel": "instagram+facebook"
  },
  "rampa": {
-  "story": "2026-10-12",
   "feed": null,
-  "reel": "2026-10-05"
+  "reel": "2026-10-05",
+  "story": "2026-10-12"
  },
  "so_facebook": false,
  "freio": {
@@ -37,22 +37,6 @@
   "ultimo_acionamento": null
  },
  "agenda": [
-  {
-   "dia": "2026-12-08",
-   "hoje": false,
-   "feed": {
-    "esperado": 1,
-    "feito": 0
-   },
-   "story": {
-    "esperado": 2,
-    "feito": 2
-   },
-   "reel": {
-    "esperado": 2,
-    "feito": 3
-   }
-  },
   {
    "dia": "2026-12-09",
    "hoje": false,
@@ -151,7 +135,7 @@
   },
   {
    "dia": "2026-12-15",
-   "hoje": true,
+   "hoje": false,
    "feed": {
     "esperado": 1,
     "feito": 1
@@ -164,18 +148,34 @@
     "esperado": 2,
     "feito": 2
    }
+  },
+  {
+   "dia": "2026-12-16",
+   "hoje": true,
+   "feed": {
+    "esperado": 1,
+    "feito": 0
+   },
+   "story": {
+    "esperado": 2,
+    "feito": 0
+   },
+   "reel": {
+    "esperado": 2,
+    "feito": 0
+   }
   }
  ],
  "totais": {
   "7d": {
    "ig": {
     "story": {
-     "posts": 15,
+     "posts": 13,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 14,
+     "posts": 13,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -187,12 +187,12 @@
    },
    "fb": {
     "story": {
-     "posts": 15,
+     "posts": 13,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 14,
+     "posts": 13,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -206,12 +206,12 @@
   "30d": {
    "ig": {
     "story": {
-     "posts": 74,
+     "posts": 72,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 59,
+     "posts": 57,
      "curtidas": 3,
      "comentarios": 0
     },
@@ -223,12 +223,12 @@
    },
    "fb": {
     "story": {
-     "posts": 74,
+     "posts": 72,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 59,
+     "posts": 57,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -3755,98 +3755,6 @@
    "fb": {
     "id": "1863489228163603"
    }
-  },
-  {
-   "quando": "2026-11-16T02:26:04+00:00",
-   "formato": "reel",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Semijoia na foto não brilha. Na live, brilha.",
-   "peca": "grade:reel-semijoias-ao-vivo-comente",
-   "ramo": "semijoias",
-   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-semijoias-ao-vivo-comente.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18100851743433871",
-    "link": "https://www.instagram.com/reel/DfyRsTPDKBe/",
-    "curtidas": 0,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "2410545233020843",
-    "link": "https://www.facebook.com/reel/2410545233020843/",
-    "curtidas": 0,
-    "comentarios": 0
-   }
-  },
-  {
-   "quando": "2026-11-16T00:22:09+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Checklist do balcão de live",
-   "peca": "balcao-de-live-checklist-story",
-   "ramo": "geral",
-   "miniatura": "https://app.moviki.com.br/material/stories/balcao-de-live-checklist-story.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18149393620570433"
-   },
-   "fb": {
-    "id": "1131013176195463"
-   }
-  },
-  {
-   "quando": "2026-11-15T21:15:19+00:00",
-   "formato": "reel",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Vai vender por encomenda neste Natal? O Guia FARO mostra a ordem certa.",
-   "peca": "grade:faro-natal-comente",
-   "ramo": "confeitaria",
-   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/faro-natal-comente.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18455297947192637",
-    "link": "https://www.instagram.com/reel/DfxuMHVjrXw/",
-    "curtidas": 0,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "1014553907587386",
-    "link": "https://www.facebook.com/reel/1014553907587386/",
-    "curtidas": 0,
-    "comentarios": 0
-   }
-  },
-  {
-   "quando": "2026-11-15T20:28:23+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "O que o cliente mais pergunta?",
-   "peca": "pergunta:pergunta-repetida",
-   "ramo": "geral",
-   "miniatura": "",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "17916780957472016"
-   },
-   "fb": {
-    "id": "1139395685730486"
-   }
   }
  ],
  "seguidores_hist": [
@@ -4323,28 +4231,34 @@
    "ig": 1703,
    "ig_posts": 196,
    "fb": 4
+  },
+  {
+   "dia": "2026-12-16",
+   "ig": 1703,
+   "ig_posts": 196,
+   "fb": 4
   }
  ],
  "seguidores": {
   "atual": 1703,
-  "ganho_7d": -5,
-  "desde_7d": "2026-12-08",
-  "ganho_30d": -204,
-  "desde_30d": "2026-11-15",
+  "ganho_7d": -3,
+  "desde_7d": "2026-12-09",
+  "ganho_30d": -203,
+  "desde_30d": "2026-11-16",
   "metas": [
    {
     "alvo": 5000,
     "ate": "2026-10-28",
     "falta": 3297,
-    "dias": -48,
+    "dias": -49,
     "por_dia": null
    },
    {
     "alvo": 10000,
     "ate": "2026-12-27",
     "falta": 8297,
-    "dias": 12,
-    "por_dia": 691.4
+    "dias": 11,
+    "por_dia": 754.3
    }
   ]
  },
@@ -4387,21 +4301,8 @@
   "live_na_pagina": true,
   "dias": [
    {
-    "dia": "2026-12-15",
-    "hoje": true,
-    "id": "video-comercio-eletroportateis",
-    "titulo": "Eletroportáteis: venda ao vivo pelo celular",
-    "ramo": "eletronicos",
-    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2F36-video-comercio-eletroportateis-A.mp4?alt=media",
-    "capa": "https://app.moviki.com.br/material/capas/video-comercio-eletroportateis.webp",
-    "duracao": 40.0,
-    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nAir fryer na vitrine, e o cliente comparando preço no aplicativo. Enquanto isso, o seu cliente de sempre está em casa, com o celular na mão.\n\nCom o Moviki, você abre uma live da sua loja direto do celular. Liga o aparelho ao vivo, mostra a voltagem e o tamanho de perto, tira a dúvida no chat e lança a oferta. E quem prefere buscar toca em \"Como chegar\" e vai direto até a sua loja.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #natal #assistenciatecnica #celular #acessorios",
-    "hashtags": "#moviki #natal #assistenciatecnica #celular #acessorios",
-    "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-15-video-comercio-eletroportateis.mp4"
-   },
-   {
     "dia": "2026-12-16",
-    "hoje": false,
+    "hoje": true,
     "id": "video-comercio-moda-fitness",
     "titulo": "Moda fitness: venda ao vivo pelo celular",
     "ramo": "moda",
@@ -4476,6 +4377,19 @@
     "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nPanela boa na prateleira do fundo, e a cliente nem chega até ela. Enquanto isso, as suas clientes de sempre estão em casa, com o celular na mão.\n\nCom o Moviki, você abre uma live da sua loja de utilidades direto do celular. Mostra a tampa, o pote e a garrafa térmica em uso, tira a dúvida no chat e lança a oferta. E quem prefere buscar toca em \"Como chegar\" e vai direto até a sua loja.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #natal #pequenonegocio #empreendedor #comerciolocal",
     "hashtags": "#moviki #natal #pequenonegocio #empreendedor #comerciolocal",
     "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-21-video-comercio-utilidades.mp4"
+   },
+   {
+    "dia": "2026-12-22",
+    "hoje": false,
+    "id": "video-comercio-sertanejos",
+    "titulo": "Produtos do sertão: venda ao vivo pelo celular",
+    "ramo": "alimentacao",
+    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fvideo-comercio-sertanejos.mp4?alt=media",
+    "capa": "https://app.moviki.com.br/material/capas/video-comercio-sertanejos.webp",
+    "duracao": 40.0,
+    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nO supermercado agora vende queijo coalho embalado, e o cliente faz a compra toda num lugar só. Enquanto isso, os seus clientes de sempre estão em casa, com o celular na mão.\n\nCom o Moviki, você abre uma live da sua casa de produtos do sertão direto do celular. Mostra o queijo coalho de perto, responde no chat se é bom pra assar e se chegou carne de sol, e lança a oferta. E quem prefere buscar toca em \"Como chegar\" e vai direto até a sua loja.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #natal #delivery #lanchonete #restaurante",
+    "hashtags": "#moviki #natal #delivery #lanchonete #restaurante",
+    "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-22-video-comercio-sertanejos.mp4"
    }
   ]
  },

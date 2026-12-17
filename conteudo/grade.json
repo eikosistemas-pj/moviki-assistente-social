@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-17-reel-provador-festa",
+ "versao": "2026-12-17-reel-provador-chamada",
  "leia": "Grade de vídeos do robô. Como mexer: conteudo/GRADE-LEIA-ME.md. Vídeo na release 'acervo'; capa em conteudo/acervo-capas/.",
  "itens": [
   {
@@ -584,7 +584,10 @@
     "facebook"
    ],
    "vende_live": false,
+   "chamada": "💬 Comente PROVADOR e receba o link.",
+   "cartela": false,
    "dias": [
+    "2026-12-17",
     "2026-12-22",
     "2026-12-29",
     "2027-01-05"
@@ -594,7 +597,7 @@
    "reconferir_em": "2027-02-15",
    "repetir_apos_dias": 7,
    "marca": "pv01",
-   "obs": "Provador virtual (17/12/2026). Imagens reais do provador (moviki-ai /api/provador) na loja de demonstracao Atelier Vinha, clientes criados por IA. Video em app.moviki.com.br/provador/ (moviki-app). Chamada padrao Comente LIVE + cartela: o funil LIVE leva ao cadastro, onde o provador ja vem liberado. Trocar pela palavra PROVADOR quando existir no ManyChat."
+   "obs": "Provador virtual (17/12/2026). Imagens reais do provador (moviki-ai /api/provador) na loja de demonstracao Atelier Vinha, clientes criados por IA. Video em app.moviki.com.br/provador/ (moviki-app). Chamada propria Comente PROVADOR, sem cartela LIVE: a palavra PROVADOR existe no ManyChat (automacao 'Comente PROVADOR (comentario Instagram)', 17/12/2026) e manda o link do provador no direct. Adiantado para 17/12 a pedido do Paulo."
   }
  ]
 }

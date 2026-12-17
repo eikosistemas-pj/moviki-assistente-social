@@ -1,5 +1,19 @@
 [
  {
+  "quando": "2026-12-17T20:40:05+00:00",
+  "formato": "reel",
+  "descricao": "Foto não mostra se o sofá cabe na sala. Na live, mostra.",
+  "media_id": "18132506501482595",
+  "origem": "casa",
+  "peca": "grade:reel-moveis-ao-vivo-comente",
+  "rede": "instagram",
+  "ramo": "moveis",
+  "grade": true,
+  "pilar": "ramo",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-moveis-ao-vivo-comente.jpg",
+  "fb": "1507645971340332"
+ },
+ {
   "quando": "2026-12-17T19:51:24+00:00",
   "formato": "story",
   "descricao": "Sua loja de utilidades ao vivo no Moviki",

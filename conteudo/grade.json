@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-16-reel-bebe",
+ "versao": "2026-12-17-reel-provador",
  "leia": "Grade de vídeos do robô. Como mexer: conteudo/GRADE-LEIA-ME.md. Vídeo na release 'acervo'; capa em conteudo/acervo-capas/.",
  "itens": [
   {
@@ -12,9 +12,14 @@
    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/video-live-sem-seguidores.jpg",
    "legenda": "Tem plataforma que pede mil seguidores pra liberar a live. A loja que está começando fica de fora.\n\nNo Moviki, a sua loja abre a live pelo celular com zero seguidor e sem aplicativo. Você chama os seus clientes pelo WhatsApp, pelo Status e pelo Instagram, e a tela é só da sua loja. O Pix cai direto na sua conta e o Moviki não cobra comissão sobre a venda.\n\nLive nos planos Premium e Enterprise. Teste grátis de 30 dias, com 2 lives, sem cartão. Conheça pelo link da bio.",
    "tipo_pauta": "conversao",
-   "canais": ["instagram", "facebook"],
+   "canais": [
+    "instagram",
+    "facebook"
+   ],
    "vende_live": true,
-   "dias": ["2026-10-06"],
+   "dias": [
+    "2026-10-06"
+   ],
    "a_partir_de": "2026-10-06",
    "valido_ate": "2027-01-04",
    "reconferir_em": null,
@@ -32,9 +37,14 @@
    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/video-live-sem-comissao.jpg",
    "legenda": "Em muito marketplace, cada venda paga comissão e ainda uma taxa por item.\n\nNo Moviki, o Pix da venda cai direto na sua chave e a gente não cobra comissão sobre a venda. Você paga uma mensalidade fixa, e a live vem no plano Premium, pros clientes que você já tem.\n\nTeste grátis de 30 dias, sem cartão. Conheça pelo link da bio.",
    "tipo_pauta": "conversao",
-   "canais": ["instagram", "facebook"],
+   "canais": [
+    "instagram",
+    "facebook"
+   ],
    "vende_live": true,
-   "dias": ["2026-10-10"],
+   "dias": [
+    "2026-10-10"
+   ],
    "a_partir_de": "2026-10-10",
    "valido_ate": "2027-01-04",
    "reconferir_em": null,
@@ -52,9 +62,14 @@
    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/video-live-oferta-relampago.jpg",
    "legenda": "Oferta relâmpago na live, com a quantidade certa na tela.\n\nNo Moviki, quem gera o Pix da oferta segura a peça por alguns minutos. Sem peça livre, o próximo cliente não recebe o código. Não pagou no prazo, a peça volta sozinha para a oferta. O Pix confirmado entra em vendidos, e a venda no balcão avisa antes quando a peça está reservada.\n\nOferta relâmpago no plano Enterprise. Conheça os planos pelo link da bio.",
    "tipo_pauta": "conversao",
-   "canais": ["instagram", "facebook"],
+   "canais": [
+    "instagram",
+    "facebook"
+   ],
    "vende_live": true,
-   "dias": ["2026-10-24"],
+   "dias": [
+    "2026-10-24"
+   ],
    "a_partir_de": "2026-10-24",
    "valido_ate": "2027-01-04",
    "reconferir_em": null,
@@ -72,9 +87,14 @@
    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/ugc-bastidores-moda.jpg",
    "legenda": "Por trás de uma live dentro da loja: o celular no tripé, a cliente perguntando no chat e o pedido chegando pago do outro lado.\n\nNo Moviki, a sua loja abre a live pelo celular, mostra a peça e responde na hora. A cliente compra ali mesmo e o Pix cai direto na sua conta.\n\nPix dentro da live no plano Enterprise. Cena ilustrativa, loja fictícia. Teste grátis de 30 dias, sem cartão. Conheça pelo link da bio.",
    "tipo_pauta": "conversao",
-   "canais": ["instagram", "facebook"],
+   "canais": [
+    "instagram",
+    "facebook"
+   ],
    "vende_live": true,
-   "dias": ["2026-10-13"],
+   "dias": [
+    "2026-10-13"
+   ],
    "a_partir_de": "2026-10-13",
    "valido_ate": "2027-01-11",
    "reconferir_em": null,
@@ -92,9 +112,14 @@
    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/ugc-bastidores-maquiagem.jpg",
    "legenda": "A cliente sumiu do direct. Na live, ela compra na hora.\n\nPor trás de uma live numa loja de maquiagem: a lojista mostra a cor real do batom, a cliente pergunta no chat e o pedido chega pago na Central de Pedidos.\n\nNo Moviki, a sua loja abre a live pelo celular e uma resposta no chat atende todo mundo que está assistindo. A cliente escolhe o tom, compra ali mesmo e o Pix cai direto na sua conta.\n\nPix dentro da live no plano Enterprise. Cena ilustrativa, loja fictícia. Teste grátis de 30 dias, sem cartão. Conheça pelo link da bio.",
    "tipo_pauta": "conversao",
-   "canais": ["instagram", "facebook"],
+   "canais": [
+    "instagram",
+    "facebook"
+   ],
    "vende_live": true,
-   "dias": ["2026-10-20"],
+   "dias": [
+    "2026-10-20"
+   ],
    "a_partir_de": "2026-10-20",
    "valido_ate": "2027-01-18",
    "reconferir_em": null,
@@ -112,9 +137,14 @@
    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/ugc-bastidores-perfumaria.jpg",
    "legenda": "Foto não tem cheiro. Na live, o cliente pergunta e compra na hora.\n\nPor trás de uma live numa perfumaria: o vendedor descreve as notas e mostra o frasco de perto, o cliente pergunta no chat e o pedido chega pago na Central de Pedidos.\n\nNo Moviki, a sua loja abre a live pelo celular e uma resposta no chat atende todo mundo que está assistindo. O cliente escolhe a fragrância, compra ali mesmo e o Pix cai direto na sua conta.\n\nPix dentro da live no plano Enterprise. Cena ilustrativa, loja fictícia. Teste grátis de 30 dias, sem cartão. Conheça pelo link da bio.",
    "tipo_pauta": "conversao",
-   "canais": ["instagram", "facebook"],
+   "canais": [
+    "instagram",
+    "facebook"
+   ],
    "vende_live": true,
-   "dias": ["2026-10-27"],
+   "dias": [
+    "2026-10-27"
+   ],
    "a_partir_de": "2026-10-27",
    "valido_ate": "2027-01-25",
    "reconferir_em": null,
@@ -132,9 +162,14 @@
    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/ugc-bastidores-presentes.jpg",
    "legenda": "Do escritório, ela comprou o presente sem abrir nenhum site.\n\nPor trás de uma live numa loja de presentes: a loja mostra cada detalhe da cesta de perto, a cliente pergunta no chat e o pedido chega pago na Central de Pedidos, pronto para embalar.\n\nNo Moviki, a sua loja abre a live pelo celular e uma resposta no chat atende todo mundo que está assistindo. A cliente escolhe o presente, compra ali mesmo e o Pix cai direto na sua conta.\n\nPix dentro da live no plano Enterprise. Cena ilustrativa, loja fictícia. Teste grátis de 30 dias, sem cartão. Conheça pelo link da bio.",
    "tipo_pauta": "conversao",
-   "canais": ["instagram", "facebook"],
+   "canais": [
+    "instagram",
+    "facebook"
+   ],
    "vende_live": true,
-   "dias": ["2026-11-03"],
+   "dias": [
+    "2026-11-03"
+   ],
    "a_partir_de": "2026-11-03",
    "valido_ate": "2027-02-01",
    "reconferir_em": null,
@@ -152,9 +187,14 @@
    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/ugc-bastidores-moda-praia.jpg",
    "legenda": "Ela desistiu no checkout. Na live, ela vê o biquíni de perto e compra na hora.\n\nPor trás de uma live numa loja de moda praia: a lojista mostra o biquíni de perto, responde o tamanho no chat e o pedido chega pago na Central de Pedidos, enquanto a equipe já separa a sacola.\n\nNo Moviki, a sua loja abre a live pelo celular e uma resposta no chat atende todo mundo que está assistindo. A cliente escolhe o modelo, compra ali mesmo e o Pix cai direto na sua conta.\n\nPix dentro da live no plano Enterprise. Cena ilustrativa, loja fictícia. Teste grátis de 30 dias, sem cartão. Conheça pelo link da bio.",
    "tipo_pauta": "conversao",
-   "canais": ["instagram", "facebook"],
+   "canais": [
+    "instagram",
+    "facebook"
+   ],
    "vende_live": true,
-   "dias": ["2026-11-10"],
+   "dias": [
+    "2026-11-10"
+   ],
    "a_partir_de": "2026-11-10",
    "valido_ate": "2027-02-08",
    "reconferir_em": null,
@@ -172,9 +212,14 @@
    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/ugc-bastidores-presentes-c.jpg",
    "legenda": "Ela armou uma armadilha... pra quem?\n\nPra quem estava assistindo a live. Na live, a loja mostra cada detalhe da cesta de perto e a cliente compra num toque, sem carrinho e sem checkout.\n\nVitrine espera cliente. A live vai até a cliente.\n\nPix dentro da live no plano Enterprise. Cena ilustrativa, loja fictícia. Teste grátis de 30 dias, sem cartão. Conheça pelo link da bio.",
    "tipo_pauta": "conversao",
-   "canais": ["instagram", "facebook"],
+   "canais": [
+    "instagram",
+    "facebook"
+   ],
    "vende_live": true,
-   "dias": ["2026-10-26"],
+   "dias": [
+    "2026-10-26"
+   ],
    "a_partir_de": "2026-10-26",
    "valido_ate": "2027-01-20",
    "reconferir_em": null,
@@ -192,9 +237,14 @@
    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/ugc-bastidores-perfumaria-c.jpg",
    "legenda": "Ele tá cheirando o celular?\n\nEle estava ao vivo. Na live, ele descreve as notas e mostra o frasco de perto, e a cliente pergunta no chat e compra num toque, sem carrinho e sem checkout.\n\nFoto não tem cheiro. Ao vivo, a descrição tira a dúvida.\n\nPix dentro da live no plano Enterprise. Cena ilustrativa, loja fictícia. Teste grátis de 30 dias, sem cartão. Conheça pelo link da bio.",
    "tipo_pauta": "conversao",
-   "canais": ["instagram", "facebook"],
+   "canais": [
+    "instagram",
+    "facebook"
+   ],
    "vende_live": true,
-   "dias": ["2026-11-05"],
+   "dias": [
+    "2026-11-05"
+   ],
    "a_partir_de": "2026-11-05",
    "valido_ate": "2027-01-20",
    "reconferir_em": null,
@@ -213,11 +263,25 @@
    "legenda": "Vai vender na praia neste verão? 🏖️\n\nO Guia FARO mostra o caminho na ordem certa: o que vender no calor, MEI e licença da prefeitura, o preço que fecha a conta, o kit da areia, o Pix sem golpe e como o cliente te encontra de novo.\n\nLeitura no celular, PDF, audiobook e checklist. Você tem 7 dias para desistir se não servir.",
    "chamada": "💬 Comente VERÃO que eu te mando no direct o link do Guia FARO.",
    "cartela": false,
-   "tiktok": {"video": "https://app.moviki.com.br/faro/verao-na-praia/tiktok-mande-verao.mp4", "palavra": "VERÃO", "dias": ["2026-10-31", "2026-11-13", "2026-11-27", "2026-12-11"]},
+   "tiktok": {
+    "video": "https://app.moviki.com.br/faro/verao-na-praia/tiktok-mande-verao.mp4",
+    "palavra": "VERÃO",
+    "dias": [
+     "2026-10-31",
+     "2026-11-13",
+     "2026-11-27",
+     "2026-12-11"
+    ]
+   },
    "tipo_pauta": "conversao",
-   "canais": ["instagram"],
+   "canais": [
+    "instagram"
+   ],
    "vende_live": false,
-   "dias": ["2026-10-30", "2026-11-06"],
+   "dias": [
+    "2026-10-30",
+    "2026-11-06"
+   ],
    "a_partir_de": "2026-10-29",
    "valido_ate": "2027-02-28",
    "reconferir_em": "2026-12-31",
@@ -237,9 +301,15 @@
    "chamada": "💬 Comente BOLSA que eu te mando no direct a live de uma loja de bolsas funcionando.",
    "cartela": false,
    "tipo_pauta": "conversao",
-   "canais": ["instagram"],
+   "canais": [
+    "instagram"
+   ],
    "vende_live": true,
-   "dias": ["2026-11-09", "2026-11-16", "2026-11-23"],
+   "dias": [
+    "2026-11-09",
+    "2026-11-16",
+    "2026-11-23"
+   ],
    "a_partir_de": "2026-11-06",
    "valido_ate": "2027-01-31",
    "reconferir_em": "2027-01-15",
@@ -259,9 +329,15 @@
    "chamada": "💬 Comente MÓVEIS que eu te mando no direct a live de uma loja de móveis funcionando.",
    "cartela": false,
    "tipo_pauta": "conversao",
-   "canais": ["instagram"],
+   "canais": [
+    "instagram"
+   ],
    "vende_live": true,
-   "dias": ["2026-11-11", "2026-11-18", "2026-11-25"],
+   "dias": [
+    "2026-11-11",
+    "2026-11-18",
+    "2026-11-25"
+   ],
    "a_partir_de": "2026-11-07",
    "valido_ate": "2027-01-31",
    "reconferir_em": "2027-01-15",
@@ -281,9 +357,15 @@
    "chamada": "💬 Comente MODA que eu te mando no direct a live de uma loja de moda funcionando.",
    "cartela": false,
    "tipo_pauta": "conversao",
-   "canais": ["instagram"],
+   "canais": [
+    "instagram"
+   ],
    "vende_live": true,
-   "dias": ["2026-11-07", "2026-11-14", "2026-11-21"],
+   "dias": [
+    "2026-11-07",
+    "2026-11-14",
+    "2026-11-21"
+   ],
    "a_partir_de": "2026-11-06",
    "valido_ate": "2027-01-31",
    "reconferir_em": "2027-01-15",
@@ -303,9 +385,15 @@
    "chamada": "💬 Comente SEMIJOIA que eu te mando no direct a live de uma loja de semijoias funcionando.",
    "cartela": false,
    "tipo_pauta": "conversao",
-   "canais": ["instagram"],
+   "canais": [
+    "instagram"
+   ],
    "vende_live": true,
-   "dias": ["2026-11-08", "2026-11-15", "2026-11-22"],
+   "dias": [
+    "2026-11-08",
+    "2026-11-15",
+    "2026-11-22"
+   ],
    "a_partir_de": "2026-11-06",
    "valido_ate": "2027-01-31",
    "reconferir_em": "2027-01-15",
@@ -325,9 +413,15 @@
    "chamada": "💬 Comente CALÇADO que eu te mando no direct a live de uma loja de calçados funcionando.",
    "cartela": false,
    "tipo_pauta": "conversao",
-   "canais": ["instagram"],
+   "canais": [
+    "instagram"
+   ],
    "vende_live": true,
-   "dias": ["2026-11-10", "2026-11-17", "2026-11-24"],
+   "dias": [
+    "2026-11-10",
+    "2026-11-17",
+    "2026-11-24"
+   ],
    "a_partir_de": "2026-11-06",
    "valido_ate": "2027-01-31",
    "reconferir_em": "2027-01-15",
@@ -347,9 +441,15 @@
    "chamada": "💬 Comente COSMÉTICO que eu te mando no direct a live de uma loja de cosméticos funcionando.",
    "cartela": false,
    "tipo_pauta": "conversao",
-   "canais": ["instagram"],
+   "canais": [
+    "instagram"
+   ],
    "vende_live": true,
-   "dias": ["2026-11-12", "2026-11-19", "2026-11-26"],
+   "dias": [
+    "2026-11-12",
+    "2026-11-19",
+    "2026-11-26"
+   ],
    "a_partir_de": "2026-11-06",
    "valido_ate": "2027-01-31",
    "reconferir_em": "2027-01-15",
@@ -369,9 +469,15 @@
    "chamada": "💬 Comente PETSHOP que eu te mando no direct a live de um pet shop funcionando.",
    "cartela": false,
    "tipo_pauta": "conversao",
-   "canais": ["instagram"],
+   "canais": [
+    "instagram"
+   ],
    "vende_live": true,
-   "dias": ["2026-11-13", "2026-11-20", "2026-11-27"],
+   "dias": [
+    "2026-11-13",
+    "2026-11-20",
+    "2026-11-27"
+   ],
    "a_partir_de": "2026-11-06",
    "valido_ate": "2027-01-31",
    "reconferir_em": "2027-01-15",
@@ -391,9 +497,15 @@
    "chamada": "💬 Comente AÇAÍ que eu te mando no direct a live de uma loja de açaí funcionando.",
    "cartela": false,
    "tipo_pauta": "conversao",
-   "canais": ["instagram"],
+   "canais": [
+    "instagram"
+   ],
    "vende_live": true,
-   "dias": ["2026-11-09", "2026-11-16", "2026-11-23"],
+   "dias": [
+    "2026-11-09",
+    "2026-11-16",
+    "2026-11-23"
+   ],
    "a_partir_de": "2026-11-06",
    "valido_ate": "2027-01-31",
    "reconferir_em": "2027-01-15",
@@ -413,9 +525,15 @@
    "chamada": "💬 Comente BOLO que eu te mando no direct a live de uma confeitaria funcionando.",
    "cartela": false,
    "tipo_pauta": "conversao",
-   "canais": ["instagram"],
+   "canais": [
+    "instagram"
+   ],
    "vende_live": true,
-   "dias": ["2026-11-11", "2026-11-18", "2026-11-25"],
+   "dias": [
+    "2026-11-11",
+    "2026-11-18",
+    "2026-11-25"
+   ],
    "a_partir_de": "2026-11-06",
    "valido_ate": "2027-01-31",
    "reconferir_em": "2027-01-15",
@@ -435,15 +553,48 @@
    "chamada": "💬 Comente BEBÊ que eu te mando no direct a live de uma loja de bebê funcionando.",
    "cartela": false,
    "tipo_pauta": "conversao",
-   "canais": ["instagram"],
+   "canais": [
+    "instagram"
+   ],
    "vende_live": true,
-   "dias": ["2026-12-19", "2026-12-26", "2027-01-02"],
+   "dias": [
+    "2026-12-19",
+    "2026-12-26",
+    "2027-01-02"
+   ],
    "a_partir_de": "2026-12-18",
    "valido_ate": "2027-03-31",
    "reconferir_em": "2027-03-15",
    "repetir_apos_dias": 7,
    "marca": "34b9",
    "obs": "Ramo bebe (2026-12-18). Mesmo vídeo do direct (live-bebe, loja de exemplo) com o fim trocado (sem \"toca em Começar agora grátis\") e a cartela falada \"Comenta BEBÊ\" colada. Só Instagram: a palavra BEBÊ dispara \"Comente BEBÊ\" do ManyChat, que não está no Facebook. Cartela LIVE desligada. Vídeo no Firebase Storage material/ (subido pelo Paulo)."
+  },
+  {
+   "id": "reel-provador-comente",
+   "formato": "reel",
+   "pilar": "recurso",
+   "ramo": "moda",
+   "titulo": "Seu cliente se vê com a peça antes de comprar",
+   "video": "https://app.moviki.com.br/provador/reel-provador-comente.mp4",
+   "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-provador-comente.jpg",
+   "legenda": "Seu cliente se vê com a peça antes de comprar. 👗💍💄\n\nNo Moviki, a página da sua loja ganha o Provador virtual: o cliente toca em Provar em mim, manda uma foto e vê a roupa, a semijoia ou o batom montados nele, com uma barra para comparar antes e depois. Gostou? Quero este leva direto para a sacola da sua loja.\n\nToda loja no teste grátis de 30 dias ganha 10 provas de cortesia. Moda praia, íntima e infantil ficam fora, por segurança. Imagens feitas pelo provador na loja de demonstração do Moviki; clientes criados por IA.",
+   "tipo_pauta": "conversao",
+   "canais": [
+    "instagram",
+    "facebook"
+   ],
+   "vende_live": false,
+   "dias": [
+    "2026-12-22",
+    "2026-12-29",
+    "2027-01-05"
+   ],
+   "a_partir_de": "2026-12-17",
+   "valido_ate": "2027-03-31",
+   "reconferir_em": "2027-02-15",
+   "repetir_apos_dias": 7,
+   "marca": "pv01",
+   "obs": "Provador virtual (17/12/2026). Imagens reais do provador (moviki-ai /api/provador) na loja de demonstracao Atelier Vinha, clientes criados por IA. Video em app.moviki.com.br/provador/ (moviki-app). Chamada padrao Comente LIVE + cartela: o funil LIVE leva ao cadastro, onde o provador ja vem liberado. Trocar pela palavra PROVADOR quando existir no ManyChat."
   }
  ]
 }

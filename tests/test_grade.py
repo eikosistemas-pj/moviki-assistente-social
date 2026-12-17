@@ -196,3 +196,12 @@ def test_grade_do_repositorio_esta_valida_e_limpa(monkeypatch):
             assert esperado(it["formato"], date.fromisoformat(d)) > 0, f"{it['id']} marcado em dia sem {it['formato']}"
         capa = config.CONTEUDO_DIR / "acervo-capas" / (it["id"] + ".jpg")
         assert capa.exists(), f"falta a capa {capa.name}"
+
+
+def test_video_do_provador_no_app_vale():
+    ok = "https://app.moviki.com.br/provador/reel-provador-comente.mp4"
+    assert grade.validar(item(video=ok)) == []
+    for url in ("https://app.moviki.com.br/provador/sub/x.mp4",
+                "https://app.moviki.com.br/provador/x.mp4?t=1",
+                "https://app.moviki.com.br/provadorx/x.mp4"):
+        assert grade.validar(item(video=url)) != [], url

@@ -15,7 +15,8 @@ ONDE MORA
                           material/ (leitura publica; o Paulo sobe tudo num lugar so)
                           OU, desde 28/10/2026, so para os Guias FARO, a pagina de
                           venda do guia em app.moviki.com.br/faro/<guia>/ (nunca a
-                          pasta paga faro/c/)
+                          pasta paga faro/c/) OU, desde 17/12/2026, os videos do
+                          provador virtual em app.moviki.com.br/provador/
   capa                 -> conteudo/acervo-capas/<id>.jpg (raw do GitHub:
                           a Meta aceita e o painel do dono mostra)
 
@@ -49,7 +50,10 @@ URL_VIDEO = re.compile(r"^(https://github\.com/eikosistemas-pj/moviki-assistente
                        # 28/10/2026: video de venda dos Guias FARO, publico na pagina de venda do
                        # proprio guia (app.moviki.com.br/faro/<guia>/). Uma pasta so: o conteudo
                        # pago (faro/c/<hash>/) nunca casa com este padrao.
-                       r"|https://app\.moviki\.com\.br/faro/[a-z0-9-]+/[a-z0-9-]+\.mp4)$")
+                       r"|https://app\.moviki\.com\.br/faro/[a-z0-9-]+/[a-z0-9-]+\.mp4"
+                       # 17/12/2026: videos do provador virtual, publicos em
+                       # app.moviki.com.br/provador/ (pasta do moviki-app, so video de divulgacao).
+                       r"|https://app\.moviki\.com\.br/provador/[a-z0-9-]+\.mp4)$")
 URL_CAPA = re.compile(r"^https://raw\.githubusercontent\.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/[a-z0-9-]+\.jpg$")
 ID_OK = re.compile(r"^[a-z0-9][a-z0-9-]{2,79}$")
 

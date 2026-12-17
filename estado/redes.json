@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-17T07:08:56+00:00",
+ "gerado": "2026-12-17T17:10:34+00:00",
  "versao": "2026-11-12-chamada-facebook",
  "contas": {
   "instagram": {
    "usuario": "movikiliveshop",
-   "seguidores": 1703,
+   "seguidores": 1702,
    "posts": 202,
-   "cota_usada": 10,
+   "cota_usada": 7,
    "cota_total": 100
   },
   "facebook": {
@@ -21,9 +21,9 @@
   "reel": "instagram+facebook"
  },
  "rampa": {
-  "feed": null,
+  "story": "2026-10-12",
   "reel": "2026-10-05",
-  "story": "2026-10-12"
+  "feed": null
  },
  "so_facebook": false,
  "freio": {
@@ -158,7 +158,7 @@
    },
    "story": {
     "esperado": 2,
-    "feito": 0
+    "feito": 1
    },
    "reel": {
     "esperado": 2,
@@ -169,13 +169,13 @@
  "totais": {
   "7d": {
    "ig": {
-    "reel": {
-     "posts": 15,
+    "story": {
+     "posts": 16,
      "curtidas": 0,
      "comentarios": 0
     },
-    "story": {
-     "posts": 16,
+    "reel": {
+     "posts": 14,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -186,13 +186,13 @@
     }
    },
    "fb": {
-    "reel": {
-     "posts": 15,
+    "story": {
+     "posts": 16,
      "curtidas": 0,
      "comentarios": 0
     },
-    "story": {
-     "posts": 16,
+    "reel": {
+     "posts": 14,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -205,14 +205,14 @@
   },
   "30d": {
    "ig": {
+    "story": {
+     "posts": 75,
+     "curtidas": 0,
+     "comentarios": 0
+    },
     "reel": {
      "posts": 59,
      "curtidas": 3,
-     "comentarios": 0
-    },
-    "story": {
-     "posts": 74,
-     "curtidas": 0,
      "comentarios": 0
     },
     "feed": {
@@ -222,13 +222,13 @@
     }
    },
    "fb": {
-    "reel": {
-     "posts": 59,
+    "story": {
+     "posts": 75,
      "curtidas": 0,
      "comentarios": 0
     },
-    "story": {
-     "posts": 74,
+    "reel": {
+     "posts": 59,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -242,6 +242,29 @@
  },
  "alertas": [],
  "posts": [
+  {
+   "quando": "2026-12-17T17:01:43+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Body na foto não mostra o tecido. Na live, mostra.",
+   "peca": "video:video-bebe-ao-vivo",
+   "ramo": "infantil",
+   "miniatura": "https://app.moviki.com.br/material/capas/reel-bebe-ao-vivo.webp",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18000942585058661",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4054271582594828906",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "2086328172083159"
+   }
+  },
   {
    "quando": "2026-12-17T02:52:14+00:00",
    "formato": "reel",
@@ -404,10 +427,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "18142993831726630",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4053345389951820610",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "18142993831726630"
    },
    "fb": {
     "id": "1477562607861328"
@@ -4346,31 +4366,31 @@
   },
   {
    "dia": "2026-12-17",
-   "ig": 1703,
+   "ig": 1702,
    "ig_posts": 202,
    "fb": 4
   }
  ],
  "seguidores": {
-  "atual": 1703,
-  "ganho_7d": -4,
+  "atual": 1702,
+  "ganho_7d": -5,
   "desde_7d": "2026-12-10",
-  "ganho_30d": -203,
+  "ganho_30d": -204,
   "desde_30d": "2026-11-17",
   "metas": [
    {
     "alvo": 5000,
     "ate": "2026-10-28",
-    "falta": 3297,
+    "falta": 3298,
     "dias": -50,
     "por_dia": null
    },
    {
     "alvo": 10000,
     "ate": "2026-12-27",
-    "falta": 8297,
+    "falta": 8298,
     "dias": 10,
-    "por_dia": 829.7
+    "por_dia": 829.8
    }
   ]
  },

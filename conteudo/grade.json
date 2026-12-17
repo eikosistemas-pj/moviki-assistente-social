@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-17-reel-provador",
+ "versao": "2026-12-17-reel-provador-festa",
  "leia": "Grade de vídeos do robô. Como mexer: conteudo/GRADE-LEIA-ME.md. Vídeo na release 'acervo'; capa em conteudo/acervo-capas/.",
  "itens": [
   {
@@ -577,7 +577,7 @@
    "titulo": "Seu cliente se vê com a peça antes de comprar",
    "video": "https://app.moviki.com.br/provador/reel-provador-comente.mp4",
    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-provador-comente.jpg",
-   "legenda": "Seu cliente se vê com a peça antes de comprar. 👗💍💄\n\nNo Moviki, a página da sua loja ganha o Provador virtual: o cliente toca em Provar em mim, manda uma foto e vê a roupa, a semijoia ou o batom montados nele, com uma barra para comparar antes e depois. Gostou? Quero este leva direto para a sacola da sua loja.\n\nToda loja no teste grátis de 30 dias ganha 10 provas de cortesia. Moda praia, íntima e infantil ficam fora, por segurança. Imagens feitas pelo provador na loja de demonstração do Moviki; clientes criados por IA.",
+   "legenda": "Seu cliente se vê com a peça antes de comprar. 👗💍💄\n\nNo Moviki, a página da sua loja ganha o Provador virtual: o cliente toca em Provar em mim, manda uma foto e vê o vestido, o sapato, a semijoia ou a maquiagem montados nele, com uma barra para comparar antes e depois. Gostou? Quero este leva direto para a sacola da sua loja.\n\nToda loja no teste grátis de 30 dias ganha 10 provas de cortesia. Moda praia, íntima e infantil ficam fora, por segurança. Imagens feitas pelo provador na loja de demonstração do Moviki; clientes criados por IA.",
    "tipo_pauta": "conversao",
    "canais": [
     "instagram",

@@ -1,5 +1,23 @@
 [
  {
+  "quando": "2026-12-18T19:50:48+00:00",
+  "formato": "story",
+  "descricao": "Ela armou uma armadilha... pra quem? Pra quem estava na live.",
+  "media_id": "18136992088855255",
+  "origem": "casa",
+  "peca": "video:grade:ugc-bastidores-presentes-c",
+  "rede": "instagram",
+  "ramo": "casa",
+  "grade": true,
+  "pilar": "ramo",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/ugc-bastidores-presentes-c.jpg",
+  "tipo": "video",
+  "cta": true,
+  "trilha": "funk-pop-leve",
+  "corte": "0.0-15.6",
+  "fb": "1706503197638339"
+ },
+ {
   "quando": "2026-12-18T19:21:10+00:00",
   "formato": "feed",
   "descricao": "Artesanato que encanta mais pessoas",

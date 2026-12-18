@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-17-reel-provador-festa",
+ "versao": "2026-12-18-provador-videos",
  "leia": "Grade de vídeos do robô. Como mexer: conteudo/GRADE-LEIA-ME.md. Vídeo na release 'acervo'; capa em conteudo/acervo-capas/.",
  "itens": [
   {
@@ -595,6 +595,106 @@
    "repetir_apos_dias": 7,
    "marca": "pv01",
    "obs": "Provador virtual (17/12/2026). Imagens reais do provador (moviki-ai /api/provador) na loja de demonstracao Atelier Vinha, clientes criados por IA. Video em app.moviki.com.br/provador/ (moviki-app). Chamada padrao Comente LIVE + cartela: o funil LIVE leva ao cadastro, onde o provador ja vem liberado. Trocar pela palavra PROVADOR quando existir no ManyChat."
+  },
+  {
+   "id": "pv-anuncio-moda-festa",
+   "formato": "reel",
+   "pilar": "recurso",
+   "ramo": "moda",
+   "titulo": "A cliente da boutique se vê com o vestido antes de comprar",
+   "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fpv-anuncio-moda-festa.mp4?alt=media",
+   "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/pv-anuncio-moda-festa.jpg",
+   "legenda": "Ela gostou do vestido, mas não sabe como fica nela. 👗\n\nNa loja online da boutique no Moviki, a cliente toca em Provar em mim, manda uma foto e se vê com a peça, com uma barra para comparar antes e depois. Gostou? Quero este leva direto para a sacola da loja.\n\nProvador virtual no plano Pró, R$ 39,90/mês. Teste grátis de 30 dias, sem cartão. Simulação por IA; clientes criados por IA.\n\nConheça pelo link da bio.",
+   "tipo_pauta": "conversao",
+   "canais": [
+    "instagram",
+    "facebook"
+   ],
+   "vende_live": false,
+   "dias": [
+    "2026-12-18",
+    "2026-12-27"
+   ],
+   "a_partir_de": "2026-12-18",
+   "valido_ate": "2027-03-31",
+   "reconferir_em": "2027-02-15",
+   "repetir_apos_dias": 7,
+   "obs": "Provador virtual, video do anuncio do Meta (18/12/2026), aprovado pelo Paulo com a trilha original. Clientes e simulacao feitos por IA. Video no Firebase Storage material/ (subido pelo Paulo). Sem carimbo anticopia (a ferramenta fica no Project). Reconferir o preco R$ 39,90 do Pro em 15/02."
+  },
+  {
+   "id": "pv-anuncio-semijoias",
+   "formato": "reel",
+   "pilar": "recurso",
+   "ramo": "joalheria",
+   "titulo": "Colar e brincos na foto da cliente",
+   "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fpv-anuncio-semijoias.mp4?alt=media",
+   "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/pv-anuncio-semijoias.jpg",
+   "legenda": "Como fica o colar com o decote dela? 💍\n\nNa loja de semijoias no Moviki, a cliente toca em Provar em mim, manda uma foto e vê o colar e os brincos montados nela, com a barra de antes e depois. Gostou? Quero este leva direto para a sacola da loja.\n\nProvador virtual no plano Pró, R$ 39,90/mês. Teste grátis de 30 dias, sem cartão. Simulação por IA; clientes criados por IA.\n\nConheça pelo link da bio.",
+   "tipo_pauta": "conversao",
+   "canais": [
+    "instagram",
+    "facebook"
+   ],
+   "vende_live": false,
+   "dias": [
+    "2026-12-18",
+    "2026-12-27"
+   ],
+   "a_partir_de": "2026-12-18",
+   "valido_ate": "2027-03-31",
+   "reconferir_em": "2027-02-15",
+   "repetir_apos_dias": 7,
+   "obs": "Provador virtual, video do anuncio do Meta (18/12/2026), aprovado pelo Paulo com a trilha original. Clientes e simulacao feitos por IA. Video no Firebase Storage material/ (subido pelo Paulo). Sem carimbo anticopia (a ferramenta fica no Project). Reconferir o preco R$ 39,90 do Pro em 15/02."
+  },
+  {
+   "id": "pv-anuncio-maquiagem",
+   "formato": "reel",
+   "pilar": "recurso",
+   "ramo": "beleza",
+   "titulo": "A make de festa no rosto dela",
+   "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fpv-anuncio-maquiagem.mp4?alt=media",
+   "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/pv-anuncio-maquiagem.jpg",
+   "legenda": "A make de festa no rosto dela, antes de comprar a paleta. 💄\n\nNa loja de maquiagem no Moviki, a cliente toca em Provar em mim, manda uma foto e vê a make no próprio rosto, com a barra de antes e depois. Gostou? Quero este leva direto para a sacola da loja.\n\nProvador virtual no plano Pró, R$ 39,90/mês. Teste grátis de 30 dias, sem cartão. Simulação por IA; clientes criados por IA.\n\nConheça pelo link da bio.",
+   "tipo_pauta": "conversao",
+   "canais": [
+    "instagram",
+    "facebook"
+   ],
+   "vende_live": false,
+   "dias": [
+    "2026-12-19",
+    "2026-12-28"
+   ],
+   "a_partir_de": "2026-12-18",
+   "valido_ate": "2027-03-31",
+   "reconferir_em": "2027-02-15",
+   "repetir_apos_dias": 7,
+   "obs": "Provador virtual, video do anuncio do Meta (18/12/2026), aprovado pelo Paulo com a trilha original. Clientes e simulacao feitos por IA. Video no Firebase Storage material/ (subido pelo Paulo). Sem carimbo anticopia (a ferramenta fica no Project). Reconferir o preco R$ 39,90 do Pro em 15/02."
+  },
+  {
+   "id": "pv-anuncio-moda-cetim",
+   "formato": "reel",
+   "pilar": "recurso",
+   "ramo": "moda",
+   "titulo": "A cliente prova o vestido pela foto",
+   "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fpv-anuncio-moda-cetim.mp4?alt=media",
+   "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/pv-anuncio-moda-cetim.jpg",
+   "legenda": "O botão Provar fica em cada peça da vitrine. 👗\n\nA cliente escolhe o vestido na vitrine da boutique, toca em Provar em mim, manda uma foto e vê o vestido nela antes de decidir. Gostou? Quero este leva direto para a sacola da loja.\n\nProvador virtual no plano Pró, R$ 39,90/mês. Teste grátis de 30 dias, sem cartão. Simulação por IA; clientes criados por IA.\n\nConheça pelo link da bio.",
+   "tipo_pauta": "conversao",
+   "canais": [
+    "instagram",
+    "facebook"
+   ],
+   "vende_live": false,
+   "dias": [
+    "2026-12-20",
+    "2026-12-28"
+   ],
+   "a_partir_de": "2026-12-18",
+   "valido_ate": "2027-03-31",
+   "reconferir_em": "2027-02-15",
+   "repetir_apos_dias": 7,
+   "obs": "Provador virtual, video do anuncio do Meta (18/12/2026), aprovado pelo Paulo com a trilha original. Clientes e simulacao feitos por IA. Video no Firebase Storage material/ (subido pelo Paulo). Sem carimbo anticopia (a ferramenta fica no Project). Reconferir o preco R$ 39,90 do Pro em 15/02."
   }
  ]
 }

@@ -1,5 +1,18 @@
 [
  {
+  "quando": "2026-12-18T19:21:10+00:00",
+  "formato": "feed",
+  "descricao": "Artesanato que encanta mais pessoas",
+  "media_id": "17982981072148849",
+  "origem": "casa",
+  "peca": "feed-artesanato-encanta",
+  "rede": "instagram",
+  "ramo": "artesanato",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261218-192054.jpg",
+  "fb": "1312620718595159_122130531687430818",
+  "subtipo": "peca"
+ },
+ {
   "quando": "2026-12-18T16:38:19+00:00",
   "formato": "story",
   "descricao": "Checklist do balcão de live",

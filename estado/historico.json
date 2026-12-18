@@ -1,5 +1,23 @@
 [
  {
+  "quando": "2026-12-18T02:44:22+00:00",
+  "formato": "story",
+  "descricao": "Ela desistiu no checkout. Na live, ela vê o biquíni de perto e compra na hora.",
+  "media_id": "18140581969730357",
+  "origem": "casa",
+  "peca": "video:grade:ugc-bastidores-moda-praia",
+  "rede": "instagram",
+  "ramo": "moda",
+  "grade": true,
+  "pilar": "ramo",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/ugc-bastidores-moda-praia.jpg",
+  "tipo": "video",
+  "cta": true,
+  "trilha": "acustico-feliz",
+  "corte": "0.0-14.1",
+  "fb": "2336546540595575"
+ },
+ {
   "quando": "2026-12-18T01:51:06+00:00",
   "formato": "reel",
   "descricao": "Bolo na foto não mostra as camadas. Na live, mostra.",

@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-18T06:28:40+00:00",
- "versao": "2026-11-12-chamada-facebook",
+ "gerado": "2026-12-18T16:43:09+00:00",
+ "versao": "2026-12-18-grade-vsl-provador",
  "contas": {
   "instagram": {
    "usuario": "movikiliveshop",
-   "seguidores": 1704,
+   "seguidores": 1708,
    "posts": 205,
-   "cota_usada": 7,
+   "cota_usada": 8,
    "cota_total": 100
   },
   "facebook": {
@@ -21,9 +21,9 @@
   "reel": "instagram+facebook"
  },
  "rampa": {
-  "story": "2026-10-12",
   "feed": null,
-  "reel": "2026-10-05"
+  "reel": "2026-10-05",
+  "story": "2026-10-12"
  },
  "so_facebook": false,
  "freio": {
@@ -158,7 +158,7 @@
    },
    "story": {
     "esperado": 2,
-    "feito": 0
+    "feito": 1
    },
    "reel": {
     "esperado": 2,
@@ -170,34 +170,34 @@
   "7d": {
    "ig": {
     "story": {
-     "posts": 19,
+     "posts": 18,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 16,
+     "posts": 14,
      "curtidas": 0,
      "comentarios": 0
     },
     "feed": {
-     "posts": 6,
+     "posts": 5,
      "curtidas": 2,
      "comentarios": 0
     }
    },
    "fb": {
     "story": {
-     "posts": 19,
+     "posts": 18,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 16,
+     "posts": 14,
      "curtidas": 0,
      "comentarios": 0
     },
     "feed": {
-     "posts": 6,
+     "posts": 5,
      "curtidas": 0,
      "comentarios": 0
     }
@@ -206,7 +206,7 @@
   "30d": {
    "ig": {
     "story": {
-     "posts": 75,
+     "posts": 76,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -217,13 +217,13 @@
     },
     "feed": {
      "posts": 22,
-     "curtidas": 6,
+     "curtidas": 7,
      "comentarios": 0
     }
    },
    "fb": {
     "story": {
-     "posts": 75,
+     "posts": 76,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -240,8 +240,67 @@
    }
   }
  },
- "alertas": [],
+ "alertas": [
+  {
+   "nivel": "atencao",
+   "tipo": "tiktok",
+   "texto": "1 vídeo(s) novo(s) do Kit TikTok esperando o arquivo no Firebase (pasta material)."
+  },
+  {
+   "nivel": "grave",
+   "tipo": "grade",
+   "texto": "Grade: Provador virtual: a IA veste a peça na foto da cliente está marcado para 20/12, mas o vídeo não está no acervo. Suba o arquivo vsl-provador-comente.mp4 no Firebase (Storage, pasta material) ou na release acervo do GitHub, conforme o endereço da grade."
+  },
+  {
+   "nivel": "grave",
+   "tipo": "grade",
+   "texto": "Grade: Provador virtual: a IA veste a peça na foto da cliente está marcado para 24/12, mas o vídeo não está no acervo. Suba o arquivo vsl-provador-comente.mp4 no Firebase (Storage, pasta material) ou na release acervo do GitHub, conforme o endereço da grade."
+  },
+  {
+   "nivel": "grave",
+   "tipo": "grade",
+   "texto": "Grade: Provador virtual: a IA veste a peça na foto da cliente está marcado para 31/12, mas o vídeo não está no acervo. Suba o arquivo vsl-provador-comente.mp4 no Firebase (Storage, pasta material) ou na release acervo do GitHub, conforme o endereço da grade."
+  },
+  {
+   "nivel": "grave",
+   "tipo": "grade",
+   "texto": "Grade: Provador virtual por R$ 39,90: a peça vestida na foto da cliente está marcado para 21/12, mas o vídeo não está no acervo. Suba o arquivo vsl-provador-link.mp4 no Firebase (Storage, pasta material) ou na release acervo do GitHub, conforme o endereço da grade."
+  },
+  {
+   "nivel": "grave",
+   "tipo": "grade",
+   "texto": "Grade: Provador virtual por R$ 39,90: a peça vestida na foto da cliente está marcado para 26/12, mas o vídeo não está no acervo. Suba o arquivo vsl-provador-link.mp4 no Firebase (Storage, pasta material) ou na release acervo do GitHub, conforme o endereço da grade."
+  },
+  {
+   "nivel": "grave",
+   "tipo": "grade",
+   "texto": "Grade: Provador virtual por R$ 39,90: a peça vestida na foto da cliente está marcado para 30/12, mas o vídeo não está no acervo. Suba o arquivo vsl-provador-link.mp4 no Firebase (Storage, pasta material) ou na release acervo do GitHub, conforme o endereço da grade."
+  }
+ ],
  "posts": [
+  {
+   "quando": "2026-12-18T16:38:19+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Checklist do balcão de live",
+   "peca": "balcao-de-live-checklist-story",
+   "ramo": "geral",
+   "miniatura": "https://app.moviki.com.br/material/stories/balcao-de-live-checklist-story.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "17888086974528157",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4054984643584450926",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1923362272411404"
+   }
+  },
   {
    "quando": "2026-12-18T02:44:22+00:00",
    "formato": "story",
@@ -307,7 +366,7 @@
    "ig": {
     "id": "18136828309685906",
     "link": "https://www.instagram.com/p/DhEgyuxG8pf/",
-    "curtidas": 0,
+    "curtidas": 1,
     "comentarios": 0
    },
    "fb": {
@@ -404,10 +463,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "18000942585058661",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4054271582594828906",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "18000942585058661"
    },
    "fb": {
     "id": "2086328172083159"
@@ -4372,31 +4428,31 @@
   },
   {
    "dia": "2026-12-18",
-   "ig": 1704,
+   "ig": 1708,
    "ig_posts": 205,
    "fb": 4
   }
  ],
  "seguidores": {
-  "atual": 1704,
-  "ganho_7d": -2,
+  "atual": 1708,
+  "ganho_7d": 2,
   "desde_7d": "2026-12-11",
-  "ganho_30d": -201,
+  "ganho_30d": -197,
   "desde_30d": "2026-11-18",
   "metas": [
    {
     "alvo": 5000,
     "ate": "2026-10-28",
-    "falta": 3296,
+    "falta": 3292,
     "dias": -51,
     "por_dia": null
    },
    {
     "alvo": 10000,
     "ate": "2026-12-27",
-    "falta": 8296,
+    "falta": 8292,
     "dias": 9,
-    "por_dia": 921.8
+    "por_dia": 921.3
    }
   ]
  },
@@ -4435,7 +4491,7 @@
   "falhas_agora": 0
  },
  "tiktok": {
-  "videos_disponiveis": 50,
+  "videos_disponiveis": 54,
   "live_na_pagina": true,
   "dias": [
    {
@@ -4449,59 +4505,63 @@
     "duracao": 40.0,
     "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nCalor chegando, e a moda praia parada na arara. Enquanto isso, as suas clientes de sempre estão em casa, com o celular na mão.\n\nCom o Moviki, você abre uma live da sua loja direto do celular. Mostra a estampa de perto, o tecido no cabide, tira a dúvida do tamanho no chat e lança a oferta. E quem quer provar toca em \"Como chegar\" e vai direto até a sua loja.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #natal #lojaderoupa #modafeminina #lojista",
     "hashtags": "#moviki #natal #lojaderoupa #modafeminina #lojista",
+    "novo": false,
     "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-18-video-comercio-moda-praia.mp4"
    },
    {
     "dia": "2026-12-19",
     "hoje": false,
-    "id": "video-comercio-naturais",
-    "titulo": "Produtos naturais: venda ao vivo pelo celular",
-    "ramo": "naturais",
-    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fvideo-comercio-naturais.mp4?alt=media",
-    "capa": "https://app.moviki.com.br/material/capas/video-comercio-naturais.webp",
-    "duracao": 40.0,
-    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nChegou novidade no granel, e ninguém do bairro fica sabendo. Enquanto isso, as suas clientes de sempre estão em casa, com o celular na mão.\n\nCom o Moviki, você abre uma live do seu empório direto do celular. Pesa na hora, mostra o chá e a castanha de perto, responde no chat quanto a cliente quer levar e lança a oferta. E quem prefere buscar toca em \"Como chegar\" e vai direto até a sua loja.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #natal #produtosnaturais #vidasaudavel #lojadenaturais",
-    "hashtags": "#moviki #natal #produtosnaturais #vidasaudavel #lojadenaturais",
-    "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-19-video-comercio-naturais.mp4"
+    "id": "pv-maquiagem",
+    "titulo": "A cliente vê a make de festa no próprio rosto antes de comprar",
+    "ramo": "beleza",
+    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fpv-anuncio-maquiagem.mp4?alt=media",
+    "capa": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fpv-anuncio-maquiagem-capa.jpg?alt=media",
+    "duracao": 13.5,
+    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nA cliente vê a make de festa no próprio rosto antes de comprar.\n\nCom o provador virtual do Moviki, ela toca em Provar em mim na página da loja, manda uma foto do rosto e a nossa IA faz o resto: a make aparece aplicada nela, com a cor e o acabamento. Sem baixar app.\n\nPor apenas R$ 39,90 você já tem acesso a essa ferramenta de vendas surreal. Imagens ilustrativas. Link na bio.\n\n#moviki #natal #salaodebeleza #esteticista #manicure",
+    "hashtags": "#moviki #natal #salaodebeleza #esteticista #manicure",
+    "novo": true,
+    "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-19-pv-maquiagem.mp4"
    },
    {
     "dia": "2026-12-20",
     "hoje": false,
-    "id": "video-comercio-perfumaria",
-    "titulo": "Perfumaria: venda ao vivo pelo celular",
-    "ramo": "beleza",
-    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fvideo-comercio-perfumaria.mp4?alt=media",
-    "capa": "https://app.moviki.com.br/material/capas/video-comercio-perfumaria.webp",
-    "duracao": 40.0,
-    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nPerfume não tem cheiro na foto, e a cliente passa reto. Enquanto isso, as suas clientes de sempre estão em casa, com o celular na mão.\n\nCom o Moviki, você abre uma live da sua perfumaria direto do celular. Descreve as notas de cada fragrância, mostra o frasco de perto, monta o kit presente com a cliente no chat e lança a oferta. E quem prefere buscar toca em \"Como chegar\" e vai direto até a sua loja.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #natal #salaodebeleza #esteticista #manicure",
-    "hashtags": "#moviki #natal #salaodebeleza #esteticista #manicure",
-    "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-20-video-comercio-perfumaria.mp4"
+    "id": "pv-moda-cetim",
+    "titulo": "O vestido de cetim aparece na foto da própria cliente",
+    "ramo": "moda",
+    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fpv-anuncio-moda-cetim.mp4?alt=media",
+    "capa": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fpv-anuncio-moda-cetim-capa.jpg?alt=media",
+    "duracao": 13.5,
+    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nO vestido de cetim aparece na foto da própria cliente.\n\nCom o provador virtual do Moviki, ela toca em Provar em mim na página da loja, manda uma foto de corpo inteiro e a nossa IA faz o resto: o vestido aparece nela, com todos os detalhes e o caimento. Sem baixar app.\n\nPor apenas R$ 39,90 você já tem acesso a essa ferramenta de vendas surreal. Imagens ilustrativas. Link na bio.\n\n#moviki #natal #lojaderoupa #modafeminina #lojista",
+    "hashtags": "#moviki #natal #lojaderoupa #modafeminina #lojista",
+    "novo": true,
+    "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-20-pv-moda-cetim.mp4"
    },
    {
     "dia": "2026-12-21",
     "hoje": false,
-    "id": "video-comercio-utilidades",
-    "titulo": "Utilidades e cozinha: venda ao vivo pelo celular",
-    "ramo": "casa",
-    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fvideo-comercio-utilidades.mp4?alt=media",
-    "capa": "https://app.moviki.com.br/material/capas/video-comercio-utilidades.webp",
-    "duracao": 40.0,
-    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nPanela boa na prateleira do fundo, e a cliente nem chega até ela. Enquanto isso, as suas clientes de sempre estão em casa, com o celular na mão.\n\nCom o Moviki, você abre uma live da sua loja de utilidades direto do celular. Mostra a tampa, o pote e a garrafa térmica em uso, tira a dúvida no chat e lança a oferta. E quem prefere buscar toca em \"Como chegar\" e vai direto até a sua loja.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #natal #pequenonegocio #empreendedor #comerciolocal",
-    "hashtags": "#moviki #natal #pequenonegocio #empreendedor #comerciolocal",
-    "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-21-video-comercio-utilidades.mp4"
+    "id": "pv-semijoias",
+    "titulo": "A cliente vê o colar e os brincos nela antes de comprar",
+    "ramo": "joalheria",
+    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fpv-anuncio-semijoias.mp4?alt=media",
+    "capa": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fpv-anuncio-semijoias-capa.jpg?alt=media",
+    "duracao": 13.5,
+    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nA cliente vê o colar e os brincos nela antes de comprar.\n\nCom o provador virtual do Moviki, ela toca em Provar em mim na página da loja, manda uma foto e a nossa IA faz o resto: a peça aparece nela, com todos os detalhes e o brilho. Sem baixar app.\n\nPor apenas R$ 39,90 você já tem acesso a essa ferramenta de vendas surreal. Imagens ilustrativas. Link na bio.\n\n#moviki #natal #joalheria #joias #semijoias",
+    "hashtags": "#moviki #natal #joalheria #joias #semijoias",
+    "novo": true,
+    "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-21-pv-semijoias.mp4"
    },
    {
     "dia": "2026-12-22",
     "hoje": false,
-    "id": "video-comercio-sertanejos",
-    "titulo": "Produtos do sertão: venda ao vivo pelo celular",
-    "ramo": "alimentacao",
-    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fvideo-comercio-sertanejos.mp4?alt=media",
-    "capa": "https://app.moviki.com.br/material/capas/video-comercio-sertanejos.webp",
-    "duracao": 40.0,
-    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nO supermercado agora vende queijo coalho embalado, e o cliente faz a compra toda num lugar só. Enquanto isso, os seus clientes de sempre estão em casa, com o celular na mão.\n\nCom o Moviki, você abre uma live da sua casa de produtos do sertão direto do celular. Mostra o queijo coalho de perto, responde no chat se é bom pra assar e se chegou carne de sol, e lança a oferta. E quem prefere buscar toca em \"Como chegar\" e vai direto até a sua loja.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #natal #delivery #lanchonete #restaurante",
-    "hashtags": "#moviki #natal #delivery #lanchonete #restaurante",
-    "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-22-video-comercio-sertanejos.mp4"
+    "id": "pv-moda-festa",
+    "titulo": "A cliente vê o vestido de festa nela antes de comprar",
+    "ramo": "moda",
+    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fpv-anuncio-moda-festa.mp4?alt=media",
+    "capa": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fpv-anuncio-moda-festa-capa.jpg?alt=media",
+    "duracao": 13.5,
+    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nA cliente vê o vestido de festa nela antes de comprar.\n\nCom o provador virtual do Moviki, ela toca em Provar em mim na página da loja, manda uma foto de corpo inteiro e a nossa IA faz o resto: o vestido aparece nela, com todos os detalhes e o caimento. Sem baixar app.\n\nPor apenas R$ 39,90 você já tem acesso a essa ferramenta de vendas surreal. Imagens ilustrativas. Link na bio.\n\n#moviki #natal #lojaderoupa #modafeminina #lojista",
+    "hashtags": "#moviki #natal #lojaderoupa #modafeminina #lojista",
+    "novo": true
    },
    {
     "dia": "2026-12-23",
@@ -4514,6 +4574,7 @@
     "duracao": 83.0,
     "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nBody na foto não mostra o tecido. Na live, mostra.\n\nCom o Moviki, uma loja de bebê entra ao vivo pelo próprio celular, sem precisar de seguidores: a cliente entra pelo link, sem baixar nada, e a loja mostra o body de perto, o tecido e a costura, e responde no chat se tem o RN e se a manta vem em outra cor. Compra com um toque, e do lado da loja o pedido chega na tela. E fora da live, a página da loja com catálogo, sacola, entrega ou reserva, e o mapa em tempo real.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise. Cena ilustrativa, loja de exemplo.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #natal #lojainfantil #brinquedos #modainfantil",
     "hashtags": "#moviki #natal #lojainfantil #brinquedos #modainfantil",
+    "novo": true,
     "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-23-video-bebe-ao-vivo.mp4"
    },
    {
@@ -4527,16 +4588,47 @@
     "duracao": 52.0,
     "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nUma live do Moviki do começo ao fim, com as telas de verdade e uma loja de demonstração.\n\nO lojista entra ao vivo pelo celular e avisa os clientes com o link. Quem assiste vê o produto na tela, conversa pelo chat e paga por Pix ali mesmo. O lojista confere no extrato, confirma, e o pedido vai para a Central de Pedidos para separar e entregar.\n\nSem comissão sobre a venda: o Pix cai direto na conta do lojista.\nPix dentro da live: recurso do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #natal #pequenonegocio #empreendedor #comerciolocal",
     "hashtags": "#moviki #natal #pequenonegocio #empreendedor #comerciolocal",
+    "novo": false,
     "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-24-video-live-demonstracao.mp4"
    }
-  ]
+  ],
+  "fila": [],
+  "esperando_arquivo": [
+   {
+    "id": "vsl-provador",
+    "titulo": "Será que fica bem em mim? O provador virtual responde"
+   }
+  ],
+  "recusados": []
  },
  "grade": {
-  "versao": "2026-12-17-reel-provador-festa",
-  "acervo": 22,
-  "no_ar": 22,
+  "versao": "2026-12-18-grade-vsl-provador",
+  "acervo": 28,
+  "no_ar": 28,
   "com_erro": 0,
   "proximos": [
+   {
+    "dia": "2026-12-18",
+    "hoje": true,
+    "id": "pv-anuncio-moda-festa",
+    "titulo": "A cliente da boutique se vê com o vestido antes de comprar",
+    "formato": "reel",
+    "pilar": "recurso",
+    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/pv-anuncio-moda-festa.jpg",
+    "sai": true,
+    "motivo": ""
+   },
+   {
+    "dia": "2026-12-18",
+    "hoje": true,
+    "id": "pv-anuncio-semijoias",
+    "titulo": "Colar e brincos na foto da cliente",
+    "formato": "reel",
+    "pilar": "recurso",
+    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/pv-anuncio-semijoias.jpg",
+    "sai": true,
+    "motivo": ""
+   },
    {
     "dia": "2026-12-19",
     "hoje": false,
@@ -4547,6 +4639,50 @@
     "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-bebe-ao-vivo-comente.jpg",
     "sai": true,
     "motivo": ""
+   },
+   {
+    "dia": "2026-12-19",
+    "hoje": false,
+    "id": "pv-anuncio-maquiagem",
+    "titulo": "A make de festa no rosto dela",
+    "formato": "reel",
+    "pilar": "recurso",
+    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/pv-anuncio-maquiagem.jpg",
+    "sai": true,
+    "motivo": ""
+   },
+   {
+    "dia": "2026-12-20",
+    "hoje": false,
+    "id": "vsl-provador-comente",
+    "titulo": "Provador virtual: a IA veste a peça na foto da cliente",
+    "formato": "reel",
+    "pilar": "recurso",
+    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/vsl-provador-comente.jpg",
+    "sai": false,
+    "motivo": "vídeo não está no acervo"
+   },
+   {
+    "dia": "2026-12-20",
+    "hoje": false,
+    "id": "pv-anuncio-moda-cetim",
+    "titulo": "A cliente prova o vestido pela foto",
+    "formato": "reel",
+    "pilar": "recurso",
+    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/pv-anuncio-moda-cetim.jpg",
+    "sai": true,
+    "motivo": ""
+   },
+   {
+    "dia": "2026-12-21",
+    "hoje": false,
+    "id": "vsl-provador-link",
+    "titulo": "Provador virtual por R$ 39,90: a peça vestida na foto da cliente",
+    "formato": "reel",
+    "pilar": "recurso",
+    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/vsl-provador-link.jpg",
+    "sai": false,
+    "motivo": "vídeo não está no acervo"
    },
    {
     "dia": "2026-12-22",
@@ -4560,6 +4696,28 @@
     "motivo": ""
    },
    {
+    "dia": "2026-12-24",
+    "hoje": false,
+    "id": "vsl-provador-comente",
+    "titulo": "Provador virtual: a IA veste a peça na foto da cliente",
+    "formato": "reel",
+    "pilar": "recurso",
+    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/vsl-provador-comente.jpg",
+    "sai": false,
+    "motivo": "vídeo não está no acervo"
+   },
+   {
+    "dia": "2026-12-26",
+    "hoje": false,
+    "id": "vsl-provador-link",
+    "titulo": "Provador virtual por R$ 39,90: a peça vestida na foto da cliente",
+    "formato": "reel",
+    "pilar": "recurso",
+    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/vsl-provador-link.jpg",
+    "sai": false,
+    "motivo": "vídeo não está no acervo"
+   },
+   {
     "dia": "2026-12-26",
     "hoje": false,
     "id": "reel-bebe-ao-vivo-comente",
@@ -4567,6 +4725,50 @@
     "formato": "reel",
     "pilar": "ramo",
     "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-bebe-ao-vivo-comente.jpg",
+    "sai": true,
+    "motivo": ""
+   },
+   {
+    "dia": "2026-12-27",
+    "hoje": false,
+    "id": "pv-anuncio-moda-festa",
+    "titulo": "A cliente da boutique se vê com o vestido antes de comprar",
+    "formato": "reel",
+    "pilar": "recurso",
+    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/pv-anuncio-moda-festa.jpg",
+    "sai": true,
+    "motivo": ""
+   },
+   {
+    "dia": "2026-12-27",
+    "hoje": false,
+    "id": "pv-anuncio-semijoias",
+    "titulo": "Colar e brincos na foto da cliente",
+    "formato": "reel",
+    "pilar": "recurso",
+    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/pv-anuncio-semijoias.jpg",
+    "sai": true,
+    "motivo": ""
+   },
+   {
+    "dia": "2026-12-28",
+    "hoje": false,
+    "id": "pv-anuncio-maquiagem",
+    "titulo": "A make de festa no rosto dela",
+    "formato": "reel",
+    "pilar": "recurso",
+    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/pv-anuncio-maquiagem.jpg",
+    "sai": true,
+    "motivo": ""
+   },
+   {
+    "dia": "2026-12-28",
+    "hoje": false,
+    "id": "pv-anuncio-moda-cetim",
+    "titulo": "A cliente prova o vestido pela foto",
+    "formato": "reel",
+    "pilar": "recurso",
+    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/pv-anuncio-moda-cetim.jpg",
     "sai": true,
     "motivo": ""
    },
@@ -4580,6 +4782,28 @@
     "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-provador-comente.jpg",
     "sai": true,
     "motivo": ""
+   },
+   {
+    "dia": "2026-12-30",
+    "hoje": false,
+    "id": "vsl-provador-link",
+    "titulo": "Provador virtual por R$ 39,90: a peça vestida na foto da cliente",
+    "formato": "reel",
+    "pilar": "recurso",
+    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/vsl-provador-link.jpg",
+    "sai": false,
+    "motivo": "vídeo não está no acervo"
+   },
+   {
+    "dia": "2026-12-31",
+    "hoje": false,
+    "id": "vsl-provador-comente",
+    "titulo": "Provador virtual: a IA veste a peça na foto da cliente",
+    "formato": "reel",
+    "pilar": "recurso",
+    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/vsl-provador-comente.jpg",
+    "sai": false,
+    "motivo": "vídeo não está no acervo"
    }
   ],
   "vencendo": []

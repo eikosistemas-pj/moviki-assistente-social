@@ -2,6 +2,15 @@
  "LEIA": "Material novo que vai para o Kit TikTok do painel do dono sem passar pelo Material de apoio (anuncio, peca so da marca). O video tem que estar no Firebase Storage, pasta material/. Enquanto o arquivo nao subir, o item aparece no painel como 'esperando arquivo' e entra sozinho na rodada seguinte ao upload (~08h e ~22h). Item com \"ativo\": false fica de fora.",
  "itens": [
   {
+   "id": "vsl-provador",
+   "titulo": "Será que fica bem em mim? O provador virtual responde",
+   "ramo": "moda",
+   "desde": "2026-12-18",
+   "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fvsl-provador-link.mp4?alt=media",
+   "duracao": 61.9,
+   "legenda": "Sua cliente gostou do vestido, mas ficou na dúvida: será que fica bem em mim? 👗\n\nCom o provador virtual do Moviki, ela manda uma foto de corpo inteiro e a nossa IA faz o resto: a peça aparece vestida nela, com todos os detalhes e o caimento.\n\nPor apenas R$ 39,90 você já tem acesso a essa ferramenta de vendas surreal. Imagens ilustrativas. Link na bio."
+  },
+  {
    "id": "pv-moda-festa",
    "titulo": "A cliente vê o vestido de festa nela antes de comprar",
    "ramo": "moda",
@@ -9,7 +18,7 @@
    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fpv-anuncio-moda-festa.mp4?alt=media",
    "capa": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fpv-anuncio-moda-festa-capa.jpg?alt=media",
    "duracao": 13.5,
-   "legenda": "A cliente vê o vestido de festa nela antes de comprar.\n\nCom o provador virtual do Moviki, a cliente toca em Provar em mim na página da loja, manda uma foto e arrasta a barra: o vestido aparece nela, com antes e depois. Sem baixar app.\n\nSimulação por IA. Clientes criados por IA.\n\n30 dias grátis, sem cartão e sem fidelidade. Conheça pelo link da bio."
+   "legenda": "A cliente vê o vestido de festa nela antes de comprar.\n\nCom o provador virtual do Moviki, ela toca em Provar em mim na página da loja, manda uma foto de corpo inteiro e a nossa IA faz o resto: o vestido aparece nela, com todos os detalhes e o caimento. Sem baixar app.\n\nPor apenas R$ 39,90 você já tem acesso a essa ferramenta de vendas surreal. Imagens ilustrativas. Link na bio."
   },
   {
    "id": "pv-moda-cetim",
@@ -19,7 +28,7 @@
    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fpv-anuncio-moda-cetim.mp4?alt=media",
    "capa": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fpv-anuncio-moda-cetim-capa.jpg?alt=media",
    "duracao": 13.5,
-   "legenda": "O vestido de cetim aparece na foto da própria cliente.\n\nCom o provador virtual do Moviki, a cliente toca em Provar em mim na página da loja, manda uma foto e arrasta a barra: o vestido aparece nela, com antes e depois. Sem baixar app.\n\nSimulação por IA. Clientes criados por IA.\n\n30 dias grátis, sem cartão e sem fidelidade. Conheça pelo link da bio."
+   "legenda": "O vestido de cetim aparece na foto da própria cliente.\n\nCom o provador virtual do Moviki, ela toca em Provar em mim na página da loja, manda uma foto de corpo inteiro e a nossa IA faz o resto: o vestido aparece nela, com todos os detalhes e o caimento. Sem baixar app.\n\nPor apenas R$ 39,90 você já tem acesso a essa ferramenta de vendas surreal. Imagens ilustrativas. Link na bio."
   },
   {
    "id": "pv-semijoias",
@@ -29,7 +38,7 @@
    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fpv-anuncio-semijoias.mp4?alt=media",
    "capa": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fpv-anuncio-semijoias-capa.jpg?alt=media",
    "duracao": 13.5,
-   "legenda": "A cliente vê o colar e os brincos nela antes de comprar.\n\nCom o provador virtual do Moviki, a cliente toca em Provar em mim na página da loja, manda uma foto e arrasta a barra: a peça aparece nela, com antes e depois. Sem baixar app.\n\nSimulação por IA. Clientes criados por IA.\n\n30 dias grátis, sem cartão e sem fidelidade. Conheça pelo link da bio."
+   "legenda": "A cliente vê o colar e os brincos nela antes de comprar.\n\nCom o provador virtual do Moviki, ela toca em Provar em mim na página da loja, manda uma foto e a nossa IA faz o resto: a peça aparece nela, com todos os detalhes e o brilho. Sem baixar app.\n\nPor apenas R$ 39,90 você já tem acesso a essa ferramenta de vendas surreal. Imagens ilustrativas. Link na bio."
   },
   {
    "id": "pv-maquiagem",
@@ -39,7 +48,7 @@
    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fpv-anuncio-maquiagem.mp4?alt=media",
    "capa": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fpv-anuncio-maquiagem-capa.jpg?alt=media",
    "duracao": 13.5,
-   "legenda": "A cliente vê a make de festa no próprio rosto antes de comprar.\n\nCom o provador virtual do Moviki, a cliente toca em Provar em mim na página da loja, manda uma foto e arrasta a barra: a make aparece nela, com antes e depois. Sem baixar app.\n\nSimulação por IA. Clientes criados por IA.\n\n30 dias grátis, sem cartão e sem fidelidade. Conheça pelo link da bio."
+   "legenda": "A cliente vê a make de festa no próprio rosto antes de comprar.\n\nCom o provador virtual do Moviki, ela toca em Provar em mim na página da loja, manda uma foto do rosto e a nossa IA faz o resto: a make aparece aplicada nela, com a cor e o acabamento. Sem baixar app.\n\nPor apenas R$ 39,90 você já tem acesso a essa ferramenta de vendas surreal. Imagens ilustrativas. Link na bio."
   }
  ]
 }

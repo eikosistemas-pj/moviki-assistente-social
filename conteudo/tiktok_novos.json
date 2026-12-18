@@ -2,6 +2,15 @@
  "LEIA": "Material novo que vai para o Kit TikTok do painel do dono sem passar pelo Material de apoio (anuncio, peca so da marca). O video tem que estar no Firebase Storage, pasta material/. Enquanto o arquivo nao subir, o item aparece no painel como 'esperando arquivo' e entra sozinho na rodada seguinte ao upload (~08h e ~22h). Item com \"ativo\": false fica de fora.",
  "itens": [
   {
+   "id": "vsl-provador",
+   "titulo": "Será que fica bem em mim? O provador virtual responde",
+   "ramo": "moda",
+   "desde": "2026-12-18",
+   "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fvsl-provador-link.mp4?alt=media",
+   "duracao": 61.9,
+   "legenda": "Sua cliente gostou do vestido, mas ficou na dúvida: será que fica bem em mim? 👗\n\nCom o provador virtual do Moviki, ela manda uma foto de corpo inteiro e a nossa IA faz o resto: a peça aparece vestida nela, com todos os detalhes e o caimento.\n\nPor apenas R$ 39,90 você já tem acesso a essa ferramenta de vendas surreal. Imagens ilustrativas. Link na bio."
+  },
+  {
    "id": "pv-moda-festa",
    "titulo": "A cliente vê o vestido de festa nela antes de comprar",
    "ramo": "moda",

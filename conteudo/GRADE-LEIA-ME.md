@@ -22,7 +22,7 @@ O vídeo **não entra no git** (mesma regra do `reels.md`). Endereço no Firebas
 | `pilar` | `serie-live`, `ramo`, `criador`, `paulo` — o painel e o rodízio usam |
 | `titulo` | 1ª linha que aparece no painel; também vira texto reserva |
 | `legenda` | legenda do Instagram, na voz da marca, fechando com "link da bio". O Facebook recebe a mesma trocando por moviki.com.br |
-| `canais` | `instagram`, `facebook` |
+| `canais` | `instagram`, `facebook`. Desde 18/12/2026, só `["instagram"]` = o reel não é espelhado no Facebook (vídeo que pede comentário com palavra do ManyChat, que só existe no Instagram) |
 | `vende_live` | `true` se o vídeo vende a live: só sai com o secret `LIVE_NA_PAGINA` = 1 |
 | `dias` | datas marcadas (AAAA-MM-DD). Desde 17/10/2026 saem **2 reels por dia** (~13h23 e ~19h37): qualquer data serve. Fora do dia marcado, o rodízio escolhe cada reel de um ramo diferente |
 | `a_partir_de` / `valido_ate` | janela em que o vídeo pode sair. **Todo vídeo tem prazo** |
@@ -32,6 +32,7 @@ O vídeo **não entra no git** (mesma regra do `reels.md`). Endereço no Firebas
 | `marca` | código da proteção anticópia (registro do Project) |
 | `chamada` | (opcional, 28/10/2026) primeira linha própria da legenda no Instagram, no lugar do "Comente LIVE". Usado pelos **Guias FARO** com a palavra do próprio guia ("Comente VERÃO…"; GUIA mostra a lista de todos). Texto vazio = sem chamada. Só funciona se a palavra existir no ManyChat |
 | `cartela` | (opcional) `false` = o reel sai **sem** a cartela falada "Comenta LIVE" no fim. Obrigatório com `chamada` que não fala LIVE (a trava recusa a combinação errada) |
+| `chamada_facebook` | (opcional, 18/12/2026) chamada própria no fim da legenda do Facebook, no lugar do link do Messenger do funil LIVE. Texto vazio = sem chamada (vídeo que vende outra oferta, como o provador de R$ 39,90) |
 
 ## Travas (falha fechada)
 

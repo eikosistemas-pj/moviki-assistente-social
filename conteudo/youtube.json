@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-18-provador-oferta-39",
+ "versao": "2026-12-18-youtube-vsl-provador",
  "leia": "Fila do robo de Shorts do canal Moviki Live Shop (run_youtube.py). 'fila' sai primeiro, na ordem escrita, com titulo/descricao/comentario feitos a mao para busca de 'live shop'. Esgotada a fila, o robo pega sozinho os videos 9:16 do Material de apoio e da grade que ainda nao estao no canal. 'pular' = nunca sobe (motivo ao lado). 'playlists' = id da playlist do canal por tipo. O comentario NAO e postado pelo robo (a API nao fixa comentario): fica no estado para a passada semanal.",
  "playlists": {
   "ramo": "PLVHJo8Gl87CY",
@@ -11,9 +11,17 @@
   "ugc-bastidores-bf-perfumaria": "mesma cena da versao -c, ja no canal",
   "ugc-bastidores-bf-bijuteria": "mesma cena da versao -c, ja no canal",
   "ugc-bastidores-bf-brecho": "mesma cena da versao -c, ja no canal",
-  "video-live-parceiro": "fala com parceiro, nao com lojista"
+  "video-live-parceiro": "fala com parceiro, nao com lojista",
+  "vsl-provador-comente": "pede Comente PROVADOR, palavra que so existe no Instagram; no canal vai a versao vsl-provador-link"
  },
  "fila": [
+  {
+   "id": "vsl-provador-link",
+   "playlist": "como_vender",
+   "titulo": "Provador virtual: a IA veste a peça na foto da cliente | Moviki",
+   "descricao": "Sua cliente gostou do vestido, mas ficou na dúvida: será que fica bem em mim? 👗\n\nNo Moviki, a página da sua loja ganha o provador virtual. Ela manda uma foto de corpo inteiro e a nossa IA faz o resto: a peça aparece vestida nela, com todos os detalhes e o caimento, e a imagem já sai com o endereço da sua loja.\n\nPor apenas R$ 39,90 você já tem acesso a essa ferramenta de vendas surreal. Imagens ilustrativas.\n\nGaranta o seu: https://www.moviki.com.br/provador/moda-feminina\n\n#provadorvirtual #lojaonline #moviki",
+   "comentario": "Provador virtual do Moviki: https://www.moviki.com.br/provador/moda-feminina\nPor apenas R$ 39,90 você já tem acesso."
+  },
   {
    "id": "pv-anuncio-moda-festa",
    "playlist": "como_vender",

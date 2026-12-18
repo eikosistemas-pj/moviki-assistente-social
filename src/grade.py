@@ -117,6 +117,12 @@ def validar(item):
             erros.append("chamada deve ser texto de ate 160 letras (vazio = sem chamada)")
         elif ch and re.search(r"\blive\b", ch, flags=re.I) is None and not item.get("cartela") is False:
             erros.append("chamada propria sem LIVE pede cartela: false (a cartela fala 'Comenta LIVE')")
+    # 18/12/2026: chamada propria do Facebook ("" = sem a chamada do Messenger
+    # do funil LIVE, para video que vende outra oferta).
+    if "chamada_facebook" in item:
+        cf = item.get("chamada_facebook")
+        if not isinstance(cf, str) or len(cf) > 160:
+            erros.append("chamada_facebook deve ser texto de ate 160 letras (vazio = sem chamada)")
     if "cartela" in item and not isinstance(item.get("cartela"), bool):
         erros.append("cartela deve ser true ou false")
     # 29/10/2026 (Guias FARO): versao para o Kit TikTok do dia. O TikTok nao tem
@@ -216,6 +222,8 @@ def peca(item):
         "agendado": list(item.get("dias") or []),
         "chamada": item["chamada"] if isinstance(item.get("chamada"), str) else None,
         "cartela": item.get("cartela") is not False,
+        "chamada_fb": item["chamada_facebook"] if isinstance(item.get("chamada_facebook"), str) else None,
+        "canais": list(item.get("canais") or []),
     }
 
 

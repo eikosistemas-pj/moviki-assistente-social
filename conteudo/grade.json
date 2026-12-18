@@ -1,7 +1,63 @@
 {
- "versao": "2026-12-18-provador-oferta-39",
+ "versao": "2026-12-18-grade-vsl-provador",
  "leia": "Grade de vídeos do robô. Como mexer: conteudo/GRADE-LEIA-ME.md. Vídeo na release 'acervo'; capa em conteudo/acervo-capas/.",
  "itens": [
+  {
+   "id": "vsl-provador-comente",
+   "formato": "reel",
+   "pilar": "recurso",
+   "ramo": "moda",
+   "titulo": "Provador virtual: a IA veste a peça na foto da cliente",
+   "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fvsl-provador-comente.mp4?alt=media",
+   "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/vsl-provador-comente.jpg",
+   "legenda": "Será que fica bem em mim? 👗 Essa é a dúvida da sua cliente antes de comprar.\n\nCom o provador virtual do Moviki, ela manda uma foto de corpo inteiro e a nossa IA faz o resto: mostra a peça vestida nela, com todos os detalhes e o caimento. A imagem já sai com o endereço da sua loja.\n\nPor apenas R$ 39,90 você já tem acesso a essa ferramenta de vendas surreal.\n\nComente PROVADOR aqui embaixo e receba o link no direct. 👇\n\nImagens ilustrativas.",
+   "chamada": "💬 Comente PROVADOR que eu te mando o link no direct.",
+   "cartela": false,
+   "tipo_pauta": "conversao",
+   "canais": [
+    "instagram"
+   ],
+   "vende_live": false,
+   "dias": [
+    "2026-12-20",
+    "2026-12-24",
+    "2026-12-31"
+   ],
+   "a_partir_de": "2026-12-18",
+   "valido_ate": "2027-03-31",
+   "reconferir_em": "2027-02-15",
+   "repetir_apos_dias": 7,
+   "obs": "VSL do provador virtual (18/12/2026), aprovada pelo Paulo em duas versoes, ja sem a linha 'pagos na entrada'. Oferta R$ 39,90 na entrada, sem 'por mes', sem '30 dias', sem live. Video no Firebase Storage material/ (o Paulo sobe). Sem carimbo anticopia. Reconferir o preco em 15/02. Versao 'Comente PROVADOR': so Instagram (a palavra PROVADOR so existe no ManyChat do Instagram), sem cartela LIVE."
+  },
+  {
+   "id": "vsl-provador-link",
+   "formato": "reel",
+   "pilar": "recurso",
+   "ramo": "moda",
+   "titulo": "Provador virtual por R$ 39,90: a peça vestida na foto da cliente",
+   "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fvsl-provador-link.mp4?alt=media",
+   "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/vsl-provador-link.jpg",
+   "legenda": "Sua cliente gostou do vestido, mas ficou na dúvida: será que fica bem em mim? 👗\n\nNo Moviki, a página da sua loja ganha o provador virtual. Ela manda uma foto de corpo inteiro e a nossa IA faz o resto: a peça aparece vestida nela, com todos os detalhes e o caimento, e a imagem já sai com o endereço da sua loja.\n\nPor apenas R$ 39,90 você já tem acesso a essa ferramenta de vendas surreal.\n\nGaranta o seu pelo link da bio.\n\nImagens ilustrativas.",
+   "chamada": "",
+   "chamada_facebook": "",
+   "cartela": false,
+   "tipo_pauta": "conversao",
+   "canais": [
+    "instagram",
+    "facebook"
+   ],
+   "vende_live": false,
+   "dias": [
+    "2026-12-21",
+    "2026-12-26",
+    "2026-12-30"
+   ],
+   "a_partir_de": "2026-12-18",
+   "valido_ate": "2027-03-31",
+   "reconferir_em": "2027-02-15",
+   "repetir_apos_dias": 7,
+   "obs": "VSL do provador virtual (18/12/2026), aprovada pelo Paulo em duas versoes, ja sem a linha 'pagos na entrada'. Oferta R$ 39,90 na entrada, sem 'por mes', sem '30 dias', sem live. Video no Firebase Storage material/ (o Paulo sobe). Sem carimbo anticopia. Reconferir o preco em 15/02. Versao 'Toque no link': Instagram e Facebook, sem chamada Comente LIVE, sem cartela e sem a chamada do Messenger do funil LIVE."
+  },
   {
    "id": "video-live-sem-seguidores",
    "formato": "reel",

@@ -124,12 +124,15 @@ class Facebook:
 
     # ------------------------------------------------------------ chamada
     @staticmethod
-    def com_chamada(texto):
+    def com_chamada(texto, chamada=None):
         """Fecha a legenda com a chamada do Messenger (12/11/2026), ver
         config.CHAMADA_FACEBOOK. Vai no FIM: a primeira linha continua sendo o
-        gancho do post. Nao repete se a legenda ja traz um link do Messenger."""
+        gancho do post. Nao repete se a legenda ja traz um link do Messenger.
+        18/12/2026: `chamada` da peca (grade, campo chamada_facebook) troca a
+        padrao; "" = sem chamada. CHAMADA_FACEBOOK=0 desliga todas."""
         texto = (texto or "").strip()
-        chamada = config.CHAMADA_FACEBOOK
+        if chamada is None or not config.CHAMADA_FACEBOOK:
+            chamada = config.CHAMADA_FACEBOOK
         if not chamada or "m.me/" in texto.lower():
             return texto
         return f"{texto}\n\n{chamada}" if texto else chamada
@@ -140,7 +143,7 @@ class Facebook:
                                 {"url": image_url, "caption": self.com_chamada(legenda)}), "foto")
         return r.get("post_id") or r.get("id")
 
-    def reel(self, video_url, descricao):
+    def reel(self, video_url, descricao, chamada=None):
         """Reel na Pagina (22/09/2026). Antes o robo dizia que Reel era
         exclusivo do Instagram e, com SO_FACEBOOK ligado, nao publicava nada
         toda terca e sabado. A Pagina aceita Reel pela API: inicia, a Meta
@@ -153,7 +156,7 @@ class Facebook:
         self._enviar_video(video_id, video_url, ini.get("upload_url"))
         fim = self._ok(self._post(f"{pag}/video_reels", {
             "upload_phase": "finish", "video_id": video_id,
-            "video_state": "PUBLISHED", "description": self.com_chamada(descricao),
+            "video_state": "PUBLISHED", "description": self.com_chamada(descricao, chamada),
         }), "reel finish")
         if not fim.get("success"):
             raise RuntimeError(f"facebook reel finish: {fim}")
@@ -179,12 +182,12 @@ class Facebook:
         return r.get("post_id") or video_id
 
 
-def espelhar_formato(formato, midia, url, legenda=""):
+def espelhar_formato(formato, midia, url, legenda="", chamada=None):
     """Espelho best-effort de story/reel publicado no Instagram. Nunca levanta."""
     try:
         fb = Facebook()
         if formato == "reel":
-            fid = fb.reel(url, legenda)
+            fid = fb.reel(url, legenda, chamada)
         elif midia == "video":
             fid = fb.story_video(url)
         else:

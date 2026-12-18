@@ -366,7 +366,7 @@ def publicar(peca, hashtags=""):
     def no_facebook():
         fb = Facebook()
         if formato == "reel":
-            return fb.reel(url, leg_fb)
+            return fb.reel(url, leg_fb, peca.get("chamada_fb"))
         return fb.story_video(url) if midia == "video" else fb.story_foto(url)
 
     # Miniatura para o painel do dono (28/09/2026): a propria peca — imagem
@@ -402,7 +402,13 @@ def publicar(peca, hashtags=""):
     print(f"OK -> Instagram | {formato} | {peca['id']} | id: {mid}")
     # Espelho ANTES de registrar: o id do post na Pagina vai junto no historico
     # e o painel do dono mostra curtidas e comentarios das duas redes.
-    fid = espelhar_formato(formato, midia, url, leg_fb)
+    # 18/12/2026: peca da grade so com canais ["instagram"] (ex.: pede "Comente
+    # PROVADOR", gatilho que so existe no Instagram) nao espelha no Facebook.
+    if "facebook" in (peca.get("canais") or ["facebook"]):
+        fid = espelhar_formato(formato, midia, url, leg_fb, peca.get("chamada_fb"))
+    else:
+        fid = None
+        print("canais: so Instagram -> sem espelho no Facebook")
     marcar(peca, mid, "instagram", dict(mini, fb=fid) if fid else mini)
     # 17/10/2026: acabou o story estatico "Responda LIVE" depois de toda arte
     # (repetia 2x por dia). A chamada agora vai embutida no story montado,

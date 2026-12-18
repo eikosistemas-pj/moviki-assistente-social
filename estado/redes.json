@@ -1,11 +1,11 @@
 {
- "gerado": "2026-12-17T17:10:34+00:00",
+ "gerado": "2026-12-18T06:28:40+00:00",
  "versao": "2026-11-12-chamada-facebook",
  "contas": {
   "instagram": {
    "usuario": "movikiliveshop",
-   "seguidores": 1702,
-   "posts": 202,
+   "seguidores": 1704,
+   "posts": 205,
    "cota_usada": 7,
    "cota_total": 100
   },
@@ -22,8 +22,8 @@
  },
  "rampa": {
   "story": "2026-10-12",
-  "reel": "2026-10-05",
-  "feed": null
+  "feed": null,
+  "reel": "2026-10-05"
  },
  "so_facebook": false,
  "freio": {
@@ -37,22 +37,6 @@
   "ultimo_acionamento": null
  },
  "agenda": [
-  {
-   "dia": "2026-12-10",
-   "hoje": false,
-   "feed": {
-    "esperado": 1,
-    "feito": 1
-   },
-   "story": {
-    "esperado": 2,
-    "feito": 1
-   },
-   "reel": {
-    "esperado": 2,
-    "feito": 2
-   }
-  },
   {
    "dia": "2026-12-11",
    "hoje": false,
@@ -151,6 +135,22 @@
   },
   {
    "dia": "2026-12-17",
+   "hoje": false,
+   "feed": {
+    "esperado": 1,
+    "feito": 1
+   },
+   "story": {
+    "esperado": 2,
+    "feito": 4
+   },
+   "reel": {
+    "esperado": 2,
+    "feito": 2
+   }
+  },
+  {
+   "dia": "2026-12-18",
    "hoje": true,
    "feed": {
     "esperado": 1,
@@ -158,7 +158,7 @@
    },
    "story": {
     "esperado": 2,
-    "feito": 1
+    "feito": 0
    },
    "reel": {
     "esperado": 2,
@@ -170,34 +170,34 @@
   "7d": {
    "ig": {
     "story": {
-     "posts": 16,
+     "posts": 19,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 14,
+     "posts": 16,
      "curtidas": 0,
      "comentarios": 0
     },
     "feed": {
-     "posts": 5,
+     "posts": 6,
      "curtidas": 2,
      "comentarios": 0
     }
    },
    "fb": {
     "story": {
-     "posts": 16,
+     "posts": 19,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 14,
+     "posts": 16,
      "curtidas": 0,
      "comentarios": 0
     },
     "feed": {
-     "posts": 5,
+     "posts": 6,
      "curtidas": 0,
      "comentarios": 0
     }
@@ -242,6 +242,154 @@
  },
  "alertas": [],
  "posts": [
+  {
+   "quando": "2026-12-18T02:44:22+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Ela desistiu no checkout. Na live, ela vê o biquíni de perto e compra na hora.",
+   "peca": "video:grade:ugc-bastidores-moda-praia",
+   "ramo": "moda",
+   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/ugc-bastidores-moda-praia.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18140581969730357",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4054564906614141418",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "2336546540595575"
+   }
+  },
+  {
+   "quando": "2026-12-18T01:51:06+00:00",
+   "formato": "reel",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Bolo na foto não mostra as camadas. Na live, mostra.",
+   "peca": "grade:reel-confeitaria-ao-vivo-comente",
+   "ramo": "confeitaria",
+   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-confeitaria-ao-vivo-comente.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18044637599854757",
+    "link": "https://www.instagram.com/reel/DhEnI_IBOnp/",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "4535598463361977",
+    "link": "https://www.facebook.com/reel/4535598463361977/",
+    "curtidas": 0,
+    "comentarios": 0
+   }
+  },
+  {
+   "quando": "2026-12-18T00:54:25+00:00",
+   "formato": "feed",
+   "origem": "casa",
+   "subtipo": "peca",
+   "titulo": "Pet shop vendendo ao vivo",
+   "peca": "feed-petshop-ao-vivo",
+   "ramo": "pet",
+   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261218-005410.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18136828309685906",
+    "link": "https://www.instagram.com/p/DhEgyuxG8pf/",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1312620718595159_122130433689430818",
+    "link": "https://www.facebook.com/122118442485430818/posts/122130433689430818",
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0
+   }
+  },
+  {
+   "quando": "2026-12-17T23:51:16+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "O que dá mais frio na barriga: aparecer na câmera ou falar ao vivo?",
+   "peca": "pergunta:timidez",
+   "ramo": "geral",
+   "miniatura": "",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18136727953838371",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4054477746094751342",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "3207429312795243"
+   }
+  },
+  {
+   "quando": "2026-12-17T20:40:05+00:00",
+   "formato": "reel",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Foto não mostra se o sofá cabe na sala. Na live, mostra.",
+   "peca": "grade:reel-moveis-ao-vivo-comente",
+   "ramo": "moveis",
+   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-moveis-ao-vivo-comente.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18132506501482595",
+    "link": "https://www.instagram.com/reel/DhEDiB9h5Gs/",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1507645971340332",
+    "link": "https://www.facebook.com/reel/1507645971340332/",
+    "curtidas": 0,
+    "comentarios": 0
+   }
+  },
+  {
+   "quando": "2026-12-17T19:51:24+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Sua loja de utilidades ao vivo no Moviki",
+   "peca": "story-loja-utilidades-cama-ao-vivo",
+   "ramo": "casa",
+   "miniatura": "https://app.moviki.com.br/material/stories/story-loja-utilidades-cama-ao-vivo.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18611283556069725",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4054356938401112933",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "4872793616338449"
+   }
+  },
   {
    "quando": "2026-12-17T17:01:43+00:00",
    "formato": "story",
@@ -305,10 +453,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "18120813530034755",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4053809478467876947",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "18120813530034755"
    },
    "fb": {
     "id": "913517901822486"
@@ -354,10 +499,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "18108043535546166",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4053718953179392976",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "18108043535546166"
    },
    "fb": {
     "id": "1027681957052652"
@@ -404,10 +546,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "17918446923579959",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4053642046211491957",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "17918446923579959"
    },
    "fb": {
     "id": "1521722343143395"
@@ -3742,145 +3881,6 @@
    "fb": {
     "id": "2593641787774498"
    }
-  },
-  {
-   "quando": "2026-11-18T04:00:49+00:00",
-   "formato": "reel",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Foto não mostra se o sofá cabe na sala. Na live, mostra.",
-   "peca": "grade:reel-moveis-ao-vivo-comente",
-   "ramo": "moveis",
-   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-moveis-ao-vivo-comente.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18136829605672861",
-    "link": "https://www.instagram.com/reel/Df3mKVpjY26/",
-    "curtidas": 0,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "1643273057578827",
-    "link": "https://www.facebook.com/reel/1643273057578827/",
-    "curtidas": 0,
-    "comentarios": 0
-   }
-  },
-  {
-   "quando": "2026-11-18T03:07:24+00:00",
-   "formato": "feed",
-   "origem": "casa",
-   "subtipo": "peca",
-   "titulo": "Venda seu artesanato ao vivo",
-   "peca": "feed-artesanato-venda-ao-vivo",
-   "ramo": "artesanato",
-   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261118-030705.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18104741315113034",
-    "link": "https://www.instagram.com/p/Df3gKIjE0RU/",
-    "curtidas": 0,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "1312620718595159_122126533731430818",
-    "link": "https://www.facebook.com/122118442485430818/posts/122126533731430818",
-    "curtidas": 0,
-    "comentarios": 0,
-    "compartilhamentos": 0
-   }
-  },
-  {
-   "quando": "2026-11-18T02:36:33+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Semijoia na foto não brilha. Na live, brilha.",
-   "peca": "video:video-semijoias-ao-vivo",
-   "ramo": "joalheria",
-   "miniatura": "https://app.moviki.com.br/material/capas/reel-semijoias-ao-vivo.webp",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18004731633040245"
-   },
-   "fb": {
-    "id": "1180259354958864"
-   }
-  },
-  {
-   "quando": "2026-11-17T23:34:27+00:00",
-   "formato": "reel",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Tênis na foto não mostra a sola. Na live, mostra.",
-   "peca": "grade:reel-calcados-ao-vivo-comente",
-   "ramo": "calcados",
-   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-calcados-ao-vivo-comente.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "17998073100107100",
-    "link": "https://www.instagram.com/reel/Df3HsFhgDgi/",
-    "curtidas": 0,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "2683314108783227",
-    "link": "https://www.facebook.com/reel/2683314108783227/",
-    "curtidas": 0,
-    "comentarios": 0
-   }
-  },
-  {
-   "quando": "2026-11-17T22:59:55+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Você tem tripé para o celular?",
-   "peca": "pergunta:tripe",
-   "ramo": "geral",
-   "miniatura": "",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "17915816964507779"
-   },
-   "fb": {
-    "id": "1765214267896448"
-   }
-  },
-  {
-   "quando": "2026-11-17T19:28:53+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Mostre seus tênis ao vivo",
-   "peca": "story-tenis-mostre-ao-vivo",
-   "ramo": "moda",
-   "miniatura": "https://app.moviki.com.br/material/stories/story-tenis-mostre-ao-vivo.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "17920617648530898"
-   },
-   "fb": {
-    "id": "1696231918773485"
-   }
   }
  ],
  "seguidores_hist": [
@@ -4369,28 +4369,34 @@
    "ig": 1702,
    "ig_posts": 202,
    "fb": 4
+  },
+  {
+   "dia": "2026-12-18",
+   "ig": 1704,
+   "ig_posts": 205,
+   "fb": 4
   }
  ],
  "seguidores": {
-  "atual": 1702,
-  "ganho_7d": -5,
-  "desde_7d": "2026-12-10",
-  "ganho_30d": -204,
-  "desde_30d": "2026-11-17",
+  "atual": 1704,
+  "ganho_7d": -2,
+  "desde_7d": "2026-12-11",
+  "ganho_30d": -201,
+  "desde_30d": "2026-11-18",
   "metas": [
    {
     "alvo": 5000,
     "ate": "2026-10-28",
-    "falta": 3298,
-    "dias": -50,
+    "falta": 3296,
+    "dias": -51,
     "por_dia": null
    },
    {
     "alvo": 10000,
     "ate": "2026-12-27",
-    "falta": 8298,
-    "dias": 10,
-    "por_dia": 829.8
+    "falta": 8296,
+    "dias": 9,
+    "por_dia": 921.8
    }
   ]
  },
@@ -4433,21 +4439,8 @@
   "live_na_pagina": true,
   "dias": [
    {
-    "dia": "2026-12-17",
-    "hoje": true,
-    "id": "video-comercio-games",
-    "titulo": "Games e informática: venda ao vivo pelo celular",
-    "ramo": "eletronicos",
-    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2F44-video-comercio-games-A.mp4?alt=media",
-    "capa": "https://app.moviki.com.br/material/capas/video-comercio-games.webp",
-    "duracao": 40.0,
-    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nTeclado que o cliente só testa no vídeo dos outros. Enquanto isso, o seu cliente de sempre está em casa, com o celular na mão.\n\nCom o Moviki, você abre uma live da sua loja direto do celular. Testa o teclado ao vivo, mostra a luz do mouse de perto, tira a dúvida de compatibilidade no chat e lança a oferta. E quem prefere ver de perto toca em \"Como chegar\" e vai direto até a sua loja.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #natal #assistenciatecnica #celular #acessorios",
-    "hashtags": "#moviki #natal #assistenciatecnica #celular #acessorios",
-    "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-17-video-comercio-games.mp4"
-   },
-   {
     "dia": "2026-12-18",
-    "hoje": false,
+    "hoje": true,
     "id": "video-comercio-moda-praia",
     "titulo": "Moda praia: venda ao vivo pelo celular",
     "ramo": "moda",
@@ -4522,13 +4515,26 @@
     "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nBody na foto não mostra o tecido. Na live, mostra.\n\nCom o Moviki, uma loja de bebê entra ao vivo pelo próprio celular, sem precisar de seguidores: a cliente entra pelo link, sem baixar nada, e a loja mostra o body de perto, o tecido e a costura, e responde no chat se tem o RN e se a manta vem em outra cor. Compra com um toque, e do lado da loja o pedido chega na tela. E fora da live, a página da loja com catálogo, sacola, entrega ou reserva, e o mapa em tempo real.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise. Cena ilustrativa, loja de exemplo.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #natal #lojainfantil #brinquedos #modainfantil",
     "hashtags": "#moviki #natal #lojainfantil #brinquedos #modainfantil",
     "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-23-video-bebe-ao-vivo.mp4"
+   },
+   {
+    "dia": "2026-12-24",
+    "hoje": false,
+    "id": "video-live-demonstracao",
+    "titulo": "Uma live do começo ao fim, com telas reais",
+    "ramo": "geral",
+    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fvideo-live-demonstracao.mp4?alt=media",
+    "capa": "https://app.moviki.com.br/material/capas/video-live-demonstracao.webp",
+    "duracao": 52.0,
+    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nUma live do Moviki do começo ao fim, com as telas de verdade e uma loja de demonstração.\n\nO lojista entra ao vivo pelo celular e avisa os clientes com o link. Quem assiste vê o produto na tela, conversa pelo chat e paga por Pix ali mesmo. O lojista confere no extrato, confirma, e o pedido vai para a Central de Pedidos para separar e entregar.\n\nSem comissão sobre a venda: o Pix cai direto na conta do lojista.\nPix dentro da live: recurso do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #natal #pequenonegocio #empreendedor #comerciolocal",
+    "hashtags": "#moviki #natal #pequenonegocio #empreendedor #comerciolocal",
+    "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-24-video-live-demonstracao.mp4"
    }
   ]
  },
  "grade": {
   "versao": "2026-12-17-reel-provador-festa",
   "acervo": 22,
-  "no_ar": 21,
+  "no_ar": 22,
   "com_erro": 0,
   "proximos": [
    {

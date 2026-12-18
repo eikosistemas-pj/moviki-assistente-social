@@ -425,6 +425,12 @@ def material_e_tiktok(agora, catalogo=None, perguntar=None):
                       "texto": f"{falhas} peça(s) nova(s) do Material de apoio sem triagem: ficam fora das redes até a próxima rodada."})
     videos = triagem.filtrar(material.pecas(cat, "reel"), limite=0, perguntar=perguntar)
     tk = tiktok.atualizar(videos, hoje)
+    if tk.get("esperando_arquivo"):
+        extra.append({"nivel": "atencao", "tipo": "tiktok",
+                      "texto": f"{len(tk['esperando_arquivo'])} vídeo(s) novo(s) do Kit TikTok esperando o arquivo no Firebase (pasta material)."})
+    if tk.get("recusados"):
+        extra.append({"nivel": "atencao", "tipo": "tiktok",
+                      "texto": "Item com defeito em conteudo/tiktok_novos.json (id, título, legenda ou endereço do vídeo): " + ", ".join(tk["recusados"][:5])})
     if not tk["dias"]:
         extra.append({"nivel": "atencao", "tipo": "tiktok",
                       "texto": "Kit TikTok vazio: nenhum vídeo 9:16 do Material de apoio liberado para a página oficial."})

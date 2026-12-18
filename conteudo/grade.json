@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-18-provador-videos",
+ "versao": "2026-12-18-provador-oferta-39",
  "leia": "Grade de vídeos do robô. Como mexer: conteudo/GRADE-LEIA-ME.md. Vídeo na release 'acervo'; capa em conteudo/acervo-capas/.",
  "itens": [
   {
@@ -577,7 +577,7 @@
    "titulo": "Seu cliente se vê com a peça antes de comprar",
    "video": "https://app.moviki.com.br/provador/reel-provador-comente.mp4",
    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-provador-comente.jpg",
-   "legenda": "Seu cliente se vê com a peça antes de comprar. 👗💍💄\n\nNo Moviki, a página da sua loja ganha o Provador virtual: o cliente toca em Provar em mim, manda uma foto e vê o vestido, o sapato, a semijoia ou a maquiagem montados nele, com uma barra para comparar antes e depois. Gostou? Quero este leva direto para a sacola da sua loja.\n\nToda loja no teste grátis de 30 dias ganha 10 provas de cortesia. Moda praia, íntima e infantil ficam fora, por segurança. Imagens feitas pelo provador na loja de demonstração do Moviki; clientes criados por IA.",
+   "legenda": "Seu cliente se vê com a peça antes de comprar. 👗💍💄\n\nNo Moviki, a página da sua loja ganha o provador virtual: o cliente toca em Provar em mim, manda uma foto e a nossa IA faz o resto. O vestido, o sapato, a semijoia ou a maquiagem aparecem nele, com todos os detalhes. Gostou? Quero este leva direto para a sacola.\n\nPor apenas R$ 39,90 você já tem acesso a essa ferramenta de vendas surreal.\n\nModa praia, íntima e infantil ficam fora, por segurança. Imagens ilustrativas.",
    "tipo_pauta": "conversao",
    "canais": [
     "instagram",
@@ -604,7 +604,7 @@
    "titulo": "A cliente da boutique se vê com o vestido antes de comprar",
    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fpv-anuncio-moda-festa.mp4?alt=media",
    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/pv-anuncio-moda-festa.jpg",
-   "legenda": "Ela gostou do vestido, mas não sabe como fica nela. 👗\n\nNa loja online da boutique no Moviki, a cliente toca em Provar em mim, manda uma foto e se vê com a peça, com uma barra para comparar antes e depois. Gostou? Quero este leva direto para a sacola da loja.\n\nProvador virtual no plano Pró, R$ 39,90/mês. Teste grátis de 30 dias, sem cartão. Simulação por IA; clientes criados por IA.\n\nConheça pelo link da bio.",
+   "legenda": "Ela gostou do vestido, mas quer ver como fica nela. 👗\n\nCom o provador virtual do Moviki, a cliente toca em Provar em mim na página da loja, manda uma foto de corpo inteiro e a nossa IA faz o resto: o vestido aparece nela, com todos os detalhes e o caimento. Gostou? Quero este leva direto para a sacola.\n\nImagine sua boutique assim. Por apenas R$ 39,90 você já tem acesso a essa ferramenta de vendas surreal.\n\nImagens ilustrativas. Comece pelo link da bio.",
    "tipo_pauta": "conversao",
    "canais": [
     "instagram",
@@ -629,7 +629,7 @@
    "titulo": "Colar e brincos na foto da cliente",
    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fpv-anuncio-semijoias.mp4?alt=media",
    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/pv-anuncio-semijoias.jpg",
-   "legenda": "Como fica o colar com o decote dela? 💍\n\nNa loja de semijoias no Moviki, a cliente toca em Provar em mim, manda uma foto e vê o colar e os brincos montados nela, com a barra de antes e depois. Gostou? Quero este leva direto para a sacola da loja.\n\nProvador virtual no plano Pró, R$ 39,90/mês. Teste grátis de 30 dias, sem cartão. Simulação por IA; clientes criados por IA.\n\nConheça pelo link da bio.",
+   "legenda": "Como fica o colar com o decote dela? 💍\n\nNa loja de semijoias no Moviki, a cliente toca em Provar em mim, manda uma foto e a nossa IA faz o resto: o colar e os brincos aparecem nela, com todos os detalhes e o brilho. Gostou? Quero este leva direto para a sacola.\n\nImagine sua loja assim. Por apenas R$ 39,90 você já tem acesso a essa ferramenta de vendas surreal.\n\nImagens ilustrativas. Comece pelo link da bio.",
    "tipo_pauta": "conversao",
    "canais": [
     "instagram",
@@ -654,7 +654,7 @@
    "titulo": "A make de festa no rosto dela",
    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fpv-anuncio-maquiagem.mp4?alt=media",
    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/pv-anuncio-maquiagem.jpg",
-   "legenda": "A make de festa no rosto dela, antes de comprar a paleta. 💄\n\nNa loja de maquiagem no Moviki, a cliente toca em Provar em mim, manda uma foto e vê a make no próprio rosto, com a barra de antes e depois. Gostou? Quero este leva direto para a sacola da loja.\n\nProvador virtual no plano Pró, R$ 39,90/mês. Teste grátis de 30 dias, sem cartão. Simulação por IA; clientes criados por IA.\n\nConheça pelo link da bio.",
+   "legenda": "A make de festa no rosto dela, antes de comprar a paleta. 💄\n\nNa loja de maquiagem no Moviki, a cliente toca em Provar em mim, manda uma foto do rosto e a nossa IA faz o resto: a make aparece aplicada nela, com a cor e o acabamento. Gostou? Quero este leva direto para a sacola.\n\nImagine sua loja assim. Por apenas R$ 39,90 você já tem acesso a essa ferramenta de vendas surreal.\n\nImagens ilustrativas. Comece pelo link da bio.",
    "tipo_pauta": "conversao",
    "canais": [
     "instagram",
@@ -679,7 +679,7 @@
    "titulo": "A cliente prova o vestido pela foto",
    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fpv-anuncio-moda-cetim.mp4?alt=media",
    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/pv-anuncio-moda-cetim.jpg",
-   "legenda": "O botão Provar fica em cada peça da vitrine. 👗\n\nA cliente escolhe o vestido na vitrine da boutique, toca em Provar em mim, manda uma foto e vê o vestido nela antes de decidir. Gostou? Quero este leva direto para a sacola da loja.\n\nProvador virtual no plano Pró, R$ 39,90/mês. Teste grátis de 30 dias, sem cartão. Simulação por IA; clientes criados por IA.\n\nConheça pelo link da bio.",
+   "legenda": "O botão Provar fica em cada peça da vitrine. 👗\n\nA cliente escolhe o vestido, toca em Provar em mim, manda uma foto de corpo inteiro e a nossa IA faz o resto: ela se vê com a peça, com todos os detalhes e o caimento, antes de decidir. Gostou? Quero este leva direto para a sacola.\n\nImagine sua loja assim. Por apenas R$ 39,90 você já tem acesso a essa ferramenta de vendas surreal.\n\nImagens ilustrativas. Comece pelo link da bio.",
    "tipo_pauta": "conversao",
    "canais": [
     "instagram",

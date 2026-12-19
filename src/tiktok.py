@@ -49,7 +49,7 @@ GUARDAR = 120       # dias de historico da agenda
 NOVOS = "tiktok_novos.json"    # em conteudo/
 FILA_MAX = 12       # quantos novos sem vaga o relatorio lista
 
-_BASE = r"^https://firebasestorage\.googleapis\.com/v0/b/moviki-app\.firebasestorage\.app/o/material%2F[a-z0-9][a-z0-9-]{1,80}"
+_BASE = r"^https://firebasestorage\.googleapis\.com/v0/b/moviki-app\.firebasestorage\.app/o/material%2F[a-z0-9][a-z0-9_-]{1,80}"  # 19/12/2026: "_" aceito (Firebase renomeia envio repetido para <nome>_2)
 _TOKEN = r"(&token=[A-Za-z0-9-]{10,80})?$"
 VIDEO_OK = re.compile(_BASE + r"\.mp4\?alt=media" + _TOKEN)
 CAPA_OK = re.compile(_BASE + r"\.(jpg|jpeg|png|webp)\?alt=media" + _TOKEN)

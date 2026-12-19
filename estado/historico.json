@@ -1,5 +1,20 @@
 [
  {
+  "quando": "2026-12-19T02:43:31+00:00",
+  "formato": "story",
+  "descricao": "Sua joalheria ao vivo no Moviki",
+  "media_id": "18136802935686392",
+  "origem": "casa",
+  "peca": "story-joalheria-ao-vivo",
+  "rede": "instagram",
+  "ramo": "joalheria",
+  "miniatura": "https://app.moviki.com.br/material/stories/story-joalheria-ao-vivo.jpg",
+  "tipo": "arte",
+  "cta": false,
+  "trilha": "pop-brasil",
+  "fb": "2082382295805862"
+ },
+ {
   "quando": "2026-12-19T01:42:42+00:00",
   "formato": "reel",
   "descricao": "Colar e brincos na foto da cliente",

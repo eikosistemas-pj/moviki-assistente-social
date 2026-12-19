@@ -58,7 +58,7 @@ RODAPE = ("O que é live shop: https://www.moviki.com.br/live-shop\n"
           "Como fazer a primeira live de vendas: https://www.moviki.com.br/guia/como-fazer-live-de-vendas")
 HASHTAGS = "#liveshop #vendaaovivo #moviki"
 COMENTARIO_PADRAO = ("Tudo sobre live shop, com o passo a passo: https://www.moviki.com.br/live-shop\n"
-                     "Teste grátis de 30 dias, sem cartão.")
+                     "Live de vendas por R$ 69,90. Aproveite.")
 
 
 # ------------------------------------------------------------------ config
@@ -125,7 +125,7 @@ def reserva_titulo():
 
 def reserva_descricao():
     return ("Com o Moviki, a sua loja abre a live pelo celular, mostra o produto de perto "
-            f"e responde no chat na hora.\n\nTeste grátis de 30 dias, sem cartão.\n\n{RODAPE}\n\n{HASHTAGS}")
+            f"e responde no chat na hora.\n\nLive de vendas por R$ 69,90. Aproveite.\n\n{RODAPE}\n\n{HASHTAGS}")
 
 
 def textos(item):

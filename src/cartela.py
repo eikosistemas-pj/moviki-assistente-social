@@ -78,7 +78,7 @@ def imagem(modo="reel", semente=None, titulo=None):
     """
     base = arte.fundo_padrao(arte.STORY, semente or f"cartela-{modo}")
     l, a = base.size
-    arte._cabecalho(base, "Teste grátis")
+    arte._cabecalho(base, "Live de vendas")
     d = ImageDraw.Draw(base)
     margem = 96
     larg = l - margem * 2
@@ -127,7 +127,7 @@ def imagem(modo="reel", semente=None, titulo=None):
 
     y += 30
     f_mini = arte._fonte(config.FONTE_FORTE, 30)
-    arte._centro(d, y, "30 dias grátis  •  sem cartão  •  pelo celular", f_mini, arte.CINZA_AZUL, l)
+    arte._centro(d, y, "R$ 69,90 na entrada  •  pagamento único  •  pelo celular", f_mini, arte.CINZA_AZUL, l)
     return base
 
 

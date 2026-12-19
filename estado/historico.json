@@ -1,5 +1,23 @@
 [
  {
+  "quando": "2026-12-19T15:42:41+00:00",
+  "formato": "story",
+  "descricao": "Ele tá cheirando o celular? Ele estava ao vivo, vendendo.",
+  "media_id": "18586276567074983",
+  "origem": "casa",
+  "peca": "video:grade:ugc-bastidores-perfumaria-c",
+  "rede": "instagram",
+  "ramo": "beleza",
+  "grade": true,
+  "pilar": "ramo",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/ugc-bastidores-perfumaria-c.jpg",
+  "tipo": "video",
+  "cta": true,
+  "trilha": "tech-energia",
+  "corte": "0.0-16.1",
+  "fb": "2309514569609987"
+ },
+ {
   "quando": "2026-12-19T02:43:31+00:00",
   "formato": "story",
   "descricao": "Sua joalheria ao vivo no Moviki",

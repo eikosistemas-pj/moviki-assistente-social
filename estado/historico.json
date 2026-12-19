@@ -1,5 +1,19 @@
 [
  {
+  "quando": "2026-12-19T01:42:42+00:00",
+  "formato": "reel",
+  "descricao": "Colar e brincos na foto da cliente",
+  "media_id": "18088180442725606",
+  "origem": "casa",
+  "peca": "grade:pv-anuncio-semijoias",
+  "rede": "instagram",
+  "ramo": "joalheria",
+  "grade": true,
+  "pilar": "recurso",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/pv-anuncio-semijoias.jpg",
+  "fb": "2298239324077089"
+ },
+ {
   "quando": "2026-12-18T23:54:29+00:00",
   "formato": "story",
   "descricao": "Qual é o ramo da sua loja?",

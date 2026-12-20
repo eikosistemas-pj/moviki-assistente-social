@@ -1,5 +1,20 @@
 [
  {
+  "quando": "2026-12-20T23:56:02+00:00",
+  "formato": "story",
+  "descricao": "Vender pelo WhatsApp ou ao vivo?",
+  "media_id": "18153904378487795",
+  "origem": "casa",
+  "peca": "pergunta:whats-ou-live",
+  "rede": "instagram",
+  "ramo": "geral",
+  "miniatura": "",
+  "tipo": "pergunta",
+  "cta": false,
+  "trilha": "tech-energia",
+  "fb": "2354334025349975"
+ },
+ {
   "quando": "2026-12-20T20:11:43+00:00",
   "formato": "reel",
   "descricao": "Provador virtual: a IA veste a peça na foto da cliente",

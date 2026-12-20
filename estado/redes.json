@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-20T06:09:09+00:00",
+ "gerado": "2026-12-20T16:03:21+00:00",
  "versao": "2026-12-18-grade-vsl-provador",
  "contas": {
   "instagram": {
    "usuario": "movikiliveshop",
-   "seguidores": 1712,
+   "seguidores": 1711,
    "posts": 208,
    "cota_usada": 6,
    "cota_total": 100
@@ -158,7 +158,7 @@
    },
    "story": {
     "esperado": 2,
-    "feito": 0
+    "feito": 1
    },
    "reel": {
     "esperado": 2,
@@ -175,7 +175,7 @@
      "comentarios": 0
     },
     "reel": {
-     "posts": 16,
+     "posts": 14,
      "curtidas": 1,
      "comentarios": 0
     },
@@ -192,7 +192,7 @@
      "comentarios": 0
     },
     "reel": {
-     "posts": 15,
+     "posts": 13,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -206,7 +206,7 @@
   "30d": {
    "ig": {
     "story": {
-     "posts": 77,
+     "posts": 78,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -223,7 +223,7 @@
    },
    "fb": {
     "story": {
-     "posts": 77,
+     "posts": 78,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -242,6 +242,29 @@
  },
  "alertas": [],
  "posts": [
+  {
+   "quando": "2026-12-20T15:59:53+00:00",
+   "formato": "story",
+   "origem": "criador",
+   "subtipo": null,
+   "titulo": "Moviki é sensacional !!!!",
+   "peca": "c:mp7RoQriVJGxLl3HKpd6",
+   "ramo": "geral",
+   "miniatura": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/criadores%2FzEi14ouOAFUSeWb0dgeYEB7trCc2%2F1790130022508-67rt01.png?alt=media&token=05c3a960-112f-4b61-9796-cc757def2957",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "17991584915888559",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4056414763239084306",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1691374309318438"
+   }
+  },
   {
    "quando": "2026-12-20T02:28:35+00:00",
    "formato": "story",
@@ -371,10 +394,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "18586276567074983",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4055681381428283017",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "18586276567074983"
    },
    "fb": {
     "id": "2309514569609987"
@@ -4383,31 +4403,31 @@
   },
   {
    "dia": "2026-12-20",
-   "ig": 1712,
+   "ig": 1711,
    "ig_posts": 208,
    "fb": 4
   }
  ],
  "seguidores": {
-  "atual": 1712,
-  "ganho_7d": 6,
+  "atual": 1711,
+  "ganho_7d": 5,
   "desde_7d": "2026-12-13",
-  "ganho_30d": -192,
+  "ganho_30d": -193,
   "desde_30d": "2026-11-20",
   "metas": [
    {
     "alvo": 5000,
     "ate": "2026-10-28",
-    "falta": 3288,
+    "falta": 3289,
     "dias": -53,
     "por_dia": null
    },
    {
     "alvo": 10000,
     "ate": "2026-12-27",
-    "falta": 8288,
+    "falta": 8289,
     "dias": 7,
-    "por_dia": 1184.0
+    "por_dia": 1184.1
    }
   ]
  },

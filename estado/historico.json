@@ -1,5 +1,23 @@
 [
  {
+  "quando": "2026-12-20T19:20:35+00:00",
+  "formato": "story",
+  "descricao": "Colar e brincos na foto da cliente",
+  "media_id": "17970902789983826",
+  "origem": "casa",
+  "peca": "video:grade:pv-anuncio-semijoias",
+  "rede": "instagram",
+  "ramo": "joalheria",
+  "grade": true,
+  "pilar": "recurso",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/pv-anuncio-semijoias.jpg",
+  "tipo": "video",
+  "cta": true,
+  "trilha": "pop-brasil",
+  "corte": "0.0-13.5",
+  "fb": "1639482324148107"
+ },
+ {
   "quando": "2026-12-20T15:59:53+00:00",
   "formato": "story",
   "descricao": "Moviki é sensacional !!!!",

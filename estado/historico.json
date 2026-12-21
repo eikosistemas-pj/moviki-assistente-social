@@ -1,5 +1,19 @@
 [
  {
+  "quando": "2026-12-21T01:33:57+00:00",
+  "formato": "reel",
+  "descricao": "A cliente prova o vestido pela foto",
+  "media_id": "17924097093509942",
+  "origem": "casa",
+  "peca": "grade:pv-anuncio-moda-cetim",
+  "rede": "instagram",
+  "ramo": "moda",
+  "grade": true,
+  "pilar": "recurso",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/pv-anuncio-moda-cetim.jpg",
+  "fb": "2090975424953680"
+ },
+ {
   "quando": "2026-12-20T23:56:02+00:00",
   "formato": "story",
   "descricao": "Vender pelo WhatsApp ou ao vivo?",

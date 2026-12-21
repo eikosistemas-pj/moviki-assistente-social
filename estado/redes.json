@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-21T07:09:12+00:00",
+ "gerado": "2026-12-21T20:10:32+00:00",
  "versao": "2026-12-18-grade-vsl-provador",
  "contas": {
   "instagram": {
    "usuario": "movikiliveshop",
    "seguidores": 1711,
    "posts": 210,
-   "cota_usada": 6,
+   "cota_usada": 5,
    "cota_total": 100
   },
   "facebook": {
@@ -21,8 +21,8 @@
   "reel": "instagram+facebook"
  },
  "rampa": {
-  "reel": "2026-10-05",
   "feed": null,
+  "reel": "2026-10-05",
   "story": "2026-10-12"
  },
  "so_facebook": false,
@@ -158,7 +158,7 @@
    },
    "story": {
     "esperado": 2,
-    "feito": 0
+    "feito": 1
    },
    "reel": {
     "esperado": 2,
@@ -175,7 +175,7 @@
      "comentarios": 0
     },
     "reel": {
-     "posts": 15,
+     "posts": 14,
      "curtidas": 1,
      "comentarios": 0
     },
@@ -192,7 +192,7 @@
      "comentarios": 0
     },
     "reel": {
-     "posts": 13,
+     "posts": 12,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -242,6 +242,29 @@
  },
  "alertas": [],
  "posts": [
+  {
+   "quando": "2026-12-21T20:05:14+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "A make de festa no rosto dela",
+   "peca": "video:grade:pv-anuncio-maquiagem",
+   "ramo": "beleza",
+   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/pv-anuncio-maquiagem.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "17885373141632326",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4057263063957781731",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1375253891304133"
+   }
+  },
   {
    "quando": "2026-12-21T02:42:38+00:00",
    "formato": "story",
@@ -348,10 +371,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "17970902789983826",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4056515861150957242",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "17970902789983826"
    },
    "fb": {
     "id": "1639482324148107"
@@ -371,10 +391,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "17991584915888559",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4056414763239084306",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "17991584915888559"
    },
    "fb": {
     "id": "1691374309318438"
@@ -3846,26 +3863,6 @@
    },
    "fb": {
     "id": "2738674346562676"
-   }
-  },
-  {
-   "quando": "2026-11-21T17:51:07+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Utilidades para o lar ao vivo no Moviki",
-   "peca": "story-utilidades-lar-ao-vivo",
-   "ramo": "casa",
-   "miniatura": "https://app.moviki.com.br/material/stories/story-utilidades-lar-ao-vivo.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18110270357459062"
-   },
-   "fb": {
-    "id": "1684006779925409"
    }
   }
  ],

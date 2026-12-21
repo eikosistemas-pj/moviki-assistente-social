@@ -1,5 +1,19 @@
 [
  {
+  "quando": "2026-12-21T23:14:48+00:00",
+  "formato": "reel",
+  "descricao": "Provador virtual por R$ 39,90: a peça vestida na foto da cliente",
+  "media_id": "17915885298667118",
+  "origem": "casa",
+  "peca": "grade:vsl-provador-link",
+  "rede": "instagram",
+  "ramo": "moda",
+  "grade": true,
+  "pilar": "recurso",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/vsl-provador-link.jpg",
+  "fb": "2586718638486218"
+ },
+ {
   "quando": "2026-12-21T22:45:57+00:00",
   "formato": "story",
   "descricao": "O que mais trava a venda pelo celular?",

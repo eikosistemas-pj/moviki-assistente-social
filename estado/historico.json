@@ -1,5 +1,20 @@
 [
  {
+  "quando": "2026-12-21T02:42:38+00:00",
+  "formato": "story",
+  "descricao": "Farmácia ao vivo com o Moviki",
+  "media_id": "18161928187524630",
+  "origem": "casa",
+  "peca": "story-farmacia-ao-vivo",
+  "rede": "instagram",
+  "ramo": "farmacia",
+  "miniatura": "https://app.moviki.com.br/material/stories/story-farmacia-ao-vivo.jpg",
+  "tipo": "arte",
+  "cta": false,
+  "trilha": "acustico-feliz",
+  "fb": "1715541503314492"
+ },
+ {
   "quando": "2026-12-21T01:33:57+00:00",
   "formato": "reel",
   "descricao": "A cliente prova o vestido pela foto",

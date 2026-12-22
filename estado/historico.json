@@ -1,5 +1,19 @@
 [
  {
+  "quando": "2026-12-22T03:30:09+00:00",
+  "formato": "reel",
+  "descricao": "Seu cliente se vê com a peça antes de comprar",
+  "media_id": "18123936425094925",
+  "origem": "casa",
+  "peca": "grade:reel-provador-comente",
+  "rede": "instagram",
+  "ramo": "moda",
+  "grade": true,
+  "pilar": "recurso",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-provador-comente.jpg",
+  "fb": "5664536743770867"
+ },
+ {
   "quando": "2026-12-22T02:26:10+00:00",
   "formato": "story",
   "descricao": "Checklist do balcão de live",

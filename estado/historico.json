@@ -1,5 +1,18 @@
 [
  {
+  "quando": "2026-12-23T01:33:58+00:00",
+  "formato": "feed",
+  "descricao": "Seja encontrado onde seus clientes estão",
+  "media_id": "17948235309388356",
+  "origem": "casa",
+  "peca": "feed-seja-encontrado",
+  "rede": "instagram",
+  "ramo": "geral",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261223-013342.jpg",
+  "fb": "1312620718595159_122131005903430818",
+  "subtipo": "peca"
+ },
+ {
   "quando": "2026-12-23T00:46:46+00:00",
   "formato": "story",
   "descricao": "Sua loja de brinquedos ao vivo",

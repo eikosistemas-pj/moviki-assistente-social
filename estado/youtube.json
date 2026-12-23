@@ -713,6 +713,18 @@
    "capa": true,
    "na_playlist": true,
    "robo": "2026-10-22-youtube"
+  },
+  "pv-anuncio-maquiagem": {
+   "yt": "1q687g70gCA",
+   "quando": "2026-12-23T20:11:00+00:00",
+   "visibilidade": "private",
+   "titulo": "Provador virtual de maquiagem: a make de festa no rosto dela | Moviki",
+   "comentario": "Provador virtual do Moviki: https://www.moviki.com.br/provador/maquiagem\nPor apenas R$ 39,90 você já tem acesso.",
+   "playlist": "PLCJc5gL33i04",
+   "origem": "grade",
+   "capa": true,
+   "na_playlist": true,
+   "robo": "2026-10-22-youtube"
   }
  }
 }

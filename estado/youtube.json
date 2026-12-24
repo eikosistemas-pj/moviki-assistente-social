@@ -725,6 +725,18 @@
    "capa": true,
    "na_playlist": true,
    "robo": "2026-10-22-youtube"
+  },
+  "pv-anuncio-moda-cetim": {
+   "yt": "HPHTDwkQ68M",
+   "quando": "2026-12-24T20:14:17+00:00",
+   "visibilidade": "private",
+   "titulo": "Provador virtual na vitrine: a cliente prova o vestido pela foto | Moviki",
+   "comentario": "Provador virtual do Moviki: https://www.moviki.com.br/provador/moda-feminina\nPor apenas R$ 39,90 você já tem acesso.",
+   "playlist": "PLCJc5gL33i04",
+   "origem": "grade",
+   "capa": true,
+   "na_playlist": true,
+   "robo": "2026-10-22-youtube"
   }
  }
 }

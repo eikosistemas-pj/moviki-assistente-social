@@ -1,5 +1,19 @@
 [
  {
+  "quando": "2026-12-24T02:58:46+00:00",
+  "formato": "reel",
+  "descricao": "Live da sua loja, sem precisar de seguidores",
+  "media_id": "18199340257402957",
+  "origem": "casa",
+  "peca": "grade:video-live-sem-seguidores",
+  "rede": "instagram",
+  "ramo": "geral",
+  "grade": true,
+  "pilar": "serie-live",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/video-live-sem-seguidores.jpg",
+  "fb": "2623678328142845"
+ },
+ {
   "quando": "2026-12-24T00:50:55+00:00",
   "formato": "story",
   "descricao": "Brinquedos ao vivo no mapa",

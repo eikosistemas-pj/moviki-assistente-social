@@ -1,5 +1,18 @@
 [
  {
+  "quando": "2026-12-25T21:27:51+00:00",
+  "formato": "reel",
+  "descricao": "Vai vender na praia neste verão? O Guia FARO mostra o caminho.",
+  "media_id": "18589302553077211",
+  "origem": "casa",
+  "peca": "grade:faro-verao-comente",
+  "rede": "instagram",
+  "ramo": "praia",
+  "grade": true,
+  "pilar": "faro",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/faro-verao-comente.jpg"
+ },
+ {
   "quando": "2026-12-25T20:39:58+00:00",
   "formato": "story",
   "descricao": "Se pudesse mostrar só 1 produto ao vivo hoje, qual seria?",

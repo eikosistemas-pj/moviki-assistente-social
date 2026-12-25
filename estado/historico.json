@@ -1,5 +1,20 @@
 [
  {
+  "quando": "2026-12-25T00:41:20+00:00",
+  "formato": "story",
+  "descricao": "Mostre seus óculos ao vivo",
+  "media_id": "18066901565542420",
+  "origem": "casa",
+  "peca": "story-oculos-mostre-ao-vivo",
+  "rede": "instagram",
+  "ramo": "otica",
+  "miniatura": "https://app.moviki.com.br/material/stories/story-oculos-mostre-ao-vivo.jpg",
+  "tipo": "arte",
+  "cta": false,
+  "trilha": "acustico-feliz",
+  "fb": "1526794396311411"
+ },
+ {
   "quando": "2026-12-24T21:26:55+00:00",
   "formato": "reel",
   "descricao": "Provador virtual: a IA veste a peça na foto da cliente",

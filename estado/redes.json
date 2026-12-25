@@ -1,11 +1,11 @@
 {
- "gerado": "2026-12-24T17:39:11+00:00",
+ "gerado": "2026-12-25T07:36:23+00:00",
  "versao": "2026-12-18-grade-vsl-provador",
  "contas": {
   "instagram": {
    "usuario": "movikiliveshop",
    "seguidores": 1713,
-   "posts": 219,
+   "posts": 222,
    "cota_usada": 6,
    "cota_total": 100
   },
@@ -21,9 +21,9 @@
   "reel": "instagram+facebook"
  },
  "rampa": {
+  "feed": null,
   "reel": "2026-10-05",
-  "story": "2026-10-12",
-  "feed": null
+  "story": "2026-10-12"
  },
  "so_facebook": false,
  "freio": {
@@ -37,22 +37,6 @@
   "ultimo_acionamento": null
  },
  "agenda": [
-  {
-   "dia": "2026-12-17",
-   "hoje": false,
-   "feed": {
-    "esperado": 1,
-    "feito": 1
-   },
-   "story": {
-    "esperado": 2,
-    "feito": 4
-   },
-   "reel": {
-    "esperado": 2,
-    "feito": 2
-   }
-  },
   {
    "dia": "2026-12-18",
    "hoje": false,
@@ -151,6 +135,22 @@
   },
   {
    "dia": "2026-12-24",
+   "hoje": false,
+   "feed": {
+    "esperado": 1,
+    "feito": 1
+   },
+   "story": {
+    "esperado": 2,
+    "feito": 3
+   },
+   "reel": {
+    "esperado": 2,
+    "feito": 2
+   }
+  },
+  {
+   "dia": "2026-12-25",
    "hoje": true,
    "feed": {
     "esperado": 1,
@@ -158,7 +158,7 @@
    },
    "story": {
     "esperado": 2,
-    "feito": 1
+    "feito": 0
    },
    "reel": {
     "esperado": 2,
@@ -169,11 +169,6 @@
  "totais": {
   "7d": {
    "ig": {
-    "story": {
-     "posts": 25,
-     "curtidas": 0,
-     "comentarios": 0
-    },
     "reel": {
      "posts": 14,
      "curtidas": 1,
@@ -181,18 +176,18 @@
     },
     "feed": {
      "posts": 5,
-     "curtidas": 2,
+     "curtidas": 1,
+     "comentarios": 0
+    },
+    "story": {
+     "posts": 24,
+     "curtidas": 0,
      "comentarios": 0
     }
    },
    "fb": {
-    "story": {
-     "posts": 25,
-     "curtidas": 0,
-     "comentarios": 0
-    },
     "reel": {
-     "posts": 10,
+     "posts": 9,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -200,16 +195,16 @@
      "posts": 5,
      "curtidas": 0,
      "comentarios": 0
+    },
+    "story": {
+     "posts": 24,
+     "curtidas": 0,
+     "comentarios": 0
     }
    }
   },
   "30d": {
    "ig": {
-    "story": {
-     "posts": 80,
-     "curtidas": 0,
-     "comentarios": 0
-    },
     "reel": {
      "posts": 59,
      "curtidas": 3,
@@ -219,21 +214,26 @@
      "posts": 22,
      "curtidas": 7,
      "comentarios": 0
-    }
-   },
-   "fb": {
+    },
     "story": {
      "posts": 80,
      "curtidas": 0,
      "comentarios": 0
-    },
+    }
+   },
+   "fb": {
     "reel": {
-     "posts": 55,
+     "posts": 54,
      "curtidas": 0,
      "comentarios": 0
     },
     "feed": {
      "posts": 22,
+     "curtidas": 0,
+     "comentarios": 0
+    },
+    "story": {
+     "posts": 80,
      "curtidas": 0,
      "comentarios": 0
     }
@@ -248,6 +248,125 @@
   }
  ],
  "posts": [
+  {
+   "quando": "2026-12-25T02:47:56+00:00",
+   "formato": "reel",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Farmácia: venda ao vivo no bairro",
+   "peca": "video-comercio-farmacia",
+   "ramo": "farmacia",
+   "miniatura": "https://app.moviki.com.br/material/capas/video-comercio-farmacia.webp",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18189957148375118",
+    "link": "https://www.instagram.com/reel/DhWvRPMTIdw/",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1685667026362895",
+    "link": "https://www.facebook.com/reel/1685667026362895/",
+    "curtidas": 0,
+    "comentarios": 0
+   }
+  },
+  {
+   "quando": "2026-12-25T01:37:14+00:00",
+   "formato": "feed",
+   "origem": "casa",
+   "subtipo": "peca",
+   "titulo": "Hamburgueria: mostre o lanche ao vivo",
+   "peca": "feed-hamburgueria-ao-vivo",
+   "ramo": "alimentacao",
+   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261225-013658.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18000077685062467",
+    "link": "https://www.instagram.com/p/DhWnQV6kRW5/",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1312620718595159_122131230285430818",
+    "link": "https://www.facebook.com/122118442485430818/posts/122131230285430818",
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0
+   }
+  },
+  {
+   "quando": "2026-12-25T00:41:20+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Mostre seus óculos ao vivo",
+   "peca": "story-oculos-mostre-ao-vivo",
+   "ramo": "otica",
+   "miniatura": "https://app.moviki.com.br/material/stories/story-oculos-mostre-ao-vivo.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18066901565542420",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4059576338343451072",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1526794396311411"
+   }
+  },
+  {
+   "quando": "2026-12-24T21:26:55+00:00",
+   "formato": "reel",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Provador virtual: a IA veste a peça na foto da cliente",
+   "peca": "grade:vsl-provador-comente",
+   "ramo": "moda",
+   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/vsl-provador-comente.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18121505999023089",
+    "link": "https://www.instagram.com/reel/DhWKgo5hJTq/",
+    "curtidas": 0,
+    "comentarios": 0
+   }
+  },
+  {
+   "quando": "2026-12-24T20:40:42+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "O que o cliente mais pergunta?",
+   "peca": "pergunta:pergunta-repetida",
+   "ramo": "geral",
+   "miniatura": "",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18667538803026123",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4059455255392623168",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1197969302676323"
+   }
+  },
   {
    "quando": "2026-12-24T17:36:03+00:00",
    "formato": "story",
@@ -311,10 +430,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "18141430510840747",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4058856432039450699",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "18141430510840747"
    },
    "fb": {
     "id": "1935215194316697"
@@ -354,10 +470,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "17918424210481863",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4058731785070137230",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "17918424210481863"
    },
    "fb": {
     "id": "1729702255257057"
@@ -3833,125 +3946,6 @@
    "fb": {
     "id": "2383584069139720"
    }
-  },
-  {
-   "quando": "2026-11-25T05:04:29+00:00",
-   "formato": "reel",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Foto não mostra se o sofá cabe na sala. Na live, mostra.",
-   "peca": "grade:reel-moveis-ao-vivo-comente",
-   "ramo": "moveis",
-   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-moveis-ao-vivo-comente.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "17937665436142462",
-    "link": "https://www.instagram.com/reel/DgJu-lRJ8iQ/",
-    "curtidas": 0,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "1173930131765167",
-    "link": "https://www.facebook.com/reel/1173930131765167/",
-    "curtidas": 0,
-    "comentarios": 0
-   }
-  },
-  {
-   "quando": "2026-11-25T04:24:11+00:00",
-   "formato": "feed",
-   "origem": "casa",
-   "subtipo": "peca",
-   "titulo": "Bolsas: mostre o que cabe dentro, ao vivo",
-   "peca": "feed-bolsas-ao-vivo",
-   "ramo": "moda",
-   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261125-042355.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18402142132200096",
-    "link": "https://www.instagram.com/p/DgJqg1lFwqy/",
-    "curtidas": 0,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "1312620718595159_122127558909430818",
-    "link": "https://www.facebook.com/122118442485430818/posts/122127558909430818",
-    "curtidas": 0,
-    "comentarios": 0,
-    "compartilhamentos": 0
-   }
-  },
-  {
-   "quando": "2026-11-25T00:59:38+00:00",
-   "formato": "reel",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Tênis na foto não mostra a sola. Na live, mostra.",
-   "peca": "grade:reel-calcados-ao-vivo-comente",
-   "ramo": "calcados",
-   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-calcados-ao-vivo-comente.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18111598739259813",
-    "link": "https://www.instagram.com/reel/DgJS_B6SWBd/",
-    "curtidas": 0,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "1372155751535245",
-    "link": "https://www.facebook.com/reel/1372155751535245/",
-    "curtidas": 0,
-    "comentarios": 0
-   }
-  },
-  {
-   "quando": "2026-11-25T00:02:25+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "O que dá mais frio na barriga: aparecer na câmera ou falar ao vivo?",
-   "peca": "pergunta:timidez",
-   "ramo": "geral",
-   "miniatura": "",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18122789860996402"
-   },
-   "fb": {
-    "id": "2069123797809766"
-   }
-  },
-  {
-   "quando": "2026-11-24T20:57:55+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Moda infantil: venda ao vivo pelo celular",
-   "peca": "video:video-comercio-moda-infantil",
-   "ramo": "infantil",
-   "miniatura": "https://app.moviki.com.br/material/capas/video-comercio-moda-infantil.webp",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "17981793546137040"
-   },
-   "fb": {
-    "id": "2236905153849287"
-   }
   }
  ],
  "seguidores_hist": [
@@ -4482,28 +4476,34 @@
    "ig": 1713,
    "ig_posts": 219,
    "fb": 4
+  },
+  {
+   "dia": "2026-12-25",
+   "ig": 1713,
+   "ig_posts": 222,
+   "fb": 4
   }
  ],
  "seguidores": {
   "atual": 1713,
-  "ganho_7d": 11,
-  "desde_7d": "2026-12-17",
-  "ganho_30d": -196,
-  "desde_30d": "2026-11-24",
+  "ganho_7d": 5,
+  "desde_7d": "2026-12-18",
+  "ganho_30d": -198,
+  "desde_30d": "2026-11-25",
   "metas": [
    {
     "alvo": 5000,
     "ate": "2026-10-28",
     "falta": 3287,
-    "dias": -57,
+    "dias": -58,
     "por_dia": null
    },
    {
     "alvo": 10000,
     "ate": "2026-12-27",
     "falta": 8287,
-    "dias": 3,
-    "por_dia": 2762.3
+    "dias": 2,
+    "por_dia": 4143.5
    }
   ]
  },
@@ -4546,22 +4546,8 @@
   "live_na_pagina": true,
   "dias": [
    {
-    "dia": "2026-12-24",
-    "hoje": true,
-    "id": "vsl-provador",
-    "titulo": "Será que fica bem em mim? O provador virtual responde",
-    "ramo": "moda",
-    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fvsl-provador-link.mp4?alt=media",
-    "capa": "",
-    "duracao": 61.9,
-    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nSua cliente gostou do vestido, mas ficou na dúvida: será que fica bem em mim? 👗\n\nCom o provador virtual do Moviki, ela manda uma foto de corpo inteiro e a nossa IA faz o resto: a peça aparece vestida nela, com todos os detalhes e o caimento.\n\nPor apenas R$ 39,90 você já tem acesso a essa ferramenta de vendas surreal. Imagens ilustrativas. Link na bio.\n\n#moviki #natal #lojaderoupa #modafeminina #lojista",
-    "hashtags": "#moviki #natal #lojaderoupa #modafeminina #lojista",
-    "novo": true,
-    "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-24-vsl-provador.mp4"
-   },
-   {
     "dia": "2026-12-25",
-    "hoje": false,
+    "hoje": true,
     "id": "video-comercio-naturais",
     "titulo": "Produtos naturais: venda ao vivo pelo celular",
     "ramo": "naturais",
@@ -4642,6 +4628,20 @@
     "hashtags": "#moviki #reveillon #lojista #varejo #liveshop",
     "novo": false,
     "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-30-video-shopping-bebe.mp4"
+   },
+   {
+    "dia": "2026-12-31",
+    "hoje": false,
+    "id": "ugc-bastidores-maquiagem",
+    "titulo": "Maquiagem: os bastidores de uma live na loja",
+    "ramo": "beleza",
+    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fugc-bastidores-maquiagem.mp4?alt=media",
+    "capa": "https://app.moviki.com.br/material/capas/ugc-bastidores-maquiagem.webp",
+    "duracao": 38.0,
+    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nA cliente sumiu do direct. Na live, ela compra na hora.\n\nAssim é o bastidor: a lojista mostra a cor real do batom, uma resposta no chat atende todo mundo que está assistindo e o pedido chega pago na Central de Pedidos, enquanto a equipe já embala.\n\nCom o Moviki, você abre a live da sua loja direto do celular e a cliente vê o tom de verdade, não a cor da foto. Ela escolhe, compra ali mesmo e paga sem sair da transmissão.\n\nPagamento com Pix dentro da transmissão: recurso do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #reveillon #salaodebeleza #esteticista #manicure",
+    "hashtags": "#moviki #reveillon #salaodebeleza #esteticista #manicure",
+    "novo": false,
+    "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-31-ugc-bastidores-maquiagem.mp4"
    }
   ],
   "fila": [],
@@ -4654,17 +4654,6 @@
   "no_ar": 28,
   "com_erro": 0,
   "proximos": [
-   {
-    "dia": "2026-12-24",
-    "hoje": true,
-    "id": "vsl-provador-comente",
-    "titulo": "Provador virtual: a IA veste a peça na foto da cliente",
-    "formato": "reel",
-    "pilar": "recurso",
-    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/vsl-provador-comente.jpg",
-    "sai": true,
-    "motivo": ""
-   },
    {
     "dia": "2026-12-26",
     "hoje": false,

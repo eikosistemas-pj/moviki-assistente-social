@@ -1,5 +1,18 @@
 [
  {
+  "quando": "2026-12-25T20:16:30+00:00",
+  "formato": "feed",
+  "descricao": "Seu serviço no mapa e em vídeo",
+  "media_id": "18147748501621651",
+  "origem": "casa",
+  "peca": "feed-servico-no-mapa",
+  "rede": "instagram",
+  "ramo": "beleza",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261225-201611.jpg",
+  "fb": "1312620718595159_122131339875430818",
+  "subtipo": "peca"
+ },
+ {
   "quando": "2026-12-25T17:32:38+00:00",
   "formato": "story",
   "descricao": "Checklist do balcão de live",

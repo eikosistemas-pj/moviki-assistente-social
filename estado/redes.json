@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-26T07:11:47+00:00",
+ "gerado": "2026-12-26T16:49:21+00:00",
  "versao": "2026-12-18-grade-vsl-provador",
  "contas": {
   "instagram": {
    "usuario": "movikiliveshop",
    "seguidores": 1718,
    "posts": 225,
-   "cota_usada": 6,
+   "cota_usada": 7,
    "cota_total": 100
   },
   "facebook": {
@@ -158,7 +158,7 @@
    },
    "story": {
     "esperado": 2,
-    "feito": 0
+    "feito": 1
    },
    "reel": {
     "esperado": 2,
@@ -169,14 +169,14 @@
  "totais": {
   "7d": {
    "ig": {
-    "reel": {
-     "posts": 14,
-     "curtidas": 1,
-     "comentarios": 0
-    },
     "story": {
      "posts": 23,
      "curtidas": 0,
+     "comentarios": 0
+    },
+    "reel": {
+     "posts": 14,
+     "curtidas": 1,
      "comentarios": 0
     },
     "feed": {
@@ -186,13 +186,13 @@
     }
    },
    "fb": {
-    "reel": {
-     "posts": 8,
+    "story": {
+     "posts": 23,
      "curtidas": 0,
      "comentarios": 0
     },
-    "story": {
-     "posts": 23,
+    "reel": {
+     "posts": 8,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -205,14 +205,14 @@
   },
   "30d": {
    "ig": {
+    "story": {
+     "posts": 82,
+     "curtidas": 0,
+     "comentarios": 0
+    },
     "reel": {
      "posts": 59,
      "curtidas": 3,
-     "comentarios": 0
-    },
-    "story": {
-     "posts": 81,
-     "curtidas": 0,
      "comentarios": 0
     },
     "feed": {
@@ -222,13 +222,13 @@
     }
    },
    "fb": {
-    "reel": {
-     "posts": 53,
+    "story": {
+     "posts": 82,
      "curtidas": 0,
      "comentarios": 0
     },
-    "story": {
-     "posts": 81,
+    "reel": {
+     "posts": 53,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -248,6 +248,29 @@
   }
  ],
  "posts": [
+  {
+   "quando": "2026-12-26T16:47:19+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Seus sapatos esportivos ao vivo",
+   "peca": "story-tenis-esportivos-ao-vivo",
+   "ramo": "moda",
+   "miniatura": "https://app.moviki.com.br/material/stories/story-tenis-esportivos-ao-vivo.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "17964092766014062",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4060787354096359286",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "2495115117687323"
+   }
+  },
   {
    "quando": "2026-12-26T02:38:29+00:00",
    "formato": "reel",
@@ -381,10 +404,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "17997307503103846",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4060085386168090786",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "17997307503103846"
    },
    "fb": {
     "id": "1073837599077706"

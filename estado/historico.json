@@ -1,5 +1,19 @@
 [
  {
+  "quando": "2026-12-26T20:14:00+00:00",
+  "formato": "reel",
+  "descricao": "Provador virtual por R$ 39,90: a peça vestida na foto da cliente",
+  "media_id": "18665129599005008",
+  "origem": "casa",
+  "peca": "grade:vsl-provador-link",
+  "rede": "instagram",
+  "ramo": "moda",
+  "grade": true,
+  "pilar": "recurso",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/vsl-provador-link.jpg",
+  "fb": "1901705107499902"
+ },
+ {
   "quando": "2026-12-26T19:30:06+00:00",
   "formato": "story",
   "descricao": "Presentes: os bastidores de uma live na loja",

@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-18-grade-vsl-provador",
+ "versao": "2026-12-27-provador-fora-da-grade",
  "leia": "Grade de vídeos do robô. Como mexer: conteudo/GRADE-LEIA-ME.md. Vídeo na release 'acervo'; capa em conteudo/acervo-capas/.",
  "itens": [
   {
@@ -646,8 +646,8 @@
     "2027-01-05"
    ],
    "a_partir_de": "2026-12-17",
-   "valido_ate": "2027-03-31",
-   "reconferir_em": "2027-02-15",
+   "valido_ate": "2026-12-26",
+   "reconferir_em": "2026-12-26",
    "repetir_apos_dias": 7,
    "marca": "pv01",
    "obs": "Provador virtual (17/12/2026). Imagens reais do provador (moviki-ai /api/provador) na loja de demonstracao Atelier Vinha, clientes criados por IA. Video em app.moviki.com.br/provador/ (moviki-app). Chamada padrao Comente LIVE + cartela: o funil LIVE leva ao cadastro, onde o provador ja vem liberado. Trocar pela palavra PROVADOR quando existir no ManyChat."
@@ -672,8 +672,8 @@
     "2026-12-27"
    ],
    "a_partir_de": "2026-12-18",
-   "valido_ate": "2027-03-31",
-   "reconferir_em": "2027-02-15",
+   "valido_ate": "2026-12-26",
+   "reconferir_em": "2026-12-26",
    "repetir_apos_dias": 7,
    "obs": "Provador virtual, video do anuncio do Meta (18/12/2026), aprovado pelo Paulo com a trilha original. Clientes e simulacao feitos por IA. Video no Firebase Storage material/ (subido pelo Paulo). Sem carimbo anticopia (a ferramenta fica no Project). Reconferir o preco R$ 39,90 do Pro em 15/02."
   },
@@ -697,8 +697,8 @@
     "2026-12-27"
    ],
    "a_partir_de": "2026-12-18",
-   "valido_ate": "2027-03-31",
-   "reconferir_em": "2027-02-15",
+   "valido_ate": "2026-12-26",
+   "reconferir_em": "2026-12-26",
    "repetir_apos_dias": 7,
    "obs": "Provador virtual, video do anuncio do Meta (18/12/2026), aprovado pelo Paulo com a trilha original. Clientes e simulacao feitos por IA. Video no Firebase Storage material/ (subido pelo Paulo). Sem carimbo anticopia (a ferramenta fica no Project). Reconferir o preco R$ 39,90 do Pro em 15/02."
   },
@@ -722,8 +722,8 @@
     "2026-12-28"
    ],
    "a_partir_de": "2026-12-18",
-   "valido_ate": "2027-03-31",
-   "reconferir_em": "2027-02-15",
+   "valido_ate": "2026-12-26",
+   "reconferir_em": "2026-12-26",
    "repetir_apos_dias": 7,
    "obs": "Provador virtual, video do anuncio do Meta (18/12/2026), aprovado pelo Paulo com a trilha original. Clientes e simulacao feitos por IA. Video no Firebase Storage material/ (subido pelo Paulo). Sem carimbo anticopia (a ferramenta fica no Project). Reconferir o preco R$ 39,90 do Pro em 15/02."
   },
@@ -747,8 +747,8 @@
     "2026-12-28"
    ],
    "a_partir_de": "2026-12-18",
-   "valido_ate": "2027-03-31",
-   "reconferir_em": "2027-02-15",
+   "valido_ate": "2026-12-26",
+   "reconferir_em": "2026-12-26",
    "repetir_apos_dias": 7,
    "obs": "Provador virtual, video do anuncio do Meta (18/12/2026), aprovado pelo Paulo com a trilha original. Clientes e simulacao feitos por IA. Video no Firebase Storage material/ (subido pelo Paulo). Sem carimbo anticopia (a ferramenta fica no Project). Reconferir o preco R$ 39,90 do Pro em 15/02."
   }

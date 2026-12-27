@@ -1,5 +1,20 @@
 [
  {
+  "quando": "2026-12-27T02:50:27+00:00",
+  "formato": "story",
+  "descricao": "Seu artesanato ao vivo",
+  "media_id": "18011449050042766",
+  "origem": "casa",
+  "peca": "story-artesanato-ao-vivo",
+  "rede": "instagram",
+  "ramo": "artesanato",
+  "miniatura": "https://app.moviki.com.br/material/stories/story-artesanato-ao-vivo.jpg",
+  "tipo": "arte",
+  "cta": false,
+  "trilha": "bossa-moderna",
+  "fb": "1518598583531874"
+ },
+ {
   "quando": "2026-12-27T02:00:50+00:00",
   "formato": "reel",
   "descricao": "Body na foto não mostra o tecido. Na live, mostra.",

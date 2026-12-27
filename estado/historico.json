@@ -1,5 +1,19 @@
 [
  {
+  "quando": "2026-12-27T20:46:12+00:00",
+  "formato": "reel",
+  "descricao": "A cliente da boutique se vê com o vestido antes de comprar",
+  "media_id": "18364499785223828",
+  "origem": "casa",
+  "peca": "grade:pv-anuncio-moda-festa",
+  "rede": "instagram",
+  "ramo": "moda",
+  "grade": true,
+  "pilar": "recurso",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/pv-anuncio-moda-festa.jpg",
+  "fb": "1571715898112868"
+ },
+ {
   "quando": "2026-12-27T19:52:20+00:00",
   "formato": "story",
   "descricao": "Venda seu material escolar ao vivo",

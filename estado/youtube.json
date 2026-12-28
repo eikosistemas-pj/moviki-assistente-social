@@ -749,6 +749,18 @@
    "capa": true,
    "na_playlist": true,
    "robo": "2026-10-22-youtube"
+  },
+  "video-bebe-ao-vivo": {
+   "yt": "uzC0sCVikL4",
+   "quando": "2026-12-28T23:56:48+00:00",
+   "visibilidade": "private",
+   "titulo": "Body na foto não mostra o tecido. Na live, mostra | Live shop | Moviki",
+   "comentario": "Tudo sobre live shop, com o passo a passo: https://www.moviki.com.br/live-shop\nTeste grátis de 30 dias, sem cartão.",
+   "playlist": "PLCJc5gL33i04",
+   "origem": "material",
+   "capa": false,
+   "na_playlist": true,
+   "robo": "2026-10-22-youtube"
   }
  }
 }

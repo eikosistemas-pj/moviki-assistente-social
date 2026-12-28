@@ -70,7 +70,7 @@ tipo: conversao
 etiqueta: 30 dias
 titulo: Testa 30 dias. Se não servir, você sai.
 subtitulo: Sem multa, sem letra miúda.
-angulo: Fale do teste grátis de 30 dias com honestidade, sem exagero: dá pra testar e, se não servir, sair sem multa. Não prometa resultado.
+angulo: Fale da entrada com honestidade, sem exagero: live de vendas por R$ 69,90 em pagamento único, que não renova sozinho, com 7 dias para desistir pelo painel. Não prometa resultado.
 
 ## fundador
 tipo: conversao

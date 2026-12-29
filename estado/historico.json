@@ -1,5 +1,20 @@
 [
  {
+  "quando": "2026-12-29T00:13:39+00:00",
+  "formato": "story",
+  "descricao": "O seu cliente já desistiu no carrinho?",
+  "media_id": "18122070083028008",
+  "origem": "casa",
+  "peca": "pergunta:carrinho",
+  "rede": "instagram",
+  "ramo": "geral",
+  "miniatura": "",
+  "tipo": "pergunta",
+  "cta": false,
+  "trilha": "acustico-feliz",
+  "fb": "2664552057291575"
+ },
+ {
   "quando": "2026-12-28T23:04:16+00:00",
   "formato": "feed",
   "descricao": "Seus serviços no mapa e ao vivo",

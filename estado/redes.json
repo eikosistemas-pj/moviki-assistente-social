@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-29T08:11:30+00:00",
+ "gerado": "2026-12-29T18:44:00+00:00",
  "versao": "2026-12-18-grade-vsl-provador",
  "contas": {
   "instagram": {
    "usuario": "movikiliveshop",
    "seguidores": 1719,
    "posts": 232,
-   "cota_usada": 5,
+   "cota_usada": 6,
    "cota_total": 100
   },
   "facebook": {
@@ -22,8 +22,8 @@
  },
  "rampa": {
   "feed": null,
-  "story": "2026-10-12",
-  "reel": "2026-10-05"
+  "reel": "2026-10-05",
+  "story": "2026-10-12"
  },
  "so_facebook": false,
  "freio": {
@@ -158,7 +158,7 @@
    },
    "story": {
     "esperado": 2,
-    "feito": 0
+    "feito": 1
    },
    "reel": {
     "esperado": 2,
@@ -169,13 +169,13 @@
  "totais": {
   "7d": {
    "ig": {
-    "reel": {
-     "posts": 14,
+    "story": {
+     "posts": 21,
      "curtidas": 0,
      "comentarios": 0
     },
-    "story": {
-     "posts": 21,
+    "reel": {
+     "posts": 14,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -186,13 +186,13 @@
     }
    },
    "fb": {
-    "reel": {
-     "posts": 9,
+    "story": {
+     "posts": 21,
      "curtidas": 0,
      "comentarios": 0
     },
-    "story": {
-     "posts": 21,
+    "reel": {
+     "posts": 9,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -205,14 +205,14 @@
   },
   "30d": {
    "ig": {
+    "story": {
+     "posts": 83,
+     "curtidas": 0,
+     "comentarios": 0
+    },
     "reel": {
      "posts": 59,
      "curtidas": 3,
-     "comentarios": 0
-    },
-    "story": {
-     "posts": 82,
-     "curtidas": 0,
      "comentarios": 0
     },
     "feed": {
@@ -222,13 +222,13 @@
     }
    },
    "fb": {
-    "reel": {
-     "posts": 52,
+    "story": {
+     "posts": 83,
      "curtidas": 0,
      "comentarios": 0
     },
-    "story": {
-     "posts": 82,
+    "reel": {
+     "posts": 52,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -268,6 +268,29 @@
   }
  ],
  "posts": [
+  {
+   "quando": "2026-12-29T18:25:40+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Sua loja de naturais ao vivo no mapa",
+   "peca": "story-naturais-granola",
+   "ramo": "naturais",
+   "miniatura": "https://app.moviki.com.br/material/stories/story-naturais-granola.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "17993392241881818",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4063011091801486928",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1188436620559707"
+   }
+  },
   {
    "quando": "2026-12-29T04:34:53+00:00",
    "formato": "reel",

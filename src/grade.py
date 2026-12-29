@@ -46,7 +46,7 @@ FORMATOS = ("reel",)                       # por enquanto so video 9:16 no reel
 CANAIS = ("instagram", "facebook")         # onde o robo publica
 REPETIR_PADRAO = 45                        # dias entre duas saidas do mesmo video
 URL_VIDEO = re.compile(r"^(https://github\.com/eikosistemas-pj/moviki-assistente-social/releases/download/acervo/[a-z0-9-]+\.mp4"
-                       r"|https://firebasestorage\.googleapis\.com/v0/b/moviki-app\.firebasestorage\.app/o/material%2F[a-z0-9-]+\.mp4\?alt=media"
+                       r"|https://firebasestorage\.googleapis\.com/v0/b/moviki-app\.firebasestorage\.app/o/material%2F[a-z0-9_-]+\.mp4\?alt=media"
                        # 28/10/2026: video de venda dos Guias FARO, publico na pagina de venda do
                        # proprio guia (app.moviki.com.br/faro/<guia>/). Uma pasta so: o conteudo
                        # pago (faro/c/<hash>/) nunca casa com este padrao.

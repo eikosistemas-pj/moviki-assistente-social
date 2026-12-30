@@ -1,5 +1,20 @@
 [
  {
+  "quando": "2026-12-30T21:29:14+00:00",
+  "formato": "story",
+  "descricao": "Para mostrar produto: foto ou vídeo ao vivo?",
+  "media_id": "17993242406880165",
+  "origem": "casa",
+  "peca": "pergunta:foto-ou-video",
+  "rede": "instagram",
+  "ramo": "geral",
+  "miniatura": "",
+  "tipo": "pergunta",
+  "cta": false,
+  "trilha": "tech-energia",
+  "fb": "1704051158033569"
+ },
+ {
   "quando": "2026-12-30T19:52:35+00:00",
   "formato": "feed",
   "descricao": "Bons serviços sempre encontram clientes",

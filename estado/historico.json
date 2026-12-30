@@ -1,5 +1,18 @@
 [
  {
+  "quando": "2026-12-30T19:52:35+00:00",
+  "formato": "feed",
+  "descricao": "Bons serviços sempre encontram clientes",
+  "media_id": "18084435506748742",
+  "origem": "casa",
+  "peca": "feed-servicos-reparos",
+  "rede": "instagram",
+  "ramo": "servicos",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261230-195220.jpg",
+  "fb": "1312620718595159_122131983033430818",
+  "subtipo": "peca"
+ },
+ {
   "quando": "2026-12-30T18:11:00+00:00",
   "formato": "story",
   "descricao": "Venda seus produtos ao vivo",

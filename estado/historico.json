@@ -1,5 +1,18 @@
 [
  {
+  "quando": "2026-12-30T02:09:17+00:00",
+  "formato": "feed",
+  "descricao": "Atenda ao vivo com o Moviki",
+  "media_id": "18125369468059703",
+  "origem": "casa",
+  "peca": "feed-farmacia-atenda-ao-vivo",
+  "rede": "instagram",
+  "ramo": "farmacia",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261230-020902.jpg",
+  "fb": "1312620718595159_122131895925430818",
+  "subtipo": "peca"
+ },
+ {
   "quando": "2026-12-30T01:40:12+00:00",
   "formato": "story",
   "descricao": "Venda suas autopeças ao vivo",

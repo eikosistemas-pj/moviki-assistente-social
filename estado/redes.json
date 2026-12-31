@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-31T07:54:00+00:00",
+ "gerado": "2026-12-31T18:36:29+00:00",
  "versao": "2026-12-18-grade-vsl-provador",
  "contas": {
   "instagram": {
@@ -21,9 +21,9 @@
   "reel": "instagram+facebook"
  },
  "rampa": {
+  "reel": "2026-10-05",
   "story": "2026-10-12",
-  "feed": null,
-  "reel": "2026-10-05"
+  "feed": null
  },
  "so_facebook": false,
  "freio": {
@@ -158,7 +158,7 @@
    },
    "story": {
     "esperado": 2,
-    "feito": 0
+    "feito": 1
    },
    "reel": {
     "esperado": 2,
@@ -169,13 +169,13 @@
  "totais": {
   "7d": {
    "ig": {
-    "reel": {
-     "posts": 14,
+    "story": {
+     "posts": 21,
      "curtidas": 0,
      "comentarios": 0
     },
-    "story": {
-     "posts": 21,
+    "reel": {
+     "posts": 14,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -205,14 +205,14 @@
   },
   "30d": {
    "ig": {
-    "reel": {
-     "posts": 60,
-     "curtidas": 2,
-     "comentarios": 0
-    },
     "story": {
      "posts": 84,
      "curtidas": 0,
+     "comentarios": 0
+    },
+    "reel": {
+     "posts": 59,
+     "curtidas": 2,
      "comentarios": 0
     },
     "feed": {
@@ -228,7 +228,7 @@
      "comentarios": 0
     },
     "reel": {
-     "posts": 52,
+     "posts": 51,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -263,6 +263,29 @@
   }
  ],
  "posts": [
+  {
+   "quando": "2026-12-31T18:17:24+00:00",
+   "formato": "story",
+   "origem": "criador",
+   "subtipo": null,
+   "titulo": "Venha para o Moviki e venda ao vivo em sua própria live!!!",
+   "peca": "c:JemLv0hH5lk0KtYwP6Fi",
+   "ramo": "geral",
+   "miniatura": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/criadores%2FzEi14ouOAFUSeWb0dgeYEB7trCc2%2F1790128595348-qyk4tl.png?alt=media&token=1b135ef3-9d76-45ba-870f-f4c71f94a8d7",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18128172277985604",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4064456561383040969",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1249689591056527"
+   }
+  },
   {
    "quando": "2026-12-31T03:02:47+00:00",
    "formato": "reel",
@@ -396,10 +419,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "18507427219104944",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4063728599767247442",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "18507427219104944"
    },
    "fb": {
     "id": "1184715330636077"
@@ -4002,52 +4022,6 @@
    },
    "fb": {
     "id": "2439392950167195"
-   }
-  },
-  {
-   "quando": "2026-12-01T12:13:29+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Padaria: venda ao vivo pelo celular",
-   "peca": "video:video-comercio-padaria",
-   "ramo": "alimentacao",
-   "miniatura": "https://app.moviki.com.br/material/capas/video-comercio-padaria.webp",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18111040046457540"
-   },
-   "fb": {
-    "id": "2074480699931284"
-   }
-  },
-  {
-   "quando": "2026-12-01T11:22:21+00:00",
-   "formato": "reel",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Chocolateria: venda ao vivo pelo celular",
-   "peca": "video-comercio-chocolateria",
-   "ramo": "alimentacao",
-   "miniatura": "https://app.moviki.com.br/material/capas/video-comercio-chocolateria.webp",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "17969257650216055",
-    "link": "https://www.instagram.com/reel/DgZ3DP6sADg/",
-    "curtidas": 0,
-    "comentarios": 0
-   },
-   "fb": {
-    "id": "1866415751022713",
-    "link": "https://www.facebook.com/reel/1866415751022713/",
-    "curtidas": 0,
-    "comentarios": 0
    }
   }
  ],

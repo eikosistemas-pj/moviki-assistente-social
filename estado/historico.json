@@ -1,5 +1,20 @@
 [
  {
+  "quando": "2026-12-31T01:25:48+00:00",
+  "formato": "story",
+  "descricao": "Mostre seu estoque em tempo real",
+  "media_id": "18136964467691181",
+  "origem": "casa",
+  "peca": "story-pecas-automotivas",
+  "rede": "instagram",
+  "ramo": "automotivo",
+  "miniatura": "https://app.moviki.com.br/material/stories/story-pecas-automotivas.jpg",
+  "tipo": "arte",
+  "cta": false,
+  "trilha": "acustico-feliz",
+  "fb": "1014015304763917"
+ },
+ {
   "quando": "2026-12-30T22:18:12+00:00",
   "formato": "reel",
   "descricao": "Provador virtual por R$ 39,90: a peça vestida na foto da cliente",

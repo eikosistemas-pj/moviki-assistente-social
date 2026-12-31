@@ -1,5 +1,18 @@
 [
  {
+  "quando": "2026-12-31T03:02:47+00:00",
+  "formato": "reel",
+  "descricao": "Provador virtual: a IA veste a peça na foto da cliente",
+  "media_id": "18095404784281083",
+  "origem": "casa",
+  "peca": "grade:vsl-provador-comente",
+  "rede": "instagram",
+  "ramo": "moda",
+  "grade": true,
+  "pilar": "recurso",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/vsl-provador-comente.jpg"
+ },
+ {
   "quando": "2026-12-31T01:25:48+00:00",
   "formato": "story",
   "descricao": "Mostre seu estoque em tempo real",

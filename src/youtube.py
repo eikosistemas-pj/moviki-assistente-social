@@ -39,7 +39,7 @@ from datetime import date, datetime, timedelta, timezone
 from . import compliance, config, estado, grade
 from . import util_net as net
 
-MARCA = "2026-10-22-youtube"
+MARCA = "2026-12-31-youtube-chamada"
 ARQUIVO_FILA = "youtube.json"            # conteudo/
 ARQUIVO_ESTADO = "youtube.json"          # estado/
 VENCE_EM_DIAS = 7
@@ -56,6 +56,11 @@ UPLOAD = "https://www.googleapis.com/upload/youtube/v3"
 
 RODAPE = ("O que é live shop: https://www.moviki.com.br/live-shop\n"
           "Como fazer a primeira live de vendas: https://www.moviki.com.br/guia/como-fazer-live-de-vendas")
+# No Short, link em descricao e em comentario NAO abre ao tocar (ajuda do YouTube,
+# 13748639). O link que abre fica no perfil do canal; por isso a chamada manda
+# tocar no nome do canal, e traz o endereco curto para quem prefere digitar.
+CHAMADA = ("👉 Teste grátis de 30 dias, sem cartão: toque no nome do canal e abra o link do perfil, "
+           "ou digite moviki.com.br")
 HASHTAGS = "#liveshop #vendaaovivo #moviki"
 COMENTARIO_PADRAO = ("Tudo sobre live shop, com o passo a passo: https://www.moviki.com.br/live-shop\n"
                      "Teste grátis de 30 dias, sem cartão.")
@@ -119,6 +124,16 @@ def descricao_auto(legenda, ramo_link=None):
     return f"{t}\n\n{rodape}\n\n{HASHTAGS}".strip()
 
 
+def com_chamada(desc):
+    """Poe a chamada antes das hashtags, uma vez so."""
+    if "toque no nome do canal" in desc:
+        return desc
+    m = re.search(r"\n+(#\w+(?:\s+#\w+)*)\s*$", desc)
+    if m:
+        return f"{desc[:m.start()].rstrip()}\n\n{CHAMADA}\n\n{m.group(1)}"
+    return f"{desc.rstrip()}\n\n{CHAMADA}"
+
+
 def reserva_titulo():
     return "Live shop: venda ao vivo pelo celular | Moviki"
 
@@ -131,7 +146,8 @@ def reserva_descricao():
 def textos(item):
     """(titulo, descricao, comentario) ja conferidos pela trava."""
     tit = compliance.garantir(_cortar(item["titulo"], TITULO_MAX), reserva_titulo())
-    desc = compliance.garantir(_cortar(item["descricao"], DESCRICAO_MAX), reserva_descricao())
+    desc = com_chamada(compliance.garantir(_cortar(item["descricao"], DESCRICAO_MAX - len(CHAMADA) - 4),
+                                          reserva_descricao()))
     com = compliance.garantir(_limpo(item.get("comentario") or COMENTARIO_PADRAO), COMENTARIO_PADRAO)
     return tit, desc, com
 

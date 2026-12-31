@@ -84,6 +84,14 @@ def test_textos_passam_pela_trava():
     assert not compliance.violacoes(tit) and not compliance.violacoes(desc) and not compliance.violacoes(com)
 
 
+def test_chamada_entra_uma_vez_antes_das_hashtags():
+    _, desc, _ = youtube.textos({"titulo": "T", "descricao": "Venda ao vivo.\n\n#liveshop #moviki"})
+    assert desc.count(youtube.CHAMADA) == 1
+    assert desc.index(youtube.CHAMADA) < desc.index("#liveshop")
+    assert youtube.com_chamada(desc) == desc
+    assert not compliance.violacoes(youtube.CHAMADA)
+
+
 def test_fila_do_repositorio_esta_limpa_e_valida():
     cfg = youtube.carregar_fila()
     ids = [q["id"] for q in cfg["fila"]]

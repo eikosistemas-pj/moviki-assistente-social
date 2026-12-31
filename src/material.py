@@ -29,6 +29,7 @@ O QUE MUDA NA PECA PARA IR A PAGINA OFICIAL
 QUEM FICA DE FORA
   - campo `so_parceiro: true` no catalogo (28/09/2026);
   - arte que a triagem por imagem barrou (src/triagem.py, 28/09/2026);
+  - peca segurada em conteudo/pausadas.json (31/12/2026, mostra o teste gratis);
   - ids em config.MATERIAL_EXCLUIR (texto de parceiro impresso na arte ou
     falado no video);
   - categoria 'recrutar' e legenda com {link_parceiro};
@@ -44,6 +45,7 @@ QUEM FICA DE FORA
     (23/09/2026). Story nao tem legenda e a arte nao passa pela trava de
     texto: por isso o filtro olha id, titulo, legenda, arquivo e dica.
 """
+import json
 import re
 from datetime import date
 from urllib.parse import unquote, urlparse
@@ -205,15 +207,31 @@ def _formato_do_item(item):
     return None
 
 
+def carregar_pausadas(caminho=None):
+    """{id: arquivo} das pecas seguradas (conteudo/pausadas.json, 31/12/2026)."""
+    caminho = caminho or (config.CONTEUDO_DIR / "pausadas.json")
+    if not caminho.exists():
+        return {}
+    return json.loads(caminho.read_text(encoding="utf-8")).get("material") or {}
+
+
+def segurada(item, seguradas):
+    """A pausa vale para o arquivo conferido: arte refeita (arquivo novo) volta sozinha."""
+    return bool(item.get("arquivo")) and seguradas.get(item.get("id")) == item["arquivo"]
+
+
 def pecas(catalogo, formato, excluir=None):
     """Pecas do catalogo que podem ir para a pagina oficial, no formato pedido,
     ja no formato comum do robo (ver src/pecas.py)."""
     excluir = config.MATERIAL_EXCLUIR if excluir is None else excluir
+    seguradas = carregar_pausadas()
     saida = []
     for it in (catalogo or {}).get("itens", []):
         if not isinstance(it, dict) or not it.get("id") or not it.get("arquivo"):
             continue
         if it["id"] in excluir or it.get("categoria") == "recrutar":
+            continue
+        if segurada(it, seguradas):
             continue
         if so_parceiro(it) or vencida(it) or antes_da_hora(it):
             continue

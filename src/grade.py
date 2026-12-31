@@ -161,7 +161,11 @@ def tiktok_do_dia(dia, dados=None):
 
 
 def situacao(item, hoje):
-    """'ok' | 'antes' | 'vencido' | 'reconferir' — so para item valido."""
+    """'ok' | 'antes' | 'vencido' | 'reconferir' | 'pausado' — so para item valido.
+    `pausado` (31/12/2026): motivo escrito no item; o video fica na grade, mas nao
+    sai em lugar nenhum ate o campo ser apagado."""
+    if item.get("pausado"):
+        return "pausado"
     ini, fim, rec = _data(item.get("a_partir_de")), _data(item.get("valido_ate")), _data(item.get("reconferir_em"))
     if rec and hoje >= rec:
         return "reconferir"

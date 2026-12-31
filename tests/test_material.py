@@ -4,7 +4,15 @@ Testes do Material de apoio como fonte das redes (22/09/2026), sem rede.
 
 O catalogo de teste imita o formato real de moviki-app/material/catalogo.json.
 """
+import pytest
+
 from src import compliance, config, firestore, material, segmentos
+
+
+@pytest.fixture(autouse=True)
+def _sem_pausa(monkeypatch):
+    """Os casos usam id de peca real: a lista de pausadas tem teste proprio."""
+    monkeypatch.setattr(material, "carregar_pausadas", lambda: {})
 
 
 def _peca(**kw):

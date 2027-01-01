@@ -84,3 +84,61 @@ def test_lista_com_erro_para_tudo():
                   get_fn=lambda c, p: {"error": {"message": "sem permissao"}})
     with pytest.raises(RuntimeError):
         lf.rodar(fb, corrigir=True, diga=lambda *_: None)
+
+
+def _rodar_com_erros(monkeypatch, itens, erro_de):
+    fb = _fb(Graph())
+    monkeypatch.setattr(lf, "levantar", lambda _: [(i, "message", ANTIGA) for i in itens])
+
+    def _post(i, _dados):
+        if erro_de(i):
+            raise RuntimeError(erro_de(i))
+        return {"id": i}
+
+    monkeypatch.setattr(fb, "_post", _post)
+    return lf.rodar(fb, corrigir=True, sleep_fn=lambda s: None, diga=lambda *_: None)
+
+
+def test_motivo_da_meta_aparece_no_erro(monkeypatch):
+    from src import util_net
+
+    class R:
+        status_code = 500
+
+        def __init__(self, corpo):
+            self.corpo = corpo
+
+        def json(self):
+            if self.corpo is None:
+                raise ValueError("sem json")
+            return self.corpo
+
+    monkeypatch.setattr(util_net.time, "sleep", lambda s: None)
+    with pytest.raises(RuntimeError, match=r"HTTP 500 \(#368/7\) bloqueado"):
+        util_net._tentar(lambda: R({"error": {"code": 368, "error_subcode": 7, "message": "bloqueado"}}))
+    for corpo in (None, [], {"error": "texto"}):
+        with pytest.raises(RuntimeError, match="HTTP 500$"):
+            util_net._tentar(lambda c=corpo: R(c))
+
+
+def test_limite_da_meta_para_na_hora(monkeypatch):
+    r = _rodar_com_erros(monkeypatch, ["a", "b", "c"],
+                         lambda i: "(#4) Application request limit reached")
+    assert r["erros"] == 1 and r["trocadas"] == 0
+
+
+def test_video_recusado_nao_impede_os_posts(monkeypatch):
+    fb = _fb(Graph())
+    itens = [(f"v{n}", "description", ANTIGA) for n in range(5)] + [("p1", "message", ANTIGA)]
+    monkeypatch.setattr(lf, "levantar", lambda _: itens)
+    pedidos = []
+
+    def _post(i, _dados):
+        pedidos.append(i)
+        if i.startswith("v"):
+            raise RuntimeError("HTTP 500")
+        return {"id": i}
+
+    monkeypatch.setattr(fb, "_post", _post)
+    r = lf.rodar(fb, corrigir=True, sleep_fn=lambda s: None, diga=lambda *_: None)
+    assert pedidos == ["v0", "v1", "v2", "p1"] and r["trocadas"] == 1 and r["erros"] == 3

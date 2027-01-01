@@ -27,6 +27,15 @@ TENTATIVAS = 3
 ESPERA_BASE = 2  # segundos; dobra a cada tentativa
 
 
+def _motivo(r):
+    """Motivo que a API mandou junto do erro (a Meta explica no corpo do 500)."""
+    try:
+        e = r.json().get("error") or {}
+        return f" (#{e.get('code')}/{e.get('error_subcode')}) {str(e.get('message') or '')[:160]}" if e else ""
+    except Exception:  # noqa: BLE001 - sem motivo legivel, fica so o numero
+        return ""
+
+
 def _tentar(func, *a, **kw):
     erro = None
     for n in range(TENTATIVAS):
@@ -34,7 +43,7 @@ def _tentar(func, *a, **kw):
             r = func(*a, **kw)
             # 5xx e 429 valem nova tentativa; 4xx nao (erro nosso, repetir nao resolve)
             if r.status_code >= 500 or r.status_code == 429:
-                raise requests.HTTPError(f"HTTP {r.status_code}")
+                raise requests.HTTPError(f"HTTP {r.status_code}{_motivo(r)}")
             return r
         except Exception as e:  # noqa: BLE001 - queremos capturar qualquer falha de rede
             erro = e

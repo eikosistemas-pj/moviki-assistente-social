@@ -1,5 +1,23 @@
 [
  {
+  "quando": "2027-01-01T01:38:39+00:00",
+  "formato": "story",
+  "descricao": "A cliente prova o vestido pela foto",
+  "media_id": "18101555474690460",
+  "origem": "casa",
+  "peca": "video:grade:pv-anuncio-moda-cetim",
+  "rede": "instagram",
+  "ramo": "moda",
+  "grade": true,
+  "pilar": "recurso",
+  "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/pv-anuncio-moda-cetim.jpg",
+  "tipo": "video",
+  "cta": true,
+  "trilha": "lofi-house",
+  "corte": "0.0-13.5",
+  "fb": "1722824999218560"
+ },
+ {
   "quando": "2026-12-31T21:56:58+00:00",
   "formato": "reel",
   "descricao": "Padaria: venda ao vivo pelo celular",

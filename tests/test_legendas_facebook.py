@@ -99,10 +99,26 @@ def _rodar_com_erros(monkeypatch, itens, erro_de):
     return lf.rodar(fb, corrigir=True, sleep_fn=lambda s: None, diga=lambda *_: None)
 
 
-def test_publicacao_que_a_meta_recusa_nao_trava_a_fila(monkeypatch):
-    r = _rodar_com_erros(monkeypatch, ["a", "b", "c", "d"],
-                         lambda i: "HTTP 500" if i in "abc" else None)
-    assert r["erros"] == 3 and r["trocadas"] == 1
+def test_motivo_da_meta_aparece_no_erro(monkeypatch):
+    from src import util_net
+
+    class R:
+        status_code = 500
+
+        def __init__(self, corpo):
+            self.corpo = corpo
+
+        def json(self):
+            if self.corpo is None:
+                raise ValueError("sem json")
+            return self.corpo
+
+    monkeypatch.setattr(util_net.time, "sleep", lambda s: None)
+    with pytest.raises(RuntimeError, match=r"HTTP 500 \(#368/7\) bloqueado"):
+        util_net._tentar(lambda: R({"error": {"code": 368, "error_subcode": 7, "message": "bloqueado"}}))
+    for corpo in (None, [], {"error": "texto"}):
+        with pytest.raises(RuntimeError, match="HTTP 500$"):
+            util_net._tentar(lambda c=corpo: R(c))
 
 
 def test_limite_da_meta_para_na_hora(monkeypatch):

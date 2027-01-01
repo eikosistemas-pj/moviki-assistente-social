@@ -11,7 +11,7 @@ import time
 
 from . import util_net as net
 
-MAX_SEGUIDOS = 8   # erros seguidos antes de desistir da rodada
+MAX_SEGUIDOS = 3   # erros seguidos antes de desistir da rodada
 NOVA = "Live de vendas por R$ 69,90. Aproveite."
 
 _ANTIGAS = re.compile(
@@ -108,8 +108,7 @@ def rodar(fb, corrigir=False, pausa=3, sleep_fn=time.sleep, diga=print):
         except Exception as e:  # noqa: BLE001
             erros, seguidos = erros + 1, seguidos + 1
             diga(f"nao trocou {i}: {net.sem_segredo(e)}")
-            # Limite da Meta: insistir so atrasa a volta. Erro de uma publicacao
-            # so (HTTP 500): pula e segue, para ela nao travar a fila.
+            # Limite da Meta: insistir so atrasa a volta.
             if "(#4)" in str(e) or seguidos >= MAX_SEGUIDOS:
                 diga("parei: limite da Meta ou erros demais seguidos")
                 break

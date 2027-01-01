@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-31T18:36:29+00:00",
- "versao": "2026-12-18-grade-vsl-provador",
+ "gerado": "2027-01-01T08:05:03+00:00",
+ "versao": "2026-12-31-videos-r69b",
  "contas": {
   "instagram": {
    "usuario": "movikiliveshop",
    "seguidores": 1719,
-   "posts": 238,
-   "cota_usada": 6,
+   "posts": 175,
+   "cota_usada": 5,
    "cota_total": 100
   },
   "facebook": {
@@ -21,38 +21,22 @@
   "reel": "instagram+facebook"
  },
  "rampa": {
-  "reel": "2026-10-05",
   "story": "2026-10-12",
-  "feed": null
+  "feed": null,
+  "reel": "2026-10-05"
  },
  "so_facebook": false,
  "freio": {
   "ativo_ate": null,
   "falhas_seguidas": 0,
   "ultima_falha": {
-   "quando": "2026-10-12T21:39:41+00:00",
+   "quando": "2027-01-01T02:08:01+00:00",
    "formato": "feed",
-   "erro": "publicar: Media ID is not available"
+   "erro": "container nao ficou pronto a tempo"
   },
   "ultimo_acionamento": null
  },
  "agenda": [
-  {
-   "dia": "2026-12-24",
-   "hoje": false,
-   "feed": {
-    "esperado": 1,
-    "feito": 1
-   },
-   "story": {
-    "esperado": 2,
-    "feito": 3
-   },
-   "reel": {
-    "esperado": 2,
-    "feito": 2
-   }
-  },
   {
    "dia": "2026-12-25",
    "hoje": false,
@@ -151,6 +135,22 @@
   },
   {
    "dia": "2026-12-31",
+   "hoje": false,
+   "feed": {
+    "esperado": 1,
+    "feito": 1
+   },
+   "story": {
+    "esperado": 2,
+    "feito": 3
+   },
+   "reel": {
+    "esperado": 2,
+    "feito": 2
+   }
+  },
+  {
+   "dia": "2027-01-01",
    "hoje": true,
    "feed": {
     "esperado": 1,
@@ -158,7 +158,7 @@
    },
    "story": {
     "esperado": 2,
-    "feito": 1
+    "feito": 0
    },
    "reel": {
     "esperado": 2,
@@ -169,23 +169,28 @@
  "totais": {
   "7d": {
    "ig": {
-    "story": {
-     "posts": 21,
-     "curtidas": 0,
-     "comentarios": 0
-    },
     "reel": {
      "posts": 14,
      "curtidas": 0,
      "comentarios": 0
     },
+    "story": {
+     "posts": 21,
+     "curtidas": 0,
+     "comentarios": 0
+    },
     "feed": {
-     "posts": 5,
-     "curtidas": 1,
+     "posts": 4,
+     "curtidas": 0,
      "comentarios": 0
     }
    },
    "fb": {
+    "feed": {
+     "posts": 5,
+     "curtidas": 0,
+     "comentarios": 0
+    },
     "story": {
      "posts": 21,
      "curtidas": 0,
@@ -195,45 +200,40 @@
      "posts": 10,
      "curtidas": 0,
      "comentarios": 0
-    },
-    "feed": {
-     "posts": 5,
-     "curtidas": 0,
-     "comentarios": 0
     }
    }
   },
   "30d": {
    "ig": {
-    "story": {
-     "posts": 84,
-     "curtidas": 0,
+    "reel": {
+     "posts": 61,
+     "curtidas": 2,
      "comentarios": 0
     },
-    "reel": {
-     "posts": 59,
-     "curtidas": 2,
+    "story": {
+     "posts": 86,
+     "curtidas": 0,
      "comentarios": 0
     },
     "feed": {
      "posts": 22,
-     "curtidas": 7,
+     "curtidas": 0,
      "comentarios": 0
     }
    },
    "fb": {
+    "feed": {
+     "posts": 23,
+     "curtidas": 0,
+     "comentarios": 0
+    },
     "story": {
-     "posts": 84,
+     "posts": 86,
      "curtidas": 0,
      "comentarios": 0
     },
     "reel": {
-     "posts": 51,
-     "curtidas": 0,
-     "comentarios": 0
-    },
-    "feed": {
-     "posts": 22,
+     "posts": 52,
      "curtidas": 0,
      "comentarios": 0
     }
@@ -241,6 +241,11 @@
   }
  },
  "alertas": [
+  {
+   "nivel": "atencao",
+   "tipo": "plano_b",
+   "texto": "31/12 23:08: Instagram falhou no feed — saiu só no Facebook. container nao ficou pronto a tempo. O Instagram voltou a publicar em 01/01 00:15."
+  },
   {
    "nivel": "atencao",
    "tipo": "grade",
@@ -260,9 +265,127 @@
    "nivel": "grave",
    "tipo": "grade",
    "texto": "Grade: Vai vender na praia neste verão? O Guia FARO mostra o caminho. passou da data de reconferir (31/12) e parou de sair. Reconfira o vídeo ou tire da grade."
+  },
+  {
+   "nivel": "grave",
+   "tipo": "grade",
+   "texto": "Grade: Seu cliente se vê com a peça antes de comprar está marcado para 05/01, mas estará pausado nesse dia. Não vai sair."
   }
  ],
  "posts": [
+  {
+   "quando": "2027-01-01T03:15:18+00:00",
+   "formato": "reel",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Semijoia na foto não brilha. Na live, brilha.",
+   "peca": "grade:reel-semijoias-ao-vivo-comente",
+   "ramo": "semijoias",
+   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-semijoias-ao-vivo-comente.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18620048383071866",
+    "link": "https://www.instagram.com/reel/Dhoz502Bnlg/",
+    "curtidas": 0,
+    "comentarios": 0
+   }
+  },
+  {
+   "quando": "2027-01-01T02:08:01+00:00",
+   "formato": "feed",
+   "origem": "casa",
+   "subtipo": "peca",
+   "titulo": "Sua perfumaria ao vivo no Moviki",
+   "peca": "feed-sua-perfumaria-ao-vivo",
+   "ramo": "beleza",
+   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20270101-020704.jpg",
+   "rede": "facebook",
+   "planoB": true,
+   "erroInstagram": "container nao ficou pronto a tempo",
+   "collab": null,
+   "fb": {
+    "id": "1312620718595159_122132126667430818",
+    "link": "https://www.facebook.com/122118442485430818/posts/122132126667430818",
+    "curtidas": 0,
+    "comentarios": 0,
+    "compartilhamentos": 0
+   }
+  },
+  {
+   "quando": "2027-01-01T01:38:39+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "A cliente prova o vestido pela foto",
+   "peca": "video:grade:pv-anuncio-moda-cetim",
+   "ramo": "moda",
+   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/pv-anuncio-moda-cetim.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18101555474690460",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4064678671742353983",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1722824999218560"
+   }
+  },
+  {
+   "quando": "2026-12-31T21:56:58+00:00",
+   "formato": "reel",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Padaria: venda ao vivo pelo celular",
+   "peca": "video-comercio-padaria",
+   "ramo": "alimentacao",
+   "miniatura": "https://app.moviki.com.br/material/capas/video-comercio-padaria.webp",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18186536410433125",
+    "link": "https://www.instagram.com/reel/DhoPh22xUxV/",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "3869540816555490",
+    "link": "https://www.facebook.com/reel/3869540816555490/",
+    "curtidas": 0,
+    "comentarios": 0
+   }
+  },
+  {
+   "quando": "2026-12-31T21:29:50+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "O seu cliente prefere pagar como?",
+   "peca": "pergunta:pix",
+   "ramo": "geral",
+   "miniatura": "",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18168394660432439",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4064553443194399104",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1635837055238411"
+   }
+  },
   {
    "quando": "2026-12-31T18:17:24+00:00",
    "formato": "story",
@@ -320,10 +443,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "18136964467691181",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4063947447033672449",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "18136964467691181"
    },
    "fb": {
     "id": "1014015304763917"
@@ -369,10 +489,7 @@
    "erroInstagram": null,
    "collab": null,
    "ig": {
-    "id": "17993242406880165",
-    "link": "https://www.instagram.com/stories/movikiliveshop/4063828377703211745",
-    "curtidas": 0,
-    "comentarios": 0
+    "id": "17993242406880165"
    },
    "fb": {
     "id": "1704051158033569"
@@ -393,9 +510,7 @@
    "collab": null,
    "ig": {
     "id": "18084435506748742",
-    "link": "https://www.instagram.com/p/DhlcldSCd-_/",
-    "curtidas": 0,
-    "comentarios": 0
+    "erro": "Unsupported get request. Object with ID '18084435506748742' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
    },
    "fb": {
     "id": "1312620718595159_122131983033430818",
@@ -466,9 +581,7 @@
    "collab": null,
    "ig": {
     "id": "18125369468059703",
-    "link": "https://www.instagram.com/p/Dhji5o8DX8f/",
-    "curtidas": 1,
-    "comentarios": 0
+    "erro": "Unsupported get request. Object with ID '18125369468059703' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
    },
    "fb": {
     "id": "1312620718595159_122131895925430818",
@@ -651,9 +764,7 @@
    "collab": null,
    "ig": {
     "id": "18108869198418332",
-    "link": "https://www.instagram.com/p/Dhgo8AwDQa3/",
-    "curtidas": 0,
-    "comentarios": 0
+    "erro": "Unsupported get request. Object with ID '18108869198418332' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
    },
    "fb": {
     "id": "1312620718595159_122131771533430818",
@@ -1022,9 +1133,7 @@
    "collab": null,
    "ig": {
     "id": "18147748501621651",
-    "link": "https://www.instagram.com/p/DhYnVxdkWYF/",
-    "curtidas": 0,
-    "comentarios": 0
+    "erro": "Unsupported get request. Object with ID '18147748501621651' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
    },
    "fb": {
     "id": "1312620718595159_122131339875430818",
@@ -1095,9 +1204,7 @@
    "collab": null,
    "ig": {
     "id": "18000077685062467",
-    "link": "https://www.instagram.com/p/DhWnQV6kRW5/",
-    "curtidas": 0,
-    "comentarios": 0
+    "erro": "Unsupported get request. Object with ID '18000077685062467' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
    },
    "fb": {
     "id": "1312620718595159_122131230285430818",
@@ -1288,9 +1395,7 @@
    "collab": null,
    "ig": {
     "id": "17995389906094778",
-    "link": "https://www.instagram.com/p/DhTW-hlF00e/",
-    "curtidas": 1,
-    "comentarios": 0
+    "erro": "Unsupported get request. Object with ID '17995389906094778' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
    },
    "fb": {
     "id": "1312620718595159_122131087953430818",
@@ -1361,9 +1466,7 @@
    "collab": null,
    "ig": {
     "id": "17948235309388356",
-    "link": "https://www.instagram.com/p/DhRdSslif5i/",
-    "curtidas": 0,
-    "comentarios": 0
+    "erro": "Unsupported get request. Object with ID '17948235309388356' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
    },
    "fb": {
     "id": "1312620718595159_122131005903430818",
@@ -1560,9 +1663,7 @@
    "collab": null,
    "ig": {
     "id": "18176337406517603",
-    "link": "https://www.instagram.com/p/DhObGf0Eogj/",
-    "curtidas": 0,
-    "comentarios": 0
+    "erro": "Unsupported get request. Object with ID '18176337406517603' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
    },
    "fb": {
     "id": "1312620718595159_122130875199430818",
@@ -1963,9 +2064,7 @@
    "collab": null,
    "ig": {
     "id": "17982981072148849",
-    "link": "https://www.instagram.com/p/DhGfcwpGljv/",
-    "curtidas": 0,
-    "comentarios": 0
+    "erro": "Unsupported get request. Object with ID '17982981072148849' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
    },
    "fb": {
     "id": "1312620718595159_122130531687430818",
@@ -2056,9 +2155,7 @@
    "collab": null,
    "ig": {
     "id": "18136828309685906",
-    "link": "https://www.instagram.com/p/DhEgyuxG8pf/",
-    "curtidas": 1,
-    "comentarios": 0
+    "erro": "Unsupported get request. Object with ID '18136828309685906' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
    },
    "fb": {
     "id": "1312620718595159_122130433689430818",
@@ -2261,9 +2358,7 @@
    "collab": null,
    "ig": {
     "id": "18157688527547243",
-    "link": "https://www.instagram.com/p/DhBj1zmjfqT/",
-    "curtidas": 0,
-    "comentarios": 0
+    "erro": "Unsupported get request. Object with ID '18157688527547243' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
    },
    "fb": {
     "id": "1312620718595159_122130306969430818",
@@ -2354,9 +2449,7 @@
    "collab": null,
    "ig": {
     "id": "18080765108774451",
-    "link": "https://www.instagram.com/p/DhATDZ8Dhme/",
-    "curtidas": 0,
-    "comentarios": 0
+    "erro": "Unsupported get request. Object with ID '18080765108774451' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
    },
    "fb": {
     "id": "1312620718595159_122130241353430818",
@@ -2519,9 +2612,7 @@
    "collab": null,
    "ig": {
     "id": "18194504446408946",
-    "link": "https://www.instagram.com/p/Dg9zyYIFyLh/",
-    "curtidas": 0,
-    "comentarios": 0
+    "erro": "Unsupported get request. Object with ID '18194504446408946' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
    },
    "fb": {
     "id": "1312620718595159_122130142815430818",
@@ -2822,9 +2913,7 @@
    "collab": null,
    "ig": {
     "id": "18127002019943687",
-    "link": "https://www.instagram.com/p/Dg1wulZjLTL/",
-    "curtidas": 1,
-    "comentarios": 0
+    "erro": "Unsupported get request. Object with ID '18127002019943687' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
    },
    "fb": {
     "id": "1312620718595159_122129796963430818",
@@ -2895,9 +2984,7 @@
    "collab": null,
    "ig": {
     "id": "18132349450855619",
-    "link": "https://www.instagram.com/p/DgzllZ6DIMB/",
-    "curtidas": 1,
-    "comentarios": 0
+    "erro": "Unsupported get request. Object with ID '18132349450855619' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
    },
    "fb": {
     "id": "1312620718595159_122129705997430818",
@@ -3040,9 +3127,7 @@
    "collab": null,
    "ig": {
     "id": "18654132202032295",
-    "link": "https://www.instagram.com/p/DgwNhtilGvl/",
-    "curtidas": 0,
-    "comentarios": 0
+    "erro": "Unsupported get request. Object with ID '18654132202032295' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
    },
    "fb": {
     "id": "1312620718595159_122129507187430818",
@@ -3113,9 +3198,7 @@
    "collab": null,
    "ig": {
     "id": "18106266935542020",
-    "link": "https://www.instagram.com/p/Dgt4sG9F66c/",
-    "curtidas": 0,
-    "comentarios": 0
+    "erro": "Unsupported get request. Object with ID '18106266935542020' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
    },
    "fb": {
     "id": "1312620718595159_122129411169430818",
@@ -3258,9 +3341,7 @@
    "collab": null,
    "ig": {
     "id": "18390022510235847",
-    "link": "https://www.instagram.com/p/Dgq8h7TFwNb/",
-    "curtidas": 0,
-    "comentarios": 0
+    "erro": "Unsupported get request. Object with ID '18390022510235847' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
    },
    "fb": {
     "id": "1312620718595159_122129271747430818",
@@ -3621,9 +3702,7 @@
    "collab": null,
    "ig": {
     "id": "18135973099834324",
-    "link": "https://www.instagram.com/p/Dgiw2sNDeOT/",
-    "curtidas": 1,
-    "comentarios": 0
+    "erro": "Unsupported get request. Object with ID '18135973099834324' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
    },
    "fb": {
     "id": "1312620718595159_122128811721430818",
@@ -3714,9 +3793,7 @@
    "collab": null,
    "ig": {
     "id": "17893058715687794",
-    "link": "https://www.instagram.com/p/DghhvadGOPr/",
-    "curtidas": 1,
-    "comentarios": 0
+    "erro": "Unsupported get request. Object with ID '17893058715687794' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
    },
    "fb": {
     "id": "1312620718595159_122128749825430818",
@@ -3853,9 +3930,7 @@
    "collab": null,
    "ig": {
     "id": "18480407842187569",
-    "link": "https://www.instagram.com/p/Dgfcmz8jbkU/",
-    "curtidas": 0,
-    "comentarios": 0
+    "erro": "Unsupported get request. Object with ID '18480407842187569' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
    },
    "fb": {
     "id": "1312620718595159_122128647969430818",
@@ -3946,9 +4021,7 @@
    "collab": null,
    "ig": {
     "id": "18039756434849423",
-    "link": "https://www.instagram.com/p/DgdC3BFgGIT/",
-    "curtidas": 0,
-    "comentarios": 0
+    "erro": "Unsupported get request. Object with ID '18039756434849423' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
    },
    "fb": {
     "id": "1312620718595159_122128518519430818",
@@ -4595,36 +4668,42 @@
    "ig": 1719,
    "ig_posts": 238,
    "fb": 4
+  },
+  {
+   "dia": "2027-01-01",
+   "ig": 1719,
+   "ig_posts": 175,
+   "fb": 4
   }
  ],
  "seguidores": {
   "atual": 1719,
-  "ganho_7d": 6,
-  "desde_7d": "2026-12-24",
-  "ganho_30d": -191,
-  "desde_30d": "2026-12-01",
+  "ganho_7d": 4,
+  "desde_7d": "2026-12-25",
+  "ganho_30d": -161,
+  "desde_30d": "2026-12-02",
   "metas": [
    {
     "alvo": 5000,
     "ate": "2026-10-28",
     "falta": 3281,
-    "dias": -64,
+    "dias": -65,
     "por_dia": null
    },
    {
     "alvo": 10000,
     "ate": "2026-12-27",
     "falta": 8281,
-    "dias": -4,
+    "dias": -5,
     "por_dia": null
    }
   ]
  },
  "triagem": {
   "ligada": true,
-  "liberadas": 155,
-  "barradas": 6,
-  "pendentes": 0,
+  "liberadas": 119,
+  "barradas": 14,
+  "pendentes": 18,
   "lista_barradas": [
    {
     "id": "video-comercio-moda-masculina",
@@ -4635,53 +4714,71 @@
     "trecho": "Venda pelo celular"
    },
    {
-    "id": "video-comercio-festa",
-    "trecho": "Venda pelo celular"
+    "id": "story-otica-vitrine-ao-vivo",
+    "trecho": "COMECE POR R$ 69,90 — E ABRA SUA LOJA AO VIVO"
+   },
+   {
+    "id": "story-farmacia-ao-vivo",
+    "trecho": "FARMÁCIA AO VIVO COM O MOVIKI!! Mostre ofertas do dia, fale com clientes em tempo real e receba pedidos pelo WhatsApp. FAÇA LIVES DO SEU PERFIL. MOSTRE PRODUTOS"
    },
    {
     "id": "story-servicos-ao-vivo",
-    "trecho": "Fale comigo direto pelo seu perfil, Interaja com seus clientes em tempo real, Receba pedidos pelo whatsapp, Gente que realmente faz o mundo girar"
+    "trecho": "COMECE POR R$ 69,90 E COLOQUE SEU NEGÓCIO NO MAPA"
+   },
+   {
+    "id": "story-servicos-reparos",
+    "trecho": "COMECE POR R$ 69,90 E COLOQUE SEU NEGÓCIO NO MAPA"
+   },
+   {
+    "id": "story-autopecas-ao-vivo",
+    "trecho": "COMECE POR R$ 69,90"
+   },
+   {
+    "id": "story-pecas-automotivas",
+    "trecho": "FACA LIVES DIRETO PELO SEU PERFIL"
+   },
+   {
+    "id": "story-moto-pecas",
+    "trecho": "COMECE POR R$ 69,90 E COLOQUE SEU NEGÓCIO NO MAPA"
+   },
+   {
+    "id": "story-suplementos-academia",
+    "trecho": "COMECE POR R$ 69,90 E COLOQUE SEU NEGÓCIO NO MAPA"
+   },
+   {
+    "id": "story-suplementos-whey",
+    "trecho": "Quem vende ao vivo, aparece mais!"
    },
    {
     "id": "story-bijuteria-lives",
-    "trecho": "ana.souza Estou lindo! carol.martins Tem na cor dourada? lukasferreira Vou querer! biaoliveira Como faço pra comprar?"
+    "trecho": "ana.souza Estou linda! carol.martins Tem na cor dourada? lukas.ferreira Vou querer! biaioliveira Como faço pra comprar?"
    },
    {
     "id": "story-fotografia-talento",
     "trecho": "Rafael Mendes Fotografia"
+   },
+   {
+    "id": "feed-servicos-ao-vivo",
+    "trecho": "Fale no WhatsApp"
    }
   ],
-  "olhadas_agora": 0,
+  "olhadas_agora": 80,
   "falhas_agora": 0
  },
  "tiktok": {
-  "videos_disponiveis": 55,
+  "videos_disponiveis": 46,
   "live_na_pagina": true,
   "dias": [
    {
-    "dia": "2026-12-31",
-    "hoje": true,
-    "id": "ugc-bastidores-maquiagem",
-    "titulo": "Maquiagem: os bastidores de uma live na loja",
-    "ramo": "beleza",
-    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fugc-bastidores-maquiagem.mp4?alt=media",
-    "capa": "https://app.moviki.com.br/material/capas/ugc-bastidores-maquiagem.webp",
-    "duracao": 38.0,
-    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nA cliente sumiu do direct. Na live, ela compra na hora.\n\nAssim é o bastidor: a lojista mostra a cor real do batom, uma resposta no chat atende todo mundo que está assistindo e o pedido chega pago na Central de Pedidos, enquanto a equipe já embala.\n\nCom o Moviki, você abre a live da sua loja direto do celular e a cliente vê o tom de verdade, não a cor da foto. Ela escolhe, compra ali mesmo e paga sem sair da transmissão.\n\nPagamento com Pix dentro da transmissão: recurso do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #reveillon #salaodebeleza #esteticista #manicure",
-    "hashtags": "#moviki #reveillon #salaodebeleza #esteticista #manicure",
-    "novo": false,
-    "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2026-12-31-ugc-bastidores-maquiagem.mp4"
-   },
-   {
     "dia": "2027-01-01",
-    "hoje": false,
+    "hoje": true,
     "id": "ugc-bastidores-moda-praia",
     "titulo": "Moda praia: os bastidores de uma live na loja",
     "ramo": "moda",
-    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fugc-bastidores-moda-praia.mp4?alt=media",
+    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fugc-bastidores-moda-praia-r69.mp4?alt=media",
     "capa": "https://app.moviki.com.br/material/capas/ugc-bastidores-moda-praia.webp",
     "duracao": 40.0,
-    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nEla desistiu no checkout. Na live, ela vê o biquíni de perto e compra na hora.\n\nAssim é o bastidor: a lojista mostra o biquíni de perto, uma resposta no chat sobre o tamanho atende todo mundo que está assistindo e o pedido chega pago na Central de Pedidos, enquanto a equipe já separa a sacola.\n\nCom o Moviki, você abre a live da sua loja direto do celular e a cliente vê o caimento de verdade, não só a foto. Ela escolhe, compra ali mesmo e paga sem sair da transmissão.\n\nPagamento com Pix dentro da transmissão: recurso do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #reveillon #lojaderoupa #modafeminina #lojista",
+    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nEla desistiu no checkout. Na live, ela vê o biquíni de perto e compra na hora.\n\nAssim é o bastidor: a lojista mostra o biquíni de perto, uma resposta no chat sobre o tamanho atende todo mundo que está assistindo e o pedido chega pago na Central de Pedidos, enquanto a equipe já separa a sacola.\n\nCom o Moviki, você abre a live da sua loja direto do celular e a cliente vê o caimento de verdade, não só a foto. Ela escolhe, compra ali mesmo e paga sem sair da transmissão.\n\nPagamento com Pix dentro da transmissão: recurso do plano Enterprise.\n\nLive de vendas por R$ 69,90. Aproveite.\nComece pelo link da bio.\n\n#moviki #reveillon #lojaderoupa #modafeminina #lojista",
     "hashtags": "#moviki #reveillon #lojaderoupa #modafeminina #lojista",
     "novo": false,
     "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2027-01-01-ugc-bastidores-moda-praia.mp4"
@@ -4692,10 +4789,10 @@
     "id": "ugc-bastidores-perfumaria",
     "titulo": "Perfumaria: os bastidores de uma live na loja",
     "ramo": "beleza",
-    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fugc-bastidores-perfumaria.mp4?alt=media",
+    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fugc-bastidores-perfumaria-r69.mp4?alt=media",
     "capa": "https://app.moviki.com.br/material/capas/ugc-bastidores-perfumaria.webp",
     "duracao": 40.0,
-    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nFoto não tem cheiro. Na live, o cliente pergunta e compra na hora.\n\nAssim é o bastidor: o vendedor descreve as notas e mostra o frasco de perto, uma resposta no chat atende todo mundo que está assistindo e o pedido chega pago na Central de Pedidos, já na fila do balcão.\n\nCom o Moviki, você abre a live da sua loja direto do celular e o cliente tira a dúvida sobre a fragrância na hora. Ele escolhe, compra ali mesmo e paga sem sair da transmissão.\n\nPagamento com Pix dentro da transmissão: recurso do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #liquidacao #salaodebeleza #esteticista #manicure",
+    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nFoto não tem cheiro. Na live, o cliente pergunta e compra na hora.\n\nAssim é o bastidor: o vendedor descreve as notas e mostra o frasco de perto, uma resposta no chat atende todo mundo que está assistindo e o pedido chega pago na Central de Pedidos, já na fila do balcão.\n\nCom o Moviki, você abre a live da sua loja direto do celular e o cliente tira a dúvida sobre a fragrância na hora. Ele escolhe, compra ali mesmo e paga sem sair da transmissão.\n\nPagamento com Pix dentro da transmissão: recurso do plano Enterprise.\n\nLive de vendas por R$ 69,90. Aproveite.\nComece pelo link da bio.\n\n#moviki #liquidacao #salaodebeleza #esteticista #manicure",
     "hashtags": "#moviki #liquidacao #salaodebeleza #esteticista #manicure",
     "novo": false,
     "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2027-01-02-ugc-bastidores-perfumaria.mp4"
@@ -4706,10 +4803,10 @@
     "id": "ugc-bastidores-presentes",
     "titulo": "Presentes: os bastidores de uma live na loja",
     "ramo": "casa",
-    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fugc-bastidores-presentes.mp4?alt=media",
+    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fugc-bastidores-presentes-r69.mp4?alt=media",
     "capa": "https://app.moviki.com.br/material/capas/ugc-bastidores-presentes.webp",
     "duracao": 39.0,
-    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nDo escritório, ela comprou o presente sem abrir nenhum site.\n\nAssim é o bastidor: a loja mostra cada detalhe da cesta de perto, uma resposta no chat atende todo mundo que está assistindo e o pedido chega pago na Central de Pedidos, enquanto a equipe já embala para presente.\n\nCom o Moviki, você abre a live da sua loja direto do celular e a cliente escolhe o presente de onde estiver, até no meio do expediente. Ela compra ali mesmo e paga sem sair da transmissão.\n\nPagamento com Pix dentro da transmissão: recurso do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #liquidacao #pequenonegocio #empreendedor #comerciolocal",
+    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nDo escritório, ela comprou o presente sem abrir nenhum site.\n\nAssim é o bastidor: a loja mostra cada detalhe da cesta de perto, uma resposta no chat atende todo mundo que está assistindo e o pedido chega pago na Central de Pedidos, enquanto a equipe já embala para presente.\n\nCom o Moviki, você abre a live da sua loja direto do celular e a cliente escolhe o presente de onde estiver, até no meio do expediente. Ela compra ali mesmo e paga sem sair da transmissão.\n\nPagamento com Pix dentro da transmissão: recurso do plano Enterprise.\n\nLive de vendas por R$ 69,90. Aproveite.\nComece pelo link da bio.\n\n#moviki #liquidacao #pequenonegocio #empreendedor #comerciolocal",
     "hashtags": "#moviki #liquidacao #pequenonegocio #empreendedor #comerciolocal",
     "novo": false,
     "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2027-01-03-ugc-bastidores-presentes.mp4"
@@ -4720,10 +4817,10 @@
     "id": "video-shopping-esportes",
     "titulo": "Loja de shopping: calçados e esportes — venda ao vivo",
     "ramo": "shopping",
-    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fvideo-shopping-esportes.mp4?alt=media",
+    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fvideo-shopping-esportes-r69.mp4?alt=media",
     "capa": "https://app.moviki.com.br/material/capas/video-shopping-esportes.webp",
-    "duracao": 38.0,
-    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nMeio da semana, corredor vazio, tênis parado na vitrine. Enquanto isso, o seu cliente está no celular procurando o próximo par.\n\nCom o Moviki, você abre uma live da sua loja direto do celular. Mostra o tênis de perto, tira dúvida de numeração no chat e lança a oferta. E quem quer experimentar antes toca em \"Como chegar\" e vai direto até a sua loja.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #liquidacao #lojista #varejo #liveshop",
+    "duracao": 37.0,
+    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nMeio da semana, corredor vazio, tênis parado na vitrine. Enquanto isso, o seu cliente está no celular procurando o próximo par.\n\nCom o Moviki, você abre uma live da sua loja direto do celular. Mostra o tênis de perto, tira dúvida de numeração no chat e lança a oferta. E quem quer experimentar antes toca em \"Como chegar\" e vai direto até a sua loja.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise.\n\nLive de vendas por R$ 69,90. Aproveite.\nComece pelo link da bio.\n\n#moviki #liquidacao #lojista #varejo #liveshop",
     "hashtags": "#moviki #liquidacao #lojista #varejo #liveshop",
     "novo": false,
     "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2027-01-04-video-shopping-esportes.mp4"
@@ -4734,10 +4831,10 @@
     "id": "video-comercio-acai",
     "titulo": "Açaí e lanchonete: venda ao vivo pelo celular",
     "ramo": "alimentacao",
-    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fvideo-comercio-acai.mp4?alt=media",
+    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fvideo-comercio-acai-r69.mp4?alt=media",
     "capa": "https://app.moviki.com.br/material/capas/video-comercio-acai.webp",
     "duracao": 40.0,
-    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nCada pedido do aplicativo leva uma fatia do lucro da loja. E o seu cliente de sempre está em casa, com o celular na mão.\n\nCom o Moviki, você abre uma live da sua loja direto do celular. Mostra o copo sendo montado, responde \"tem paçoca?\" e \"entrega no meu bairro?\" no chat e lança a oferta. Quem prefere buscar toca em \"Como chegar\" e retira no balcão.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #delivery #lanchonete #restaurante #comerciolocal",
+    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nCada pedido do aplicativo leva uma fatia do lucro da loja. E o seu cliente de sempre está em casa, com o celular na mão.\n\nCom o Moviki, você abre uma live da sua loja direto do celular. Mostra o copo sendo montado, responde \"tem paçoca?\" e \"entrega no meu bairro?\" no chat e lança a oferta. Quem prefere buscar toca em \"Como chegar\" e retira no balcão.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise.\n\nLive de vendas por R$ 69,90. Aproveite.\nComece pelo link da bio.\n\n#moviki #delivery #lanchonete #restaurante #comerciolocal",
     "hashtags": "#moviki #delivery #lanchonete #restaurante #comerciolocal",
     "novo": false,
     "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2027-01-05-video-comercio-acai.mp4"
@@ -4748,13 +4845,27 @@
     "id": "video-bolsas-ao-vivo",
     "titulo": "Bolsas: a loja ao vivo, do começo ao pedido",
     "ramo": "moda",
-    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Freel-bolsas-ao-vivo.mp4?alt=media",
+    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fvideo-bolsas-ao-vivo-r69.mp4?alt=media",
     "capa": "https://app.moviki.com.br/material/capas/reel-bolsas-ao-vivo.webp",
     "duracao": 78.0,
-    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nBolsa na foto não mostra o que cabe dentro. Na live, mostra.\n\nCom o Moviki, a loja de bolsas entra ao vivo pelo próprio celular, sem precisar de seguidores: a cliente entra pelo link, sem baixar nada, vê o couro de perto, o zíper e os bolsos, pergunta no chat se cabe o notebook e compra com um toque. Do lado da loja, o pedido chega na tela. E fora da live, a página da loja com catálogo, sacola, entrega ou reserva.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise. Cena ilustrativa, loja de exemplo.\n\n30 dias grátis. Sem cartão, sem fidelidade — você só continua se fizer sentido.\nComece pelo link da bio.\n\n#moviki #liquidacao #lojaderoupa #modafeminina #lojista",
+    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nBolsa na foto não mostra o que cabe dentro. Na live, mostra.\n\nCom o Moviki, a loja de bolsas entra ao vivo pelo próprio celular, sem precisar de seguidores: a cliente entra pelo link, sem baixar nada, vê o couro de perto, o zíper e os bolsos, pergunta no chat se cabe o notebook e compra com um toque. Do lado da loja, o pedido chega na tela. E fora da live, a página da loja com catálogo, sacola, entrega ou reserva.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise. Cena ilustrativa, loja de exemplo.\n\nLive de vendas por R$ 69,90. Aproveite.\nComece pelo link da bio.\n\n#moviki #liquidacao #lojaderoupa #modafeminina #lojista",
     "hashtags": "#moviki #liquidacao #lojaderoupa #modafeminina #lojista",
     "novo": false,
     "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2027-01-06-video-bolsas-ao-vivo.mp4"
+   },
+   {
+    "dia": "2027-01-07",
+    "hoje": false,
+    "id": "video-acai-ao-vivo",
+    "titulo": "Açaí na foto não mostra o creme. Na live, dá água na boca.",
+    "ramo": "alimentacao",
+    "video": "https://firebasestorage.googleapis.com/v0/b/moviki-app.firebasestorage.app/o/material%2Fvideo-acai-ao-vivo-r69.mp4?alt=media",
+    "capa": "https://app.moviki.com.br/material/capas/reel-acai-ao-vivo.webp",
+    "duracao": 84.0,
+    "legenda": "📩 Manda LIVE no direct que eu te mando o link de uma live de exemplo.\n\nAçaí na foto não mostra o creme. Na live, dá água na boca.\n\nCom o Moviki, uma loja de açaí entra ao vivo pelo próprio celular, sem precisar de seguidores: a cliente entra pelo link, sem baixar nada, e a loja mostra o copo montado na frente do cliente e responde no chat se dá para trocar o morango e se entrega no bairro. Compra com um toque, e do lado da loja o pedido chega na tela. E fora da live, a página da loja com catálogo, sacola, entrega ou reserva, e o mapa em tempo real.\n\nPagamento com Pix e oferta relâmpago com contagem dentro da transmissão: recursos do plano Enterprise. Cena ilustrativa, loja de exemplo.\n\nLive de vendas por R$ 69,90. Aproveite.\nComece pelo link da bio.\n\n#moviki #delivery #lanchonete #restaurante #comerciolocal",
+    "hashtags": "#moviki #delivery #lanchonete #restaurante #comerciolocal",
+    "novo": false,
+    "video_cartela": "https://github.com/eikosistemas-pj/moviki-assistente-social/releases/download/tiktok-kit/tiktok-2027-01-07-video-acai-ao-vivo.mp4"
    }
   ],
   "fila": [],
@@ -4762,22 +4873,11 @@
   "recusados": []
  },
  "grade": {
-  "versao": "2026-12-18-grade-vsl-provador",
+  "versao": "2026-12-31-videos-r69b",
   "acervo": 28,
-  "no_ar": 27,
+  "no_ar": 26,
   "com_erro": 0,
   "proximos": [
-   {
-    "dia": "2026-12-31",
-    "hoje": true,
-    "id": "vsl-provador-comente",
-    "titulo": "Provador virtual: a IA veste a peça na foto da cliente",
-    "formato": "reel",
-    "pilar": "recurso",
-    "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/vsl-provador-comente.jpg",
-    "sai": true,
-    "motivo": ""
-   },
    {
     "dia": "2027-01-02",
     "hoje": false,
@@ -4797,8 +4897,8 @@
     "formato": "reel",
     "pilar": "recurso",
     "capa": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/conteudo/acervo-capas/reel-provador-comente.jpg",
-    "sai": true,
-    "motivo": ""
+    "sai": false,
+    "motivo": "pausado"
    }
   ],
   "vencendo": [

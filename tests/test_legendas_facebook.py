@@ -84,3 +84,28 @@ def test_lista_com_erro_para_tudo():
                   get_fn=lambda c, p: {"error": {"message": "sem permissao"}})
     with pytest.raises(RuntimeError):
         lf.rodar(fb, corrigir=True, diga=lambda *_: None)
+
+
+def _rodar_com_erros(monkeypatch, itens, erro_de):
+    fb = _fb(Graph())
+    monkeypatch.setattr(lf, "levantar", lambda _: [(i, "message", ANTIGA) for i in itens])
+
+    def _post(i, _dados):
+        if erro_de(i):
+            raise RuntimeError(erro_de(i))
+        return {"id": i}
+
+    monkeypatch.setattr(fb, "_post", _post)
+    return lf.rodar(fb, corrigir=True, sleep_fn=lambda s: None, diga=lambda *_: None)
+
+
+def test_publicacao_que_a_meta_recusa_nao_trava_a_fila(monkeypatch):
+    r = _rodar_com_erros(monkeypatch, ["a", "b", "c", "d"],
+                         lambda i: "HTTP 500" if i in "abc" else None)
+    assert r["erros"] == 3 and r["trocadas"] == 1
+
+
+def test_limite_da_meta_para_na_hora(monkeypatch):
+    r = _rodar_com_erros(monkeypatch, ["a", "b", "c"],
+                         lambda i: "(#4) Application request limit reached")
+    assert r["erros"] == 1 and r["trocadas"] == 0

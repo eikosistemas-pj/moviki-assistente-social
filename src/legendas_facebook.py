@@ -97,21 +97,23 @@ def rodar(fb, corrigir=False, pausa=3, sleep_fn=time.sleep, diga=print):
     diga(f"publicacoes lidas: {len(itens)} | com a frase antiga: {len(a_trocar)} | conferir a mao: {len(a_mao)}")
     for i in a_mao:
         diga(f"conferir a mao: {i}")
-    feitos, erros, seguidos = 0, 0, 0
+    feitos, erros, seguidos = 0, 0, {}   # seguidos: por tipo (video ou post)
     for i, campo, novo, frases in a_trocar:
         diga(f"{i} | antes: {' / '.join(frases)}")
-        if not corrigir:
+        if not corrigir or seguidos.get(campo, 0) >= MAX_SEGUIDOS:
             continue
         try:
             fb._ok(fb._post(i, {campo: novo}), "trocar legenda")
-            feitos, seguidos = feitos + 1, 0
+            feitos, seguidos[campo] = feitos + 1, 0
         except Exception as e:  # noqa: BLE001
-            erros, seguidos = erros + 1, seguidos + 1
+            erros, seguidos[campo] = erros + 1, seguidos.get(campo, 0) + 1
             diga(f"nao trocou {i}: {net.sem_segredo(e)}")
             # Limite da Meta: insistir so atrasa a volta.
-            if "(#4)" in str(e) or seguidos >= MAX_SEGUIDOS:
-                diga("parei: limite da Meta ou erros demais seguidos")
+            if "(#4)" in str(e):
+                diga("parei: limite da Meta")
                 break
+            if seguidos[campo] >= MAX_SEGUIDOS:
+                diga(f"parei com {campo}: erros demais seguidos; sigo com o outro tipo")
         sleep_fn(pausa)
     diga(f"trocadas: {feitos} | erros: {erros}" if corrigir else "so olhei, nada foi trocado")
     return {"lidas": len(itens), "achadas": len(a_trocar), "trocadas": feitos,

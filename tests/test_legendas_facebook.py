@@ -125,3 +125,20 @@ def test_limite_da_meta_para_na_hora(monkeypatch):
     r = _rodar_com_erros(monkeypatch, ["a", "b", "c"],
                          lambda i: "(#4) Application request limit reached")
     assert r["erros"] == 1 and r["trocadas"] == 0
+
+
+def test_video_recusado_nao_impede_os_posts(monkeypatch):
+    fb = _fb(Graph())
+    itens = [(f"v{n}", "description", ANTIGA) for n in range(5)] + [("p1", "message", ANTIGA)]
+    monkeypatch.setattr(lf, "levantar", lambda _: itens)
+    pedidos = []
+
+    def _post(i, _dados):
+        pedidos.append(i)
+        if i.startswith("v"):
+            raise RuntimeError("HTTP 500")
+        return {"id": i}
+
+    monkeypatch.setattr(fb, "_post", _post)
+    r = lf.rodar(fb, corrigir=True, sleep_fn=lambda s: None, diga=lambda *_: None)
+    assert pedidos == ["v0", "v1", "v2", "p1"] and r["trocadas"] == 1 and r["erros"] == 3

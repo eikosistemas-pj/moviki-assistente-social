@@ -1,12 +1,12 @@
 {
- "gerado": "2027-01-02T07:40:27+00:00",
+ "gerado": "2027-01-02T17:21:17+00:00",
  "versao": "2026-12-31-videos-r69b",
  "contas": {
   "instagram": {
    "usuario": "movikiliveshop",
-   "seguidores": 1718,
+   "seguidores": 1717,
    "posts": 178,
-   "cota_usada": 6,
+   "cota_usada": 7,
    "cota_total": 100
   },
   "facebook": {
@@ -21,9 +21,9 @@
   "reel": "instagram+facebook"
  },
  "rampa": {
+  "feed": null,
   "reel": "2026-10-05",
-  "story": "2026-10-12",
-  "feed": null
+  "story": "2026-10-12"
  },
  "so_facebook": false,
  "freio": {
@@ -158,7 +158,7 @@
    },
    "story": {
     "esperado": 2,
-    "feito": 0
+    "feito": 1
    },
    "reel": {
     "esperado": 2,
@@ -169,13 +169,13 @@
  "totais": {
   "7d": {
    "ig": {
-    "reel": {
-     "posts": 14,
+    "story": {
+     "posts": 21,
      "curtidas": 0,
      "comentarios": 0
     },
-    "story": {
-     "posts": 21,
+    "reel": {
+     "posts": 14,
      "curtidas": 0,
      "comentarios": 0
     },
@@ -205,18 +205,18 @@
   },
   "30d": {
    "ig": {
-    "reel": {
-     "posts": 61,
-     "curtidas": 2,
-     "comentarios": 0
-    },
     "story": {
      "posts": 86,
      "curtidas": 0,
      "comentarios": 0
     },
+    "reel": {
+     "posts": 61,
+     "curtidas": 2,
+     "comentarios": 0
+    },
     "feed": {
-     "posts": 22,
+     "posts": 21,
      "curtidas": 0,
      "comentarios": 0
     }
@@ -233,7 +233,7 @@
      "comentarios": 0
     },
     "feed": {
-     "posts": 23,
+     "posts": 22,
      "curtidas": 0,
      "comentarios": 0
     }
@@ -273,6 +273,29 @@
   }
  ],
  "posts": [
+  {
+   "quando": "2027-01-02T17:13:02+00:00",
+   "formato": "story",
+   "origem": "casa",
+   "subtipo": null,
+   "titulo": "Venda seus produtos de moto ao vivo",
+   "peca": "story-moto-produtos",
+   "ramo": "automotivo",
+   "miniatura": "https://app.moviki.com.br/material/stories/story-moto-produtos-r69.jpg",
+   "rede": "instagram",
+   "planoB": false,
+   "erroInstagram": null,
+   "collab": null,
+   "ig": {
+    "id": "18125970034956173",
+    "link": "https://www.instagram.com/stories/movikiliveshop/4065873743686431348",
+    "curtidas": 0,
+    "comentarios": 0
+   },
+   "fb": {
+    "id": "1894872401832983"
+   }
+  },
   {
    "quando": "2027-01-02T03:04:16+00:00",
    "formato": "reel",
@@ -4047,51 +4070,6 @@
    "fb": {
     "id": "1722361072894108"
    }
-  },
-  {
-   "quando": "2026-12-03T15:25:56+00:00",
-   "formato": "feed",
-   "origem": "casa",
-   "subtipo": "peca",
-   "titulo": "Produtos naturais em movimento",
-   "peca": "feed-naturais-atendente",
-   "ramo": "naturais",
-   "miniatura": "https://raw.githubusercontent.com/eikosistemas-pj/moviki-assistente-social/main/publicado/feed-peca-20261203-152540.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "18480407842187569",
-    "erro": "Unsupported get request. Object with ID '18480407842187569' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Ple"
-   },
-   "fb": {
-    "id": "1312620718595159_122128647969430818",
-    "link": "https://www.facebook.com/122118442485430818/posts/122128647969430818",
-    "curtidas": 0,
-    "comentarios": 0,
-    "compartilhamentos": 0
-   }
-  },
-  {
-   "quando": "2026-12-03T12:56:28+00:00",
-   "formato": "story",
-   "origem": "casa",
-   "subtipo": null,
-   "titulo": "Sua loja de cosméticos ao vivo no Moviki",
-   "peca": "story-loja-cosmeticos-ao-vivo",
-   "ramo": "beleza",
-   "miniatura": "https://app.moviki.com.br/material/stories/story-loja-cosmeticos-ao-vivo.jpg",
-   "rede": "instagram",
-   "planoB": false,
-   "erroInstagram": null,
-   "collab": null,
-   "ig": {
-    "id": "17922248991516762"
-   },
-   "fb": {
-    "id": "1911310993634336"
-   }
   }
  ],
  "seguidores_hist": [
@@ -4673,29 +4651,29 @@
   },
   {
    "dia": "2027-01-02",
-   "ig": 1718,
+   "ig": 1717,
    "ig_posts": 178,
    "fb": 4
   }
  ],
  "seguidores": {
-  "atual": 1718,
-  "ganho_7d": 0,
+  "atual": 1717,
+  "ganho_7d": -1,
   "desde_7d": "2026-12-26",
-  "ganho_30d": -162,
+  "ganho_30d": -163,
   "desde_30d": "2026-12-03",
   "metas": [
    {
     "alvo": 5000,
     "ate": "2026-10-28",
-    "falta": 3282,
+    "falta": 3283,
     "dias": -66,
     "por_dia": null
    },
    {
     "alvo": 10000,
     "ate": "2026-12-27",
-    "falta": 8282,
+    "falta": 8283,
     "dias": -6,
     "por_dia": null
    }
